@@ -1,0 +1,125 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--bs-space-6);
+  max-width: var(--pf-page-width);
+  margin: 0 auto;
+  padding: 22px var(--pf-gutter);
+  box-sizing: border-box;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+  color: var(--bs-text);
+  text-decoration: none;
+}
+.name {
+  font-family: var(--bs-font-display);
+  font-size: 1.125rem;
+}
+.pages {
+  display: flex;
+  gap: var(--bs-space-5);
+}
+.pages a {
+  position: relative;
+  padding: 6px 0;
+  color: var(--bs-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+.pages a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--bs-accent);
+  transform: scaleX(0);
+  transition: transform var(--bs-duration-md) var(--bs-ease-elastic);
+}
+.pages a:hover::after,
+.pages a.is-active::after {
+  transform: scaleX(1);
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: var(--bs-space-4);
+  padding-left: var(--bs-space-5);
+  border-left: 2px solid var(--bs-line);
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.menu-button,
+.close {
+  display: none;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: var(--bs-radius-pill);
+  background: var(--bs-lilac);
+  color: var(--bs-on-pastel);
+  font: 700 var(--bs-text-sm) var(--bs-font-body);
+  cursor: pointer;
+}
+.close {
+  display: block;
+  margin-top: var(--bs-space-3);
+  background: var(--bs-white);
+}
+.sheet-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+.sheet-pages a {
+  padding: 8px 12px;
+  color: var(--bs-on-pastel);
+  font-family: var(--bs-font-display);
+  font-size: 1.75rem;
+  text-decoration: none;
+}
+.sheet-pages a.is-active {
+  text-decoration: underline 4px var(--bs-accent);
+  text-underline-offset: 6px;
+}
+.sheet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--bs-space-4);
+}
+
+@media (max-width: 860px) {
+  .pages,
+  .tools {
+    display: none;
+  }
+  .menu-button {
+    display: inline-block;
+  }
+  .bar {
+    padding-block: 16px;
+  }
+}
+/* Dans le panneau lilas, le rail du bouton nuit a besoin d'un fond blanc pour se voir */
+.sheet-tools bs-switch {
+  padding: 0 16px;
+  border-radius: var(--bs-radius-pill);
+  background: var(--bs-white);
+  color: var(--bs-ink);
+}

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "siteName": "Sébastien Dabert",
+    "description": "Software engineering student looking for a 9 to 16 week internship abroad in 2028. My projects, my path and how to reach me."
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "journey": "Journey",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "night": "Night",
+    "skip": "Skip to content"
+  },
+  "home": {
+    "title": "Sébastien Dabert, developer",
+    "lookingFor": "I’m looking for a 9 to 16 week internship abroad in 2028.",
+    "hello": "Hi, I’m",
+    "name": "Sébastien",
+    "intro": "Engineering student at ESIGELEC, majoring in software development, testing and quality.",
+    "seeProjects": "See my projects",
+    "downloadCv": "Download my CV",
+    "featuredTitle": "Three projects to start with",
+    "allProjects": "See all 9 projects",
+    "toolsTitle": "What I use",
+    "tools": ["Angular", "Vue.js 3", "TypeScript", "Node.js", "Express", "PHP 8", "MySQL", "Java", "Python", "Linux", "Git"],
+    "toolsMore": "My whole journey",
+    "ctaTitle": "An internship with you?",
+    "ctaText": "9 to 16 weeks, between 21 February and the end of August 2028. Open to any country, with a special wish for India and China.",
+    "ctaWrite": "Write to me"
+  },
+  "projects": {
+    "title": "My projects",
+    "intro": "School projects, one night of coding and a real business need. Each one has its own page, with what I did.",
+    "filtersLabel": "Filter projects",
+    "filters": { "all": "All", "web": "Web", "software": "Software", "games": "Games", "network": "Network" },
+    "empty": "No project in this category yet.",
+    "back": "All projects",
+    "when": "When",
+    "team": "Team",
+    "role": "My role",
+    "links": "Links",
+    "code": "Code on GitHub",
+    "site": "Visit the site",
+    "need": "The need",
+    "did": "What I did",
+    "learned": "What I took from it",
+    "gallery": "Screenshots",
+    "previous": "Previous project",
+    "next": "Next project",
+    "list": [
+      {
+        "slug": "nuit-de-l-info-2025",
+        "title": "Nuit de l’Info 2025",
+        "category": "web",
+        "tone": "peach",
+        "featured": true,
+        "when": "December 2025",
+        "team": "8 people",
+        "summary": "A full website in one night, from sunset to sunrise.",
+        "need": "The Nuit de l’Info is a French coding night: you get a brief at sunset and must ship a working site by sunrise. Eight of us had to get organised fast without stepping on each other.",
+        "did": [
+          "Built pages with Vue.js 3, using Vite to structure the project.",
+          "Worked as a team on one GitHub repository all night long.",
+          "Put the site online on my own domain."
+        ],
+        "tech": ["Vue.js 3", "Vite", "JavaScript", "HTML", "CSS"],
+        "images": [{ "src": "projects/nird.jpg", "alt": "Home page of the Nuit de l’Info site, on a starry background", "width": 1400, "height": 686 }],
+        "github": "https://github.com/Quoicouteam/Nird",
+        "url": "https://nuitdelinfo.bessastien.fr"
+      },
+      {
+        "slug": "application-legrand",
+        "title": "Business app for Legrand",
+        "category": "web",
+        "tone": "mint",
+        "featured": true,
+        "when": "2025",
+        "summary": "A Vue.js interface and an Express API for internal use.",
+        "need": "Legrand needed a secure internal web app plugged into its existing information system, with the constraints of a real company project.",
+        "did": [
+          "Developed the interface with Vue.js 3 and TypeScript.",
+          "Built a REST API with Node.js and Express, keeping front and back cleanly apart.",
+          "Took care of data security and access control.",
+          "Followed the team’s coding standards and deadlines."
+        ],
+        "tech": ["Vue.js 3", "TypeScript", "Node.js", "Express", "REST API"],
+        "images": []
+      },
+      {
+        "slug": "portfolio-et-design-system",
+        "title": "This portfolio and its design system",
+        "category": "web",
+        "tone": "lilac",
+        "featured": true,
+        "when": "2026",
+        "summary": "Angular, Bun and Storybook, from scratch, with a modelling clay look.",
+        "need": "I wanted a site that feels like me to find an internship abroad, in French and English, and easy to keep up to date.",
+        "did": [
+          "Created an Angular design system of 15 components, documented in Storybook.",
+          "Tested every component, accessibility included, in continuous integration.",
+          "Built this site as pages generated ahead of time and served by Netlify.",
+          "Put everything online on my subdomains, with DNS at OVH."
+        ],
+        "tech": ["Angular", "TypeScript", "Bun", "Storybook", "Vitest", "Netlify"],
+        "images": [{ "src": "projects/design_system.jpg", "alt": "Design system home page in Storybook, with three pastel walls", "width": 1400, "height": 820 }],
+        "github": "https://github.com/Bessastien/bessastien-portfolio",
+        "url": "https://ds.bessastien.fr"
+      },
+      {
+        "slug": "la-cosina",
+        "title": "La Cosina",
+        "category": "web",
+        "tone": "butter",
+        "when": "Computer science degree",
+        "summary": "A site to share recipes: accounts, favourites, comments.",
+        "need": "A dynamic recipe sharing site where anyone can sign up, publish, comment and keep their favourite recipes.",
+        "did": [
+          "Wrote an MVC architecture in PHP 8, without a framework.",
+          "Handled sign up, log in and user permissions.",
+          "Coded creating, editing and deleting recipes, plus comments and favourites.",
+          "Secured the forms and used prepared SQL statements."
+        ],
+        "tech": ["PHP 8", "MySQL", "MVC", "HTML", "CSS", "JavaScript"],
+        "images": [{ "src": "projects/lacosina_home.jpg", "alt": "La Cosina recipe list, with photos of the dishes", "width": 1400, "height": 677 }],
+        "github": "https://github.com/Bessastien/lacosina"
+      },
+      {
+        "slug": "latice",
+        "title": "Latice",
+        "category": "games",
+        "tone": "sky",
+        "when": "Computer science degree",
+        "summary": "The Latice board game as a desktop app, built with JavaFX.",
+        "need": "Bring the Latice board game to the computer, with its rules and an interface that feels good with a mouse.",
+        "did": [
+          "Built the JavaFX interface, with drag and drop for the tiles.",
+          "Programmed the rules engine and move validation.",
+          "Split model, view and controller, with design patterns (Observer, Factory, Strategy)."
+        ],
+        "tech": ["Java", "JavaFX", "MVC", "OOP"],
+        "images": [{ "src": "projects/latice_game.jpg", "alt": "Latice game board with coloured tiles", "width": 1400, "height": 819 }],
+        "github": "https://github.com/Bessastien/latice"
+      },
+      {
+        "slug": "cryptanalyse-vigenere",
+        "title": "Breaking the Vigenère cipher",
+        "category": "software",
+        "tone": "peach",
+        "when": "Computer science degree",
+        "summary": "Encrypt, decrypt, and find the key without knowing it.",
+        "need": "Write tools to encrypt and decrypt with Vigenère, then break a message without knowing the key.",
+        "did": [
+          "Coded encryption and decryption with a known key.",
+          "Implemented the Kasiski attack to find the key length.",
+          "Used letter frequency analysis to recover the message.",
+          "Offered a console interface and documented the algorithms."
+        ],
+        "tech": ["Python", "Algorithms", "Cryptography"],
+        "images": [{ "src": "projects/crypto_tool.jpg", "alt": "Cryptanalysis tool in a terminal", "width": 1400, "height": 856 }],
+        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console"
+      },
+      {
+        "slug": "mini-jeux",
+        "title": "Mini games",
+        "category": "games",
+        "tone": "mint",
+        "when": "Computer science degree",
+        "summary": "Tic-tac-toe, Connect 4 and Nim, with an AI and scores.",
+        "need": "Gather several classic games in one program, playable by two people or against the computer.",
+        "did": [
+          "Wrote three games with code split into reusable modules.",
+          "Added a simple AI for single player mode.",
+          "Kept scores in one place and checked every player input."
+        ],
+        "tech": ["Python", "OOP", "Algorithms"],
+        "images": [{ "src": "projects/minigames_menu.jpg", "alt": "Main menu of the mini games", "width": 1400, "height": 882 }],
+        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs"
+      },
+      {
+        "slug": "simulation-ecosysteme",
+        "title": "Ecosystem simulation",
+        "category": "software",
+        "tone": "lilac",
+        "when": "Computer science degree",
+        "summary": "Wolves, sheep, and the balance that settles in (or not).",
+        "need": "Simulate predators and prey on a grid to watch how the populations change.",
+        "did": [
+          "Modelled the animals as classes, with inheritance.",
+          "Handled hunger, breeding, hunting and movement.",
+          "Showed the simulation and statistics in the console, with settings."
+        ],
+        "tech": ["Python", "OOP", "Simulation"],
+        "images": [{ "src": "projects/ecosystem_sim.jpg", "alt": "Simulation grid with wolves and sheep", "width": 1362, "height": 1400 }],
+        "github": "https://github.com/Bessastien/ecosysteme"
+      },
+      {
+        "slug": "services-reseau",
+        "title": "Network services on Linux",
+        "category": "network",
+        "tone": "butter",
+        "when": "Computer science degree",
+        "summary": "DHCP, DNS and a web server, set up and secured by hand.",
+        "need": "Install and configure the core services of a network so they keep running even if a machine goes down.",
+        "did": [
+          "Installed and configured a DHCP server and a DNS server.",
+          "Deployed an Apache web server.",
+          "Set up redundancy and secured the services.",
+          "Automated deployment with scripts and documented everything."
+        ],
+        "tech": ["Linux", "DHCP", "DNS", "Apache"],
+        "images": [],
+        "github": "https://github.com/Bessastien/sae2.03"
+      }
+    ]
+  },
+  "journey": {
+    "title": "My journey",
+    "intro": "School, the projects that mattered, and the jobs that taught me to work with others.",
+    "cvTitle": "My CV as a PDF",
+    "cvs": [{ "label": "Français", "href": "cv/cv-sebastien-dabert-fr.pdf" }],
+    "timeline": [
+      { "period": "2028, between February and August", "title": "Internship abroad", "place": "Maybe with you", "detail": "9 to 16 weeks in software development, during my 2nd year of engineering school.", "tone": "mint" },
+      { "period": "Since 2026", "title": "ESIGELEC, engineering school", "place": "Software development, testing and quality", "detail": "Master’s level engineering degree.", "tone": "peach" },
+      { "period": "2025", "title": "Business app for Legrand", "place": "Project in partnership with the company", "detail": "A Vue.js interface and an Express API for internal use.", "tone": "lilac" },
+      { "period": "December 2025", "title": "Nuit de l’Info", "place": "In a team of 8", "detail": "A full website between sunset and sunrise.", "tone": "butter" },
+      { "period": "Until 2026", "title": "Computer science degree (BUT)", "place": "University Institute of Technology", "detail": "Two years of solid basics: web, databases, Java, Python, networks.", "tone": "sky" }
+    ],
+    "skillsTitle": "Skills",
+    "skills": [
+      { "group": "Web", "tone": "peach", "items": ["Angular", "Vue.js 3", "TypeScript", "Node.js", "Express", "PHP 8", "HTML", "CSS"] },
+      { "group": "Software and data", "tone": "mint", "items": ["Java", "JavaFX", "Python", "MySQL", "MVC", "OOP"] },
+      { "group": "Systems and tools", "tone": "lilac", "items": ["Linux", "DHCP", "DNS", "Apache", "Git", "Storybook", "Vitest"] }
+    ],
+    "languagesTitle": "Languages I speak",
+    "languages": [{ "name": "French", "level": "native" }, { "name": "English" }],
+    "otherTitle": "Other experience",
+    "otherIntro": "Jobs outside of tech, where I learned to be thorough and to work as a team.",
+    "other": [
+      { "period": "2025", "title": "Runner and waiter", "place": "Capfun holiday parks" },
+      { "period": "2024 – 2025", "title": "Dock worker", "place": "STEF, refrigerated transport" },
+      { "period": "2024", "title": "Contract agent", "place": "DGFIP, French public finances" },
+      { "period": "2022 – 2024", "title": "Municipal technical agent", "place": "Town technical services" }
+    ]
+  },
+  "contact": {
+    "title": "Let’s talk?",
+    "intro": "About an internship, a question on a project, or just to say hello. I answer in French or English, usually within 48 hours.",
+    "formTitle": "Send me a message",
+    "name": "Your name",
+    "namePlaceholder": "Ada Lovelace",
+    "email": "Your email",
+    "emailPlaceholder": "ada@example.com",
+    "emailHint": "So I can reply to you, nothing more.",
+    "message": "Your message",
+    "messagePlaceholder": "Hi Sébastien, …",
+    "send": "Send the message",
+    "sending": "Sending…",
+    "sent": "Message sent",
+    "sentDetail": "Thanks! I’ll get back to you soon.",
+    "failed": "The message didn’t go through. Try again, or email me directly.",
+    "required": "Please fill in this field.",
+    "invalidEmail": "This email address looks incomplete.",
+    "elsewhere": "Or elsewhere",
+    "channels": [
+      { "label": "Email", "value": "sebdab86@gmail.com", "href": "mailto:sebdab86@gmail.com", "tone": "peach" },
+      { "label": "LinkedIn", "value": "in/bessastien", "href": "https://www.linkedin.com/in/bessastien", "tone": "sky" },
+      { "label": "GitHub", "value": "Bessastien", "href": "https://github.com/Bessastien", "tone": "mint" }
+    ]
+  },
+  "notFound": {
+    "title": "This page fell apart",
+    "text": "This address leads nowhere. The rest of the site is still standing.",
+    "home": "Back to home"
+  },
+  "footer": { "made": "Sébastien Dabert, developer. Site built with", "ds": "my design system" }
+}

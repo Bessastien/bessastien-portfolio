@@ -1,0 +1,71 @@
+/* Polices servies par le site lui-même, sans appel à Google */
+@import '@fontsource/coiny/400.css';
+@import '@fontsource/outfit/400.css';
+@import '@fontsource/outfit/600.css';
+@import '@fontsource/outfit/700.css';
+
+:root {
+  --pf-page-width: 1240px;
+  --pf-gutter: 40px;
+}
+@media (max-width: 640px) {
+  :root {
+    --pf-gutter: 20px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: inherit;
+}
+
+/* Gabarit commun des pages */
+.pf-page {
+  max-width: var(--pf-page-width);
+  margin: 0 auto;
+  padding: var(--bs-space-6) var(--pf-gutter) 0;
+  box-sizing: border-box;
+}
+.pf-title {
+  font-size: clamp(2.75rem, 8vw, 5.5rem);
+  line-height: 0.98;
+}
+.pf-lead {
+  max-width: 34em;
+  margin: var(--bs-space-4) 0 0;
+  font-size: var(--bs-text-lg);
+  line-height: 1.55;
+}
+.pf-section-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+.pf-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Capture d'écran dans un cadre de pâte */
+.pf-shot {
+  display: block;
+  width: 100%;
+  border-radius: 18px;
+  background: var(--bs-surface);
+}

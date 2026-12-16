@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "siteName": "Sébastien Dabert",
+    "description": "Élève ingénieur en développement logiciel, je cherche un stage de 9 à 16 semaines à l’étranger en 2028. Mes projets, mon parcours et comment me joindre."
+  },
+  "nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "journey": "Parcours",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Fermer",
+    "language": "Langue",
+    "night": "Nuit",
+    "skip": "Aller au contenu"
+  },
+  "home": {
+    "title": "Sébastien Dabert, développeur",
+    "lookingFor": "Je cherche un stage de 9 à 16 semaines à l’étranger en 2028.",
+    "hello": "Salut, moi c’est",
+    "name": "Sébastien",
+    "intro": "Élève ingénieur à l’ESIGELEC, en développement logiciel, test et qualité.",
+    "seeProjects": "Voir mes projets",
+    "downloadCv": "Télécharger mon CV",
+    "featuredTitle": "Trois projets pour commencer",
+    "allProjects": "Voir les 9 projets",
+    "toolsTitle": "Ce que j’utilise",
+    "tools": ["Angular", "Vue.js 3", "TypeScript", "Node.js", "Express", "PHP 8", "MySQL", "Java", "Python", "Linux", "Git"],
+    "toolsMore": "Tout mon parcours",
+    "ctaTitle": "Un stage chez vous ?",
+    "ctaText": "De 9 à 16 semaines, entre le 21 février et fin août 2028. Ouvert à tous les pays, avec une envie particulière pour l’Inde et la Chine.",
+    "ctaWrite": "M’écrire"
+  },
+  "projects": {
+    "title": "Mes projets",
+    "intro": "Des projets d’école, une nuit de code et un vrai besoin d’entreprise. Chacun a sa page, avec ce que j’y ai fait.",
+    "filtersLabel": "Filtrer les projets",
+    "filters": { "all": "Tous", "web": "Web", "software": "Logiciel", "games": "Jeux", "network": "Réseau" },
+    "empty": "Aucun projet dans cette catégorie pour l’instant.",
+    "back": "Tous les projets",
+    "when": "Quand",
+    "team": "Équipe",
+    "role": "Mon rôle",
+    "links": "Liens",
+    "code": "Code sur GitHub",
+    "site": "Voir le site",
+    "need": "Le besoin",
+    "did": "Ce que j’ai fait",
+    "learned": "Ce que j’en retiens",
+    "gallery": "Captures",
+    "previous": "Projet précédent",
+    "next": "Projet suivant",
+    "list": [
+      {
+        "slug": "nuit-de-l-info-2025",
+        "title": "Nuit de l’Info 2025",
+        "category": "web",
+        "tone": "peach",
+        "featured": true,
+        "when": "Décembre 2025",
+        "team": "8 personnes",
+        "summary": "Un site complet en une nuit, du coucher au lever du soleil.",
+        "need": "La Nuit de l’Info donne un sujet au coucher du soleil et attend un site fini au lever du jour. Il fallait s’organiser vite, à huit, sans se marcher dessus.",
+        "did": [
+          "Construit des pages en Vue.js 3, avec Vite pour structurer le projet.",
+          "Travaillé en équipe sur un même dépôt GitHub pendant toute la nuit.",
+          "Mis le site en ligne sur mon propre domaine."
+        ],
+        "tech": ["Vue.js 3", "Vite", "JavaScript", "HTML", "CSS"],
+        "images": [{ "src": "projects/nird.jpg", "alt": "Page d’accueil du site de la Nuit de l’Info, sur fond étoilé", "width": 1400, "height": 686 }],
+        "github": "https://github.com/Quoicouteam/Nird",
+        "url": "https://nuitdelinfo.bessastien.fr"
+      },
+      {
+        "slug": "application-legrand",
+        "title": "Application métier pour Legrand",
+        "category": "web",
+        "tone": "mint",
+        "featured": true,
+        "when": "2025",
+        "summary": "Une interface Vue.js et une API Express pour un usage interne.",
+        "need": "Legrand avait besoin d’une application web interne, sûre et branchée sur son système d’information existant, avec des contraintes de vrai projet d’entreprise.",
+        "did": [
+          "Développé l’interface en Vue.js 3 et TypeScript.",
+          "Construit une API REST avec Node.js et Express, en séparant bien le front du back.",
+          "Soigné la sécurité des données et la gestion des accès.",
+          "Respecté les conventions de code et les délais de l’équipe."
+        ],
+        "tech": ["Vue.js 3", "TypeScript", "Node.js", "Express", "API REST"],
+        "images": []
+      },
+      {
+        "slug": "portfolio-et-design-system",
+        "title": "Ce portfolio et son design system",
+        "category": "web",
+        "tone": "lilac",
+        "featured": true,
+        "when": "2026",
+        "summary": "Angular, Bun et Storybook, de zéro, avec une identité en pâte à modeler.",
+        "need": "Je voulais un site qui me ressemble pour trouver un stage à l’étranger, en français et en anglais, et facile à tenir à jour.",
+        "did": [
+          "Créé un design system Angular de 15 composants, documenté dans Storybook.",
+          "Testé chaque composant, accessibilité comprise, dans une intégration continue.",
+          "Construit ce site en pages générées à l’avance, servies par Netlify.",
+          "Mis en ligne le tout sur mes sous-domaines, avec DNS chez OVH."
+        ],
+        "tech": ["Angular", "TypeScript", "Bun", "Storybook", "Vitest", "Netlify"],
+        "images": [{ "src": "projects/design_system.jpg", "alt": "Page d’accueil du design system dans Storybook, avec trois murs pastel", "width": 1400, "height": 820 }],
+        "github": "https://github.com/Bessastien/bessastien-portfolio",
+        "url": "https://ds.bessastien.fr"
+      },
+      {
+        "slug": "la-cosina",
+        "title": "La Cosina",
+        "category": "web",
+        "tone": "butter",
+        "when": "BUT Informatique",
+        "summary": "Un site pour partager ses recettes : comptes, favoris, commentaires.",
+        "need": "Un site dynamique de partage de recettes, où chacun peut créer un compte, publier, commenter et garder ses recettes préférées.",
+        "did": [
+          "Écrit une architecture MVC en PHP 8, sans framework.",
+          "Géré l’inscription, la connexion et les droits des utilisateurs.",
+          "Codé l’ajout, la modification et la suppression des recettes, les commentaires et les favoris.",
+          "Protégé les formulaires et utilisé des requêtes SQL préparées."
+        ],
+        "tech": ["PHP 8", "MySQL", "MVC", "HTML", "CSS", "JavaScript"],
+        "images": [{ "src": "projects/lacosina_home.jpg", "alt": "Liste des recettes de La Cosina, avec photos des plats", "width": 1400, "height": 677 }],
+        "github": "https://github.com/Bessastien/lacosina"
+      },
+      {
+        "slug": "latice",
+        "title": "Latice",
+        "category": "games",
+        "tone": "sky",
+        "when": "BUT Informatique",
+        "summary": "Le jeu de société Latice en version numérique, avec JavaFX.",
+        "need": "Adapter le jeu de société Latice sur ordinateur, avec ses règles et une interface agréable à la souris.",
+        "did": [
+          "Créé l’interface en JavaFX, avec le glisser-déposer des tuiles.",
+          "Programmé le moteur de règles et la vérification des coups.",
+          "Séparé modèle, vue et contrôleur, avec des patrons de conception (Observer, Factory, Strategy)."
+        ],
+        "tech": ["Java", "JavaFX", "MVC", "POO"],
+        "images": [{ "src": "projects/latice_game.jpg", "alt": "Plateau du jeu Latice avec des tuiles colorées", "width": 1400, "height": 819 }],
+        "github": "https://github.com/Bessastien/latice"
+      },
+      {
+        "slug": "cryptanalyse-vigenere",
+        "title": "Casser le chiffre de Vigenère",
+        "category": "software",
+        "tone": "peach",
+        "when": "BUT Informatique",
+        "summary": "Chiffrer, déchiffrer, et retrouver la clé sans la connaître.",
+        "need": "Écrire des outils pour chiffrer et déchiffrer avec Vigenère, puis casser un message sans connaître la clé.",
+        "did": [
+          "Codé le chiffrement et le déchiffrement avec clé.",
+          "Implémenté l’attaque de Kasiski pour trouver la longueur de la clé.",
+          "Utilisé l’analyse de fréquence des lettres pour retrouver le message.",
+          "Proposé une interface en console et documenté les algorithmes."
+        ],
+        "tech": ["Python", "Algorithmique", "Cryptographie"],
+        "images": [{ "src": "projects/crypto_tool.jpg", "alt": "Outil de cryptanalyse dans un terminal", "width": 1400, "height": 856 }],
+        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console"
+      },
+      {
+        "slug": "mini-jeux",
+        "title": "Mini-jeux",
+        "category": "games",
+        "tone": "mint",
+        "when": "BUT Informatique",
+        "summary": "Morpion, Puissance 4 et Allumettes, avec une IA et des scores.",
+        "need": "Regrouper plusieurs jeux classiques dans un même programme, jouables à deux ou contre l’ordinateur.",
+        "did": [
+          "Écrit trois jeux avec un code découpé en modules réutilisables.",
+          "Ajouté une IA simple pour le mode solo.",
+          "Centralisé les scores et vérifié chaque saisie des joueurs."
+        ],
+        "tech": ["Python", "POO", "Algorithmique"],
+        "images": [{ "src": "projects/minigames_menu.jpg", "alt": "Menu principal des mini-jeux", "width": 1400, "height": 882 }],
+        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs"
+      },
+      {
+        "slug": "simulation-ecosysteme",
+        "title": "Simulation d’écosystème",
+        "category": "software",
+        "tone": "lilac",
+        "when": "BUT Informatique",
+        "summary": "Des loups, des moutons, et l’équilibre qui s’installe (ou pas).",
+        "need": "Simuler des prédateurs et des proies sur une grille, pour voir comment les populations évoluent.",
+        "did": [
+          "Modélisé les animaux en classes, avec héritage.",
+          "Géré la faim, la reproduction, la chasse et les déplacements.",
+          "Affiché la simulation et les statistiques en console, avec des réglages."
+        ],
+        "tech": ["Python", "POO", "Simulation"],
+        "images": [{ "src": "projects/ecosystem_sim.jpg", "alt": "Grille de simulation avec loups et moutons", "width": 1362, "height": 1400 }],
+        "github": "https://github.com/Bessastien/ecosysteme"
+      },
+      {
+        "slug": "services-reseau",
+        "title": "Services réseau sous Linux",
+        "category": "network",
+        "tone": "butter",
+        "when": "BUT Informatique",
+        "summary": "DHCP, DNS et serveur web, installés et sécurisés à la main.",
+        "need": "Installer et configurer les services de base d’un réseau, pour qu’ils tiennent même si une machine tombe.",
+        "did": [
+          "Installé et configuré un serveur DHCP et un serveur DNS.",
+          "Déployé un serveur web Apache.",
+          "Mis en place la redondance et sécurisé les services.",
+          "Automatisé le déploiement avec des scripts et documenté le tout."
+        ],
+        "tech": ["Linux", "DHCP", "DNS", "Apache"],
+        "images": [],
+        "github": "https://github.com/Bessastien/sae2.03"
+      }
+    ]
+  },
+  "journey": {
+    "title": "Mon parcours",
+    "intro": "L’école, les projets qui ont compté, et les jobs qui m’ont appris à travailler avec les autres.",
+    "cvTitle": "Mon CV en PDF",
+    "cvs": [{ "label": "Français", "href": "cv/cv-sebastien-dabert-fr.pdf" }],
+    "timeline": [
+      { "period": "2028, entre février et août", "title": "Stage à l’étranger", "place": "Peut-être chez vous", "detail": "De 9 à 16 semaines en développement logiciel, pendant ma 2e année d’école d’ingénieur.", "tone": "mint" },
+      { "period": "Depuis 2026", "title": "ESIGELEC, école d’ingénieur", "place": "Développement logiciel, test et qualité", "detail": "Cycle ingénieur.", "tone": "peach" },
+      { "period": "2025", "title": "Application métier pour Legrand", "place": "Projet en partenariat avec l’entreprise", "detail": "Une interface Vue.js et une API Express pour un usage interne.", "tone": "lilac" },
+      { "period": "Décembre 2025", "title": "Nuit de l’Info", "place": "En équipe de 8", "detail": "Un site complet entre le coucher et le lever du soleil.", "tone": "butter" },
+      { "period": "Jusqu’en 2026", "title": "BUT Informatique", "place": "IUT", "detail": "Deux ans de bases solides : web, bases de données, Java, Python, réseau.", "tone": "sky" }
+    ],
+    "skillsTitle": "Compétences",
+    "skills": [
+      { "group": "Web", "tone": "peach", "items": ["Angular", "Vue.js 3", "TypeScript", "Node.js", "Express", "PHP 8", "HTML", "CSS"] },
+      { "group": "Logiciel et données", "tone": "mint", "items": ["Java", "JavaFX", "Python", "MySQL", "MVC", "POO"] },
+      { "group": "Systèmes et outils", "tone": "lilac", "items": ["Linux", "DHCP", "DNS", "Apache", "Git", "Storybook", "Vitest"] }
+    ],
+    "languagesTitle": "Langues parlées",
+    "languages": [{ "name": "Français", "level": "langue maternelle" }, { "name": "Anglais" }],
+    "otherTitle": "Autres expériences",
+    "otherIntro": "Des jobs hors informatique, où j’ai appris la rigueur et le travail en équipe.",
+    "other": [
+      { "period": "2025", "title": "Runner et service", "place": "Capfun" },
+      { "period": "2024 – 2025", "title": "Agent de quai", "place": "STEF, transport frigorifique" },
+      { "period": "2024", "title": "Agent contractuel", "place": "DGFIP, Finances publiques" },
+      { "period": "2022 – 2024", "title": "Agent des services techniques", "place": "Services techniques municipaux" }
+    ]
+  },
+  "contact": {
+    "title": "On en parle ?",
+    "intro": "Pour un stage, une question sur un projet, ou juste pour dire bonjour. Je réponds en français ou en anglais, en général sous 48 heures.",
+    "formTitle": "M’écrire un message",
+    "name": "Ton nom",
+    "namePlaceholder": "Ada Lovelace",
+    "email": "Ton e-mail",
+    "emailPlaceholder": "ada@exemple.com",
+    "emailHint": "Pour que je puisse te répondre, rien de plus.",
+    "message": "Ton message",
+    "messagePlaceholder": "Bonjour Sébastien, …",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "sent": "Message envoyé",
+    "sentDetail": "Merci ! Je te réponds vite.",
+    "failed": "Le message n’est pas parti. Réessaie, ou écris-moi directement par e-mail.",
+    "required": "Ce champ est à remplir.",
+    "invalidEmail": "Cette adresse e-mail ne semble pas complète.",
+    "elsewhere": "Ou ailleurs",
+    "channels": [
+      { "label": "E-mail", "value": "sebdab86@gmail.com", "href": "mailto:sebdab86@gmail.com", "tone": "peach" },
+      { "label": "LinkedIn", "value": "in/bessastien", "href": "https://www.linkedin.com/in/bessastien", "tone": "sky" },
+      { "label": "GitHub", "value": "Bessastien", "href": "https://github.com/Bessastien", "tone": "mint" }
+    ]
+  },
+  "notFound": {
+    "title": "Cette page s’est écroulée",
+    "text": "L’adresse ne mène nulle part. Le reste du site tient debout.",
+    "home": "Retour à l’accueil"
+  },
+  "footer": { "made": "Sébastien Dabert, développeur. Site construit avec", "ds": "mon design system" }
+}

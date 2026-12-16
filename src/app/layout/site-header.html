@@ -1,0 +1,62 @@
+@let t = i18n.t();
+<header class="bar">
+  <a class="brand" [routerLink]="i18n.link()" [attr.aria-label]="t.nav.home">
+    <bs-logo size="sm" />
+    <span class="name">Sébastien Dabert</span>
+  </a>
+
+  <nav class="pages" [attr.aria-label]="t.nav.menu">
+    @for (page of pages(); track page.path) {
+      <a
+        [routerLink]="i18n.link(page.path)"
+        routerLinkActive="is-active"
+        ariaCurrentWhenActive="page"
+        >{{ page.label }}</a
+      >
+    }
+  </nav>
+
+  <div class="tools">
+    <bs-language-switcher
+      [languages]="languages"
+      [current]="i18n.lang()"
+      (currentChange)="switchLanguage($event)"
+      [ariaLabel]="t.nav.language"
+    />
+    <bs-switch [checked]="theme.dark()" (checkedChange)="theme.set($event)">
+      <span class="sr">{{ t.nav.night }}</span>
+    </bs-switch>
+  </div>
+
+  <button type="button" class="menu-button" (click)="menuOpen.set(true)" aria-haspopup="dialog">
+    {{ t.nav.menu }}
+  </button>
+</header>
+
+<bs-sheet [title]="t.nav.menu" [(open)]="menuOpen">
+  <nav class="sheet-pages" [attr.aria-label]="t.nav.menu">
+    <a [routerLink]="i18n.link()" (click)="menuOpen.set(false)">{{ t.nav.home }}</a>
+    @for (page of pages(); track page.path) {
+      <a
+        [routerLink]="i18n.link(page.path)"
+        routerLinkActive="is-active"
+        ariaCurrentWhenActive="page"
+        (click)="menuOpen.set(false)"
+        >{{ page.label }}</a
+      >
+    }
+  </nav>
+  <div class="sheet-tools">
+    <bs-language-switcher
+      [languages]="languages"
+      [current]="i18n.lang()"
+      (currentChange)="switchLanguage($event)"
+      [ariaLabel]="t.nav.language"
+      variant="tilted"
+    />
+    <bs-switch [checked]="theme.dark()" (checkedChange)="theme.set($event)">{{
+      t.nav.night
+    }}</bs-switch>
+  </div>
+  <button type="button" class="close" (click)="menuOpen.set(false)">{{ t.nav.close }}</button>
+</bs-sheet>

@@ -1,0 +1,54 @@
+import { DOCUMENT, Injectable, inject } from '@angular/core';
+import { Meta, Title } from '@angular/platform-browser';
+import { LANGS } from './content';
+import { I18n } from './i18n';
+
+const ORIGIN = 'https://portfolio.bessastien.fr';
+
+/** Titre, description, langue du document et liens vers les autres langues. */
+@Injectable({ providedIn: 'root' })
+export class Seo {
+  private readonly title = inject(Title);
+  private readonly meta = inject(Meta);
+  private readonly document = inject(DOCUMENT);
+  private readonly i18n = inject(I18n);
+
+  /** `path` : la fin de l'adresse sans la langue, par exemple `projects/latice`. */
+  set(pageTitle: string, path: string, description?: string): void {
+    const t = this.i18n.t();
+    const lang = this.i18n.lang();
+    const fullTitle =
+      pageTitle === t.meta.siteName ? pageTitle : `${pageTitle} · ${t.meta.siteName}`;
+    const desc = description ?? t.meta.description;
+    const url = this.url(lang, path);
+
+    this.document.documentElement.lang = lang;
+    this.title.setTitle(fullTitle);
+    this.meta.updateTag({ name: 'description', content: desc });
+    this.meta.updateTag({ property: 'og:title', content: fullTitle });
+    this.meta.updateTag({ property: 'og:description', content: desc });
+    this.meta.updateTag({ property: 'og:url', content: url });
+    this.meta.updateTag({ property: 'og:locale', content: lang === 'fr' ? 'fr_FR' : 'en_GB' });
+    if (path === '404') this.meta.updateTag({ name: 'robots', content: 'noindex' });
+    else this.meta.removeTag('name="robots"');
+
+    const head = this.document.head;
+    head.querySelectorAll('link[data-seo]').forEach((el) => el.remove());
+    this.addLink('canonical', url);
+    for (const other of LANGS) this.addLink('alternate', this.url(other, path), other);
+    this.addLink('alternate', this.url('en', path), 'x-default');
+  }
+
+  private url(lang: string, path: string): string {
+    return `${ORIGIN}/${lang}${path ? '/' + path : ''}`;
+  }
+
+  private addLink(rel: string, href: string, hreflang?: string): void {
+    const link = this.document.createElement('link');
+    link.rel = rel;
+    link.href = href;
+    if (hreflang) link.hreflang = hreflang;
+    link.setAttribute('data-seo', '');
+    this.document.head.appendChild(link);
+  }
+}
