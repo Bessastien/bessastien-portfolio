@@ -1,0 +1,57 @@
+@let t = i18n.t();
+<div class="pf-page">
+  <section class="hero">
+    <div class="intro">
+      <p class="bubble">{{ t.home.lookingFor }}</p>
+      <h1 class="title">
+        <bs-squish-text [text]="t.home.hello" />
+        <bs-squish-text class="name" [text]="t.home.name + '.'" />
+      </h1>
+      <p class="pf-lead">{{ t.home.intro }}</p>
+      <div class="actions">
+        <a bsButton [routerLink]="i18n.link('projects')">{{ t.home.seeProjects }}</a>
+        <a bsButton variant="secondary" [href]="t.journey.cvs[0].href" download>{{
+          t.home.downloadCv
+        }}</a>
+      </div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      @for (shot of shots(); track shot.src; let i = $index) {
+        <span class="sheet" [class.second]="i === 1">
+          <img [src]="shot.src" alt="" [width]="shot.width" [height]="shot.height" />
+        </span>
+      }
+    </div>
+  </section>
+
+  <section class="featured" aria-labelledby="featured-title">
+    <div class="section-head">
+      <h2 id="featured-title" class="pf-section-title">{{ t.home.featuredTitle }}</h2>
+      <a class="more" [routerLink]="i18n.link('projects')">{{ t.home.allProjects }}</a>
+    </div>
+    <ul class="walls">
+      @for (project of featured(); track project.slug; let i = $index) {
+        <li><pf-project-wall [project]="project" [index]="i" /></li>
+      }
+    </ul>
+  </section>
+
+  <section class="bottom">
+    <div class="tools">
+      <h2 class="pf-section-title">{{ t.home.toolsTitle }}</h2>
+      <ul class="pf-badges">
+        @for (tool of t.home.tools; track tool; let i = $index) {
+          <li>
+            <bs-badge [tone]="badgeTones[i % badgeTones.length]">{{ tool }}</bs-badge>
+          </li>
+        }
+      </ul>
+      <a class="more" [routerLink]="i18n.link('journey')">{{ t.home.toolsMore }}</a>
+    </div>
+    <div class="cta">
+      <h2 class="pf-section-title">{{ t.home.ctaTitle }}</h2>
+      <p>{{ t.home.ctaText }}</p>
+      <a bsButton [routerLink]="i18n.link('contact')">{{ t.home.ctaWrite }}</a>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,7 @@
+# Accueil : français pour les navigateurs en français, anglais sinon
+/  /fr  302!  Language=fr
+/  /en  302!
+
+# Pages inconnues : la page 404 dans la bonne langue
+/fr/*  /fr/404/index.html  404
+/*  /en/404/index.html  404

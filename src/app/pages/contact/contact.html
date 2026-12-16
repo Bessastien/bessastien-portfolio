@@ -1,0 +1,91 @@
+@let t = i18n.t().contact;
+<div class="pf-page layout">
+  <div class="intro">
+    <h1 class="pf-title">{{ t.title }}</h1>
+    <p class="pf-lead">{{ t.intro }}</p>
+
+    <h2 class="elsewhere">{{ t.elsewhere }}</h2>
+    <ul class="channels">
+      @for (channel of t.channels; track channel.label; let i = $index) {
+        <li>
+          <a
+            bsWall
+            [href]="channel.href"
+            [heading]="channel.label"
+            [tone]="channel.tone"
+            [tilt]="i % 2 ? '1deg' : '-1deg'"
+            height="auto"
+          >
+            {{ channel.value }}
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+
+  <form
+    class="form"
+    name="contact"
+    method="POST"
+    data-netlify="true"
+    netlify-honeypot="bot-field"
+    novalidate
+    (submit)="send($event)"
+    [attr.aria-labelledby]="'form-title'"
+  >
+    <h2 id="form-title" class="form-title">{{ t.formTitle }}</h2>
+    <input type="hidden" name="form-name" value="contact" />
+    <input type="hidden" name="language" [value]="i18n.lang()" />
+    <p class="honeypot" aria-hidden="true">
+      <label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+    </p>
+
+    <bs-field [label]="t.name" [error]="tried() ? errors().name : ''">
+      <input
+        bsInput
+        name="name"
+        autocomplete="name"
+        [placeholder]="t.namePlaceholder"
+        [value]="name()"
+        (input)="name.set(value($event))"
+        required
+      />
+    </bs-field>
+    <bs-field [label]="t.email" [hint]="t.emailHint" [error]="tried() ? errors().email : ''">
+      <input
+        bsInput
+        type="email"
+        name="email"
+        autocomplete="email"
+        [placeholder]="t.emailPlaceholder"
+        [value]="email()"
+        (input)="email.set(value($event))"
+        required
+      />
+    </bs-field>
+    <bs-field [label]="t.message" [error]="tried() ? errors().message : ''">
+      <textarea
+        bsInput
+        name="message"
+        rows="6"
+        [placeholder]="t.messagePlaceholder"
+        [value]="message()"
+        (input)="message.set(value($event))"
+        required
+      ></textarea>
+    </bs-field>
+
+    <div class="send">
+      <button bsButton type="submit" [disabled]="status() === 'sending'">
+        {{ status() === 'sending' ? t.sending : t.send }}
+      </button>
+      <div class="status" aria-live="polite">
+        @if (status() === 'sent') {
+          <bs-toast [title]="t.sent" [detail]="t.sentDetail" />
+        } @else if (status() === 'failed') {
+          <p class="failed" role="alert">{{ t.failed }}</p>
+        }
+      </div>
+    </div>
+  </form>
+</div>

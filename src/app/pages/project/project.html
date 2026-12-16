@@ -1,0 +1,119 @@
+@let t = i18n.t().projects;
+@if (project(); as p) {
+  <article class="pf-page" [attr.data-tone]="p.tone">
+    <a class="back" [routerLink]="i18n.link('projects')">{{ t.back }}</a>
+
+    <header class="head">
+      <div>
+        <h1 class="pf-title">{{ p.title }}</h1>
+        <p class="pf-lead">{{ p.summary }}</p>
+        <ul class="pf-badges tech">
+          @for (tech of p.tech; track tech) {
+            <li>
+              <bs-badge tone="butter">{{ tech }}</bs-badge>
+            </li>
+          }
+        </ul>
+      </div>
+      <dl class="facts">
+        <dt>{{ t.when }}</dt>
+        <dd>{{ p.when }}</dd>
+        @if (p.team) {
+          <dt>{{ t.team }}</dt>
+          <dd>{{ p.team }}</dd>
+        }
+        @if (p.role) {
+          <dt>{{ t.role }}</dt>
+          <dd>{{ p.role }}</dd>
+        }
+        @if (p.github || p.url) {
+          <dt>{{ t.links }}</dt>
+          <dd class="links">
+            @if (p.url) {
+              <a [href]="p.url">{{ t.site }}</a>
+            }
+            @if (p.github) {
+              <a [href]="p.github">{{ t.code }}</a>
+            }
+          </dd>
+        }
+      </dl>
+    </header>
+
+    <figure class="hero-shot">
+      @if (p.images[0]; as image) {
+        <img
+          class="pf-shot"
+          [src]="image.src"
+          [alt]="image.alt"
+          [width]="image.width"
+          [height]="image.height"
+          fetchpriority="high"
+        />
+      } @else {
+        <span class="no-shot"><bs-logo size="lg" tone="ink" /></span>
+      }
+    </figure>
+
+    <div class="story">
+      <section>
+        <h2 class="pf-section-title">{{ t.need }}</h2>
+        <p>{{ p.need }}</p>
+      </section>
+      <section>
+        <h2 class="pf-section-title">{{ t.did }}</h2>
+        <ul class="did">
+          @for (item of p.did; track $index) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </section>
+      @if (p.learned) {
+        <section>
+          <h2 class="pf-section-title">{{ t.learned }}</h2>
+          <p>{{ p.learned }}</p>
+        </section>
+      }
+    </div>
+
+    @if (p.images.length > 1) {
+      <section class="gallery">
+        <h2 class="pf-section-title">{{ t.gallery }}</h2>
+        <ul>
+          @for (image of p.images.slice(1); track image.src) {
+            <li>
+              <img
+                class="pf-shot"
+                [src]="image.src"
+                [alt]="image.alt"
+                [width]="image.width"
+                [height]="image.height"
+                loading="lazy"
+              />
+            </li>
+          }
+        </ul>
+      </section>
+    }
+
+    <nav class="neighbours" [attr.aria-label]="t.back">
+      @if (previous(); as prev) {
+        <a [routerLink]="i18n.link('projects', prev.slug)" [attr.data-tone]="prev.tone" rel="prev">
+          <span class="dir">{{ t.previous }}</span>
+          <span class="name">{{ prev.title }}</span>
+        </a>
+      }
+      @if (next(); as nxt) {
+        <a [routerLink]="i18n.link('projects', nxt.slug)" [attr.data-tone]="nxt.tone" rel="next">
+          <span class="dir">{{ t.next }}</span>
+          <span class="name">{{ nxt.title }}</span>
+        </a>
+      }
+    </nav>
+    <p class="cta">
+      <a bsButton [routerLink]="i18n.link('contact')">{{ i18n.t().home.ctaWrite }}</a>
+    </p>
+  </article>
+} @else {
+  <pf-not-found />
+}
