@@ -24,7 +24,7 @@
     "seeProjects": "See my projects",
     "downloadCv": "Download my CV",
     "featuredTitle": "Three projects to start with",
-    "allProjects": "See all 9 projects",
+    "allProjects": "See all 11 projects",
     "toolsTitle": "What I use",
     "tools": [
       "C#",
@@ -78,42 +78,82 @@
         "featured": true,
         "when": "December 2025",
         "team": "8 people",
-        "summary": "A full website in one night, from sunset to sunrise.",
-        "need": "The Nuit de l’Info is a French coding night: you get a brief at sunset and must ship a working site by sunrise. Eight of us had to get organised fast without stepping on each other.",
+        "summary": "A game-like site about digital sovereignty, built overnight by eight of us.",
+        "need": "The 2025 Nuit de l’Info brief asked how schools can stand up to Big Tech. Our team answered with a skill tree to explore, quizzes and hidden mini-games, all to finish before sunrise.",
         "did": [
-          "Built pages with Vue.js 3, using Vite to structure the project.",
-          "Worked as a team on one GitHub repository all night long.",
-          "Put the site online on my own domain."
+          "Set up the project structure in Vue 3 and Vite, with routing and the skill tree.",
+          "Added the audio visualizer, a side branch of the tree, and integrated the hidden Snake game.",
+          "Wrote a reset tool for the progress state, handy for testing the site during the night.",
+          "Wrote the README and put the site online on my own domain."
         ],
-        "tech": ["Vue.js 3", "Vite", "JavaScript", "HTML", "CSS"],
+        "tech": [
+          "Vue.js 3",
+          "Vite",
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
         "images": [
           {
             "src": "projects/nird.jpg",
             "alt": "Home page of the Nuit de l’Info site, on a starry background",
             "width": 1400,
             "height": 686
+          },
+          {
+            "src": "projects/nird_tree.jpg",
+            "alt": "The site’s skill tree, with branches to unlock",
+            "width": 1400,
+            "height": 820
           }
         ],
         "github": "https://github.com/Quoicouteam/Nird",
-        "url": "https://nuitdelinfo.bessastien.fr"
+        "url": "https://nuitdelinfo.bessastien.fr",
+        "role": "Front-end developer",
+        "learned": "Working on one repository with several people for hours calls for small commits and frequent merges. I also learned to split a site into components that each person can change without blocking the others."
       },
       {
         "slug": "application-legrand",
-        "title": "Business app for Legrand",
+        "title": "Work-instruction editor for Legrand",
         "category": "web",
         "tone": "mint",
         "featured": true,
-        "when": "2025",
-        "summary": "A Vue.js interface and an Express API for internal use.",
-        "need": "Legrand needed a secure internal web app plugged into its existing information system, with the constraints of a real company project.",
+        "when": "December 2025 to April 2026, 2nd-year degree project",
+        "summary": "A web app to write, draw and print work instructions for Legrand’s workshops.",
+        "need": "A degree project set by Legrand. Operators follow work instructions: numbered steps with text, pictures and diagrams. The team needed a tool to create them, save them in a database, and read or print them in the workshop.",
         "did": [
-          "Developed the interface with Vue.js 3 and TypeScript.",
-          "Built a REST API with Node.js and Express, keeping front and back cleanly apart.",
-          "Took care of data security and access control.",
-          "Followed the team’s coding standards and deadlines."
+          "Built the drawing area of each step with Fabric.js: shapes, arrows, colours, layer order and toolbar.",
+          "Handled images: upload, cropping, converting unsupported formats and drag-and-drop sorting.",
+          "Connected the Vue interface to the Express API, with autosave and a warning before leaving unsaved work.",
+          "Wrote a large share of the client unit tests with Vitest, and the image upload route on the server."
         ],
-        "tech": ["Vue.js 3", "TypeScript", "Node.js", "Express", "REST API"],
-        "images": []
+        "tech": [
+          "Vue.js 3",
+          "TypeScript",
+          "Pinia",
+          "Fabric.js",
+          "Express",
+          "Prisma",
+          "SQL Server",
+          "Vitest"
+        ],
+        "images": [
+          {
+            "src": "projects/legrand_reader.jpg",
+            "alt": "Reader mode: three steps, one with a diagram, and a ×4 repeat",
+            "width": 1470,
+            "height": 719
+          },
+          {
+            "src": "projects/legrand_editor.jpg",
+            "alt": "The editor: formatted text and the drawing area of step 1",
+            "width": 1470,
+            "height": 719
+          }
+        ],
+        "team": "5 people",
+        "role": "Front-end developer, top contributor",
+        "learned": "I learned to work as a team of five on one repository, with branches, pull requests and code reviews. The drawing area also taught me to keep a complex state consistent between the screen, autosave and the server."
       },
       {
         "slug": "portfolio-et-design-system",
@@ -130,7 +170,14 @@
           "Built this site as pages generated ahead of time and served by Netlify.",
           "Put everything online on my subdomains, with DNS at OVH."
         ],
-        "tech": ["Angular", "TypeScript", "Bun", "Storybook", "Vitest", "Netlify"],
+        "tech": [
+          "Angular",
+          "TypeScript",
+          "Bun",
+          "Storybook",
+          "Vitest",
+          "Netlify"
+        ],
         "images": [
           {
             "src": "projects/design_system.jpg",
@@ -143,20 +190,117 @@
         "url": "https://ds.bessastien.fr"
       },
       {
+        "slug": "site-cftc-chu-poitiers",
+        "title": "CFTC union site for Poitiers University Hospital",
+        "category": "web",
+        "tone": "sky",
+        "featured": false,
+        "when": "2026",
+        "summary": "A public website and a private admin area so the CFTC union section at Poitiers University Hospital can publish news and documents.",
+        "need": "The union section wanted to inform hospital staff: news, flyers, team, contacts. Two or three representatives had to be able to update everything without a developer.",
+        "did": [
+          "Developed the public site in Vue 3: news with search, flyers, team, contact, in French and English.",
+          "Built an MVC API (controllers, services, repositories) with PostgreSQL and Supabase Auth.",
+          "Created a private admin area with two roles (manager, president), email invitations and password reset.",
+          "Added PDF and image upload, a PDF viewer with preview, and image optimisation before upload.",
+          "Deployed a preproduction on Netlify, with CSRF protection, security headers and automated tests."
+        ],
+        "learned": "I learned to build a complete backend with real authentication and role-based permissions. I also saw that a site for non-technical users needs a clear admin area and precise deployment docs.",
+        "tech": [
+          "Vue 3",
+          "Bun",
+          "PostgreSQL",
+          "Supabase",
+          "Netlify",
+          "PDF.js",
+          "Vite"
+        ],
+        "images": [
+          {
+            "src": "projects/cftc_home.jpg",
+            "alt": "Home page of the CFTC site at Poitiers University Hospital",
+            "width": 1400,
+            "height": 820
+          },
+          {
+            "src": "projects/cftc_admin.jpg",
+            "alt": "Sign-in page of the admin area",
+            "width": 1400,
+            "height": 820
+          },
+          {
+            "src": "projects/cftc_flyers.jpg",
+            "alt": "Flyers and documents page, with search and filter",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "url": "https://cftc-chu-poitiers.netlify.app",
+        "team": "Personal project, solo",
+        "role": "Everything, from design to going live"
+      },
+      {
+        "slug": "appli-mobile-ski",
+        "title": "SkiApp, mobile app",
+        "category": "software",
+        "tone": "butter",
+        "featured": false,
+        "when": "March 2026, 2nd-year degree project",
+        "summary": "A .NET MAUI app to browse ski resorts with their live temperature.",
+        "need": "A computer science degree project: build a mobile app step by step with .NET MAUI. It lists ski resorts, shows the weather and lets you add new ones.",
+        "did": [
+          "Developed the app in C# with the MVVM pattern and CommunityToolkit.Mvvm.",
+          "Stored the resorts in a SQLite database with Entity Framework Core.",
+          "Called the Open-Meteo API to show the current temperature of each resort.",
+          "Added image search through the Unsplash API and device location to fill in a resort.",
+          "Created a tools page with an altitude converter and a pre-departure checklist."
+        ],
+        "learned": "I learned to structure a mobile app with MVVM and to call external APIs without freezing the interface. I also saw how to handle network errors so the screen stays usable.",
+        "tech": [
+          "C#",
+          ".NET MAUI",
+          "MVVM",
+          "EF Core",
+          "SQLite",
+          "Open-Meteo",
+          "Unsplash API"
+        ],
+        "images": [
+          {
+            "src": "projects/maui_screens.jpg",
+            "alt": "Three SkiApp screens on iPhone: resorts with their temperature, adding a resort, skier tools",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "github": "https://github.com/Bessastien/mobileAppMAUI",
+        "team": "Solo",
+        "role": "The whole project"
+      },
+      {
         "slug": "la-cosina",
         "title": "La Cosina",
         "category": "web",
         "tone": "butter",
-        "when": "Computer science degree",
-        "summary": "A site to share recipes: accounts, favourites, comments.",
-        "need": "A dynamic recipe sharing site where anyone can sign up, publish, comment and keep their favourite recipes.",
+        "when": "2025–2026, second year (BUT 2)",
+        "summary": "A traditional recipe site with accounts, favourites and comments, in PHP.",
+        "need": "PHP practical work (module R3.01). Build a recipe site where users can log in, submit recipes, comment on them and save favourites.",
         "did": [
-          "Wrote an MVC architecture in PHP 8, without a framework.",
-          "Handled sign up, log in and user permissions.",
-          "Coded creating, editing and deleting recipes, plus comments and favourites.",
-          "Secured the forms and used prepared SQL statements."
+          "Wrote the site in PHP with an MVC architecture, without a framework.",
+          "Handled sign up, log in and permissions: visitor, user, administrator.",
+          "Coded recipes, comments and favourites, with approval by the administrator.",
+          "Added live search and a filter by dish type, in JavaScript.",
+          "Secured the site with prepared statements, htmlspecialchars and hashed passwords."
         ],
-        "tech": ["PHP 8", "MySQL", "MVC", "HTML", "CSS", "JavaScript"],
+        "tech": [
+          "PHP",
+          "MySQL",
+          "MVC",
+          "JavaScript",
+          "Bootstrap",
+          "HTML",
+          "CSS"
+        ],
         "images": [
           {
             "src": "projects/lacosina_home.jpg",
@@ -165,22 +309,33 @@
             "height": 677
           }
         ],
-        "github": "https://github.com/Bessastien/lacosina"
+        "github": "https://github.com/Bessastien/lacosina",
+        "team": "Solo project",
+        "role": "Sole developer",
+        "learned": "I learned to structure a PHP site with an MVC pattern and to secure forms. I also learned to handle roles and approval before publishing."
       },
       {
         "slug": "latice",
         "title": "Latice",
         "category": "games",
         "tone": "sky",
-        "when": "Computer science degree",
-        "summary": "The Latice board game as a desktop app, built with JavaFX.",
-        "need": "Bring the Latice board game to the computer, with its rules and an interface that feels good with a mouse.",
+        "when": "2025, first year (BUT 1)",
+        "summary": "The Latice board game as a desktop app, built with Java and JavaFX.",
+        "need": "First-year project. Bring the Latice board game to the computer, with its rules, first as a console version and then with a graphical interface.",
         "did": [
-          "Built the JavaFX interface, with drag and drop for the tiles.",
-          "Programmed the rules engine and move validation.",
-          "Split model, view and controller, with design patterns (Observer, Factory, Strategy)."
+          "Created the first game classes: tiles, draw pile, decks and dealing to the players.",
+          "Built a large part of the JavaFX interface: player turns, tile placement, score counting, an error message for invalid placements.",
+          "Added music and sound effects, with a list to pick the music.",
+          "Wrote unit tests and fixed code quality issues.",
+          "Wrote the project README."
         ],
-        "tech": ["Java", "JavaFX", "MVC", "OOP"],
+        "tech": [
+          "Java",
+          "JavaFX",
+          "Git",
+          "JUnit",
+          "OOP"
+        ],
         "images": [
           {
             "src": "projects/latice_game.jpg",
@@ -189,47 +344,70 @@
             "height": 819
           }
         ],
-        "github": "https://github.com/Bessastien/latice"
+        "github": "https://github.com/Bessastien/latice",
+        "team": "Team of 5",
+        "role": "Developer, JavaFX interface and game rules",
+        "learned": "I learned to work as a team of 5 on one Git repository, with branches and pull requests. I also learned to keep the game logic separate from the interface."
       },
       {
         "slug": "cryptanalyse-vigenere",
         "title": "Breaking the Vigenère cipher",
         "category": "software",
         "tone": "peach",
-        "when": "Computer science degree",
-        "summary": "Encrypt, decrypt, and find the key without knowing it.",
-        "need": "Write tools to encrypt and decrypt with Vigenère, then break a message without knowing the key.",
+        "when": "Second year of the BUT Computer Science degree, September 2025",
+        "summary": "Encrypt, decrypt, and find the key length without knowing the key.",
+        "need": "Program the Vigenère cipher, then attack it. Kasiski analysis estimates the key length from the ciphertext alone.",
         "did": [
-          "Coded encryption and decryption with a known key.",
-          "Implemented the Kasiski attack to find the key length.",
-          "Used letter frequency analysis to recover the message.",
-          "Offered a console interface and documented the algorithms."
+          "Coded encryption and decryption with a key, keeping case and punctuation.",
+          "Implemented Kasiski analysis. It finds repeated fragments and takes the GCD of their distances.",
+          "Built a colored console menu, with keyboard input or reading from a file.",
+          "Split the code into modules (cipher, Kasiski, tools, style) and wrote a rules and help page."
         ],
-        "tech": ["Python", "Algorithms", "Cryptography"],
+        "tech": [
+          "Python",
+          "Algorithms",
+          "Cryptography",
+          "Colorama"
+        ],
         "images": [
           {
             "src": "projects/crypto_tool.jpg",
             "alt": "Cryptanalysis tool in a terminal",
             "width": 1400,
             "height": 856
+          },
+          {
+            "src": "projects/vigenere_kasiski.jpg",
+            "alt": "Result of a Kasiski analysis in the console",
+            "width": 627,
+            "height": 234
           }
         ],
-        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console"
+        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console",
+        "team": "Pair project",
+        "role": "Half of the work, shared equally",
+        "learned": "I saw how a structural weakness in a cipher shows up with a bit of statistics. I also learned to split a console program into simple modules that are easy to read."
       },
       {
         "slug": "mini-jeux",
         "title": "Mini games",
         "category": "games",
         "tone": "mint",
-        "when": "Computer science degree",
-        "summary": "Tic-tac-toe, Connect 4 and Nim, with an AI and scores.",
-        "need": "Gather several classic games in one program, playable by two people or against the computer.",
+        "when": "First year of the BUT Computer Science degree (SAE 1.01 and 1.02), December 2024 to January 2025",
+        "summary": "Nim, number guessing, tic-tac-toe and Connect 4, with bots and scores.",
+        "need": "Build a console program of mini games for two players, with player profiles and rankings.",
         "did": [
-          "Wrote three games with code split into reusable modules.",
-          "Added a simple AI for single player mode.",
-          "Kept scores in one place and checked every player input."
+          "Coded four games (Nim, number guessing, tic-tac-toe, Connect 4), each in its own module.",
+          "Wrote bots with several difficulty levels, playable against a person or against each other.",
+          "Added player and score management, saved with pickle.",
+          "Checked inputs and tested valid and invalid cases with test runs."
         ],
-        "tech": ["Python", "OOP", "Algorithms"],
+        "tech": [
+          "Python",
+          "Algorithms",
+          "Modules",
+          "Pickle"
+        ],
         "images": [
           {
             "src": "projects/minigames_menu.jpg",
@@ -238,22 +416,30 @@
             "height": 882
           }
         ],
-        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs"
+        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs",
+        "team": "Pair project",
+        "role": "Building the games, the bots and the scores",
+        "learned": "I learned to organize a project of several thousand lines into modules, and to share it between two people. Writing bots of different levels also pushed me to keep game logic apart from display."
       },
       {
         "slug": "simulation-ecosysteme",
         "title": "Ecosystem simulation",
         "category": "software",
         "tone": "lilac",
-        "when": "Computer science degree",
+        "when": "High school, NSI computer science course, October 2023 to February 2024",
         "summary": "Wolves, sheep, and the balance that settles in (or not).",
-        "need": "Simulate predators and prey on a grid to watch how the populations change.",
+        "need": "NSI course project. Simulate a meadow with sheep and wolves, turn by turn, to see how the populations change.",
         "did": [
-          "Modelled the animals as classes, with inheritance.",
-          "Handled hunger, breeding, hunting and movement.",
-          "Showed the simulation and statistics in the console, with settings."
+          "Modelled the meadow as a grid, with a grass level from 0 to 9 that regrows each turn.",
+          "Coded sheep and wolves as classes, with energy, hunger, movement and breeding.",
+          "Programmed the wolves to head for the nearest sheep.",
+          "Added settings at launch and a console display, with births and deaths."
         ],
-        "tech": ["Python", "OOP", "Simulation"],
+        "tech": [
+          "Python",
+          "OOP",
+          "Simulation"
+        ],
         "images": [
           {
             "src": "projects/ecosystem_sim.jpg",
@@ -262,25 +448,39 @@
             "height": 1400
           }
         ],
-        "github": "https://github.com/Bessastien/ecosysteme"
+        "github": "https://github.com/Bessastien/ecosysteme",
+        "team": "High school project",
+        "role": "Predator and prey simulation in Python",
+        "learned": "This was my first object-oriented project. I saw that a few simple rules are enough to produce a global behavior that is hard to predict."
       },
       {
         "slug": "services-reseau",
-        "title": "Network services on Linux",
+        "title": "Network services and subnets",
         "category": "network",
         "tone": "butter",
-        "when": "Computer science degree",
-        "summary": "DHCP, DNS and a web server, set up and secured by hand.",
-        "need": "Install and configure the core services of a network so they keep running even if a machine goes down.",
+        "when": "2025, first year (BUT 1)",
+        "summary": "A simulated company network built with Kathará: subnets, DHCP, SSH and FTP.",
+        "need": "First-year project (SAÉ 2.03). Split the 172.23.196.0/22 range into subnets and set up the services of a software company's network.",
         "did": [
-          "Installed and configured a DHCP server and a DNS server.",
-          "Deployed an Apache web server.",
-          "Set up redundancy and secured the services.",
-          "Automated deployment with scripts and documented everything."
+          "Split the private range into zones: staff, clients, servers and routers.",
+          "Described the network in Kathará, with machines, routers and their interfaces.",
+          "Configured a DHCP server for the client machines.",
+          "Installed and tested an FTP server (vsftpd) and an SSH connection.",
+          "Checked the traffic with ping and Wireshark, then wrote the README."
         ],
-        "tech": ["Linux", "DHCP", "DNS", "Apache"],
+        "tech": [
+          "Kathará",
+          "Linux",
+          "DHCP",
+          "SSH",
+          "FTP",
+          "Wireshark"
+        ],
         "images": [],
-        "github": "https://github.com/Bessastien/sae2.03"
+        "github": "https://github.com/Bessastien/sae2.03",
+        "team": "Pair project",
+        "role": "The full network configuration",
+        "learned": "I learned to compute subnets and to configure routers and services on Linux. I also learned to check a network with Wireshark."
       }
     ]
   },
@@ -336,7 +536,14 @@
       {
         "group": "Languages",
         "tone": "peach",
-        "items": ["C#", "Java", "Python", "SQL", "C++", "TypeScript"]
+        "items": [
+          "C#",
+          "Java",
+          "Python",
+          "SQL",
+          "C++",
+          "TypeScript"
+        ]
       },
       {
         "group": "Web",
@@ -370,7 +577,13 @@
       {
         "group": "Methods",
         "tone": "butter",
-        "items": ["Agile, Scrum", "Software testing", "SOLID", "MVC", "Project management"]
+        "items": [
+          "Agile, Scrum",
+          "Software testing",
+          "SOLID",
+          "MVC",
+          "Project management"
+        ]
       }
     ],
     "languagesTitle": "Languages I speak",
