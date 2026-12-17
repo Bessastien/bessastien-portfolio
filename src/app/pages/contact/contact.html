@@ -11,6 +11,7 @@
           <a
             bsWall
             [href]="channel.href"
+            [pfExternal]="!channel.href.startsWith('mailto:')"
             [heading]="channel.label"
             [tone]="channel.tone"
             [tilt]="i % 2 ? '1deg' : '-1deg'"
@@ -80,12 +81,17 @@
         {{ status() === 'sending' ? t.sending : t.send }}
       </button>
       <div class="status" aria-live="polite">
-        @if (status() === 'sent') {
-          <bs-toast [title]="t.sent" [detail]="t.sentDetail" />
-        } @else if (status() === 'failed') {
+        @if (status() === 'failed') {
           <p class="failed" role="alert">{{ t.failed }}</p>
         }
       </div>
     </div>
   </form>
+</div>
+
+<!-- Confirmation d'envoi, posée en bas à droite de l'écran -->
+<div class="toast-zone" aria-live="polite">
+  @if (status() === 'sent') {
+    <bs-toast [title]="t.sent" [detail]="t.sentDetail" />
+  }
 </div>

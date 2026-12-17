@@ -46,3 +46,6 @@ Thumbs.db
 # Fichiers locaux de Claude, jamais envoyés
 CLAUDE.md
 .claude/
+
+# Local Netlify folder
+.netlify

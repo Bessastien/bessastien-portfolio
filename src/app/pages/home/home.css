@@ -1,8 +1,5 @@
 .hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  align-items: center;
-  gap: var(--bs-space-7);
+  max-width: 880px;
   padding-block: var(--bs-space-5) var(--bs-space-8);
 }
 .bubble {
@@ -29,40 +26,6 @@
   flex-wrap: wrap;
   gap: var(--bs-space-3);
   margin-top: var(--bs-space-6);
-}
-
-.stack {
-  position: relative;
-  aspect-ratio: 1 / 0.9;
-}
-.sheet {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 82%;
-  padding: 12px;
-  border-radius: var(--bs-radius-blob);
-  background: var(--bs-mint);
-  box-shadow:
-    0 8px 0 var(--bs-mint-edge),
-    var(--bs-shadow-float);
-  transform: rotate(3deg);
-}
-.sheet.second {
-  top: auto;
-  right: auto;
-  bottom: 0;
-  left: 0;
-  background: var(--bs-peach);
-  box-shadow:
-    0 8px 0 var(--bs-peach-edge),
-    var(--bs-shadow-float);
-  transform: rotate(-3deg);
-}
-.sheet img {
-  display: block;
-  width: 100%;
-  border-radius: 18px;
 }
 
 .section-head {
@@ -120,14 +83,6 @@
 }
 
 @media (max-width: 960px) {
-  .hero {
-    grid-template-columns: 1fr;
-  }
-  .stack {
-    max-width: 520px;
-    width: 100%;
-    justify-self: center;
-  }
   .walls {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -138,9 +93,6 @@
 @media (max-width: 640px) {
   .walls {
     grid-template-columns: 1fr;
-  }
-  .stack {
-    display: none;
   }
   .hero {
     padding-bottom: var(--bs-space-7);

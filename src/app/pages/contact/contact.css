@@ -54,6 +54,26 @@
   font-weight: 600;
 }
 
+.toast-zone {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+}
+.toast-zone bs-toast {
+  animation: pop var(--bs-duration-md) var(--bs-ease-elastic);
+}
+@keyframes pop {
+  from {
+    transform: translateY(24px) scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
 @media (max-width: 960px) {
   .layout {
     grid-template-columns: 1fr;
@@ -61,5 +81,14 @@
   .form {
     transform: none;
     padding: var(--bs-space-6) var(--bs-space-5);
+  }
+}
+@media (max-width: 640px) {
+  .toast-zone {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    display: flex;
+    justify-content: center;
   }
 }

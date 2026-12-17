@@ -1,19 +1,21 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { I18n } from '../core/i18n';
+import { ExternalLink } from '../shared/external-link';
 
 @Component({
   selector: 'pf-site-footer',
+  imports: [ExternalLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @let t = i18n.t();
     <footer class="foot">
       <p>
-        {{ t.footer.made }} <a href="https://ds.bessastien.fr">{{ t.footer.ds }}</a>.
+        {{ t.footer.made }} <a pfExternal href="https://ds.bessastien.fr">{{ t.footer.ds }}</a>.
       </p>
       <ul>
-        <li><a href="https://github.com/Bessastien">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/bessastien">LinkedIn</a></li>
-        <li><a href="https://bessastien.fr">bessastien.fr</a></li>
+        <li><a pfExternal href="https://github.com/Bessastien">GitHub</a></li>
+        <li><a pfExternal href="https://www.linkedin.com/in/bessastien">LinkedIn</a></li>
+        <li><a pfExternal href="https://bessastien.fr">bessastien.fr</a></li>
       </ul>
     </footer>
   `,

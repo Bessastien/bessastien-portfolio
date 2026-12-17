@@ -15,13 +15,6 @@
         }}</a>
       </div>
     </div>
-    <div class="stack" aria-hidden="true">
-      @for (shot of shots(); track shot.src; let i = $index) {
-        <span class="sheet" [class.second]="i === 1">
-          <img [src]="shot.src" alt="" [width]="shot.width" [height]="shot.height" />
-        </span>
-      }
-    </div>
   </section>
 
   <section class="featured" aria-labelledby="featured-title">
