@@ -72,10 +72,13 @@ export class ContactPage {
       language: this.i18n.lang(),
     });
     try {
-      const response = await fetch('/', {
+      // Pas vers « / » : la redirection de langue y avale l'envoi sans erreur.
+      const response = await fetch(`/${this.i18n.lang()}/contact/`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: body.toString(),
+        // Netlify répond 200 : une redirection veut dire que le message est perdu.
+        redirect: 'error',
       });
       if (!response.ok) throw new Error(String(response.status));
       this.status.set('sent');
