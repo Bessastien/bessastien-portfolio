@@ -4,10 +4,11 @@ import { BsBadge, BsButton, BsLogo } from 'bessastien-ds';
 import { I18n } from '../../core/i18n';
 import { Seo } from '../../core/seo';
 import { NotFoundPage } from '../not-found/not-found';
+import { ExternalLink } from '../../shared/external-link';
 
 @Component({
   selector: 'pf-project',
-  imports: [RouterLink, BsBadge, BsButton, BsLogo, NotFoundPage],
+  imports: [RouterLink, BsBadge, BsButton, BsLogo, NotFoundPage, ExternalLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './project.html',
   styleUrl: './project.css',

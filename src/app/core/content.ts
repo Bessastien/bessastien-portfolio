@@ -53,6 +53,7 @@ export interface Content {
     language: string;
     night: string;
     skip: string;
+    newTab: string;
   };
   home: {
     title: string;

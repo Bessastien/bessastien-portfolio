@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Sébastien Dabert",
-    "description": "Software engineering student looking for a 9 to 16 week internship abroad in 2028. My projects, my path and how to reach me."
+    "description": "Software engineering student looking for a 12 to 16 week internship abroad in 2028. My projects, my path and how to reach me."
   },
   "nav": {
     "home": "Home",
@@ -12,30 +12,49 @@
     "close": "Close",
     "language": "Language",
     "night": "Night",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "newTab": "opens in a new tab"
   },
   "home": {
     "title": "Sébastien Dabert, developer",
-    "lookingFor": "I’m looking for a 9 to 16 week internship abroad in 2028.",
+    "lookingFor": "I’m looking for a 12 to 16 week internship abroad in 2028.",
     "hello": "Hi, I’m",
     "name": "Sébastien",
-    "intro": "Engineering student at ESIGELEC, majoring in software development, testing and quality.",
+    "intro": "Engineering student at ESIGELEC and software apprentice at Safran, I build and test business web applications.",
     "seeProjects": "See my projects",
     "downloadCv": "Download my CV",
     "featuredTitle": "Three projects to start with",
     "allProjects": "See all 9 projects",
     "toolsTitle": "What I use",
-    "tools": ["Angular", "Vue.js 3", "TypeScript", "Node.js", "Express", "PHP 8", "MySQL", "Java", "Python", "Linux", "Git"],
+    "tools": [
+      "C#",
+      "ASP.NET Core",
+      "SQL Server",
+      "TypeScript",
+      "Vue.js 3",
+      "Angular",
+      "Node.js",
+      "Java",
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
     "toolsMore": "My whole journey",
     "ctaTitle": "An internship with you?",
-    "ctaText": "9 to 16 weeks, between 21 February and the end of August 2028. Open to any country, with a special wish for India and China.",
+    "ctaText": "12 to 16 weeks, between 21 February and the end of August 2028. Open to any country, with a special wish for India and China.",
     "ctaWrite": "Write to me"
   },
   "projects": {
     "title": "My projects",
     "intro": "School projects, one night of coding and a real business need. Each one has its own page, with what I did.",
     "filtersLabel": "Filter projects",
-    "filters": { "all": "All", "web": "Web", "software": "Software", "games": "Games", "network": "Network" },
+    "filters": {
+      "all": "All",
+      "web": "Web",
+      "software": "Software",
+      "games": "Games",
+      "network": "Network"
+    },
     "empty": "No project in this category yet.",
     "back": "All projects",
     "when": "When",
@@ -67,7 +86,14 @@
           "Put the site online on my own domain."
         ],
         "tech": ["Vue.js 3", "Vite", "JavaScript", "HTML", "CSS"],
-        "images": [{ "src": "projects/nird.jpg", "alt": "Home page of the Nuit de l’Info site, on a starry background", "width": 1400, "height": 686 }],
+        "images": [
+          {
+            "src": "projects/nird.jpg",
+            "alt": "Home page of the Nuit de l’Info site, on a starry background",
+            "width": 1400,
+            "height": 686
+          }
+        ],
         "github": "https://github.com/Quoicouteam/Nird",
         "url": "https://nuitdelinfo.bessastien.fr"
       },
@@ -105,7 +131,14 @@
           "Put everything online on my subdomains, with DNS at OVH."
         ],
         "tech": ["Angular", "TypeScript", "Bun", "Storybook", "Vitest", "Netlify"],
-        "images": [{ "src": "projects/design_system.jpg", "alt": "Design system home page in Storybook, with three pastel walls", "width": 1400, "height": 820 }],
+        "images": [
+          {
+            "src": "projects/design_system.jpg",
+            "alt": "Design system home page in Storybook, with three pastel walls",
+            "width": 1400,
+            "height": 820
+          }
+        ],
         "github": "https://github.com/Bessastien/bessastien-portfolio",
         "url": "https://ds.bessastien.fr"
       },
@@ -124,7 +157,14 @@
           "Secured the forms and used prepared SQL statements."
         ],
         "tech": ["PHP 8", "MySQL", "MVC", "HTML", "CSS", "JavaScript"],
-        "images": [{ "src": "projects/lacosina_home.jpg", "alt": "La Cosina recipe list, with photos of the dishes", "width": 1400, "height": 677 }],
+        "images": [
+          {
+            "src": "projects/lacosina_home.jpg",
+            "alt": "La Cosina recipe list, with photos of the dishes",
+            "width": 1400,
+            "height": 677
+          }
+        ],
         "github": "https://github.com/Bessastien/lacosina"
       },
       {
@@ -141,7 +181,14 @@
           "Split model, view and controller, with design patterns (Observer, Factory, Strategy)."
         ],
         "tech": ["Java", "JavaFX", "MVC", "OOP"],
-        "images": [{ "src": "projects/latice_game.jpg", "alt": "Latice game board with coloured tiles", "width": 1400, "height": 819 }],
+        "images": [
+          {
+            "src": "projects/latice_game.jpg",
+            "alt": "Latice game board with coloured tiles",
+            "width": 1400,
+            "height": 819
+          }
+        ],
         "github": "https://github.com/Bessastien/latice"
       },
       {
@@ -159,7 +206,14 @@
           "Offered a console interface and documented the algorithms."
         ],
         "tech": ["Python", "Algorithms", "Cryptography"],
-        "images": [{ "src": "projects/crypto_tool.jpg", "alt": "Cryptanalysis tool in a terminal", "width": 1400, "height": 856 }],
+        "images": [
+          {
+            "src": "projects/crypto_tool.jpg",
+            "alt": "Cryptanalysis tool in a terminal",
+            "width": 1400,
+            "height": 856
+          }
+        ],
         "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console"
       },
       {
@@ -176,7 +230,14 @@
           "Kept scores in one place and checked every player input."
         ],
         "tech": ["Python", "OOP", "Algorithms"],
-        "images": [{ "src": "projects/minigames_menu.jpg", "alt": "Main menu of the mini games", "width": 1400, "height": 882 }],
+        "images": [
+          {
+            "src": "projects/minigames_menu.jpg",
+            "alt": "Main menu of the mini games",
+            "width": 1400,
+            "height": 882
+          }
+        ],
         "github": "https://github.com/Bessastien/Mini-jeux-Interactifs"
       },
       {
@@ -193,7 +254,14 @@
           "Showed the simulation and statistics in the console, with settings."
         ],
         "tech": ["Python", "OOP", "Simulation"],
-        "images": [{ "src": "projects/ecosystem_sim.jpg", "alt": "Simulation grid with wolves and sheep", "width": 1362, "height": 1400 }],
+        "images": [
+          {
+            "src": "projects/ecosystem_sim.jpg",
+            "alt": "Simulation grid with wolves and sheep",
+            "width": 1362,
+            "height": 1400
+          }
+        ],
         "github": "https://github.com/Bessastien/ecosysteme"
       },
       {
@@ -220,29 +288,125 @@
     "title": "My journey",
     "intro": "School, the projects that mattered, and the jobs that taught me to work with others.",
     "cvTitle": "My CV as a PDF",
-    "cvs": [{ "label": "Français", "href": "cv/cv-sebastien-dabert-fr.pdf" }],
+    "cvs": [
+      {
+        "label": "English",
+        "href": "cv/cv-sebastien-dabert-en.pdf"
+      }
+    ],
     "timeline": [
-      { "period": "2028, between February and August", "title": "Internship abroad", "place": "Maybe with you", "detail": "9 to 16 weeks in software development, during my 2nd year of engineering school.", "tone": "mint" },
-      { "period": "Since 2026", "title": "ESIGELEC, engineering school", "place": "Software development, testing and quality", "detail": "Master’s level engineering degree.", "tone": "peach" },
-      { "period": "2025", "title": "Business app for Legrand", "place": "Project in partnership with the company", "detail": "A Vue.js interface and an Express API for internal use.", "tone": "lilac" },
-      { "period": "December 2025", "title": "Nuit de l’Info", "place": "In a team of 8", "detail": "A full website between sunset and sunrise.", "tone": "butter" },
-      { "period": "Until 2026", "title": "Computer science degree (BUT)", "place": "University Institute of Technology", "detail": "Two years of solid basics: web, databases, Java, Python, networks.", "tone": "sky" }
+      {
+        "period": "2028, between February and August",
+        "title": "Internship abroad",
+        "place": "Maybe with you",
+        "detail": "12 to 16 weeks in software development or IT project management.",
+        "tone": "mint"
+      },
+      {
+        "period": "Since September 2026",
+        "title": "Software apprentice at Safran",
+        "place": "Work-study, for 3 years",
+        "detail": "I am rebuilding E-Space, an internal business app, with ASP.NET Core MVC, Entity Framework Core and SQL Server. Development, testing, quality and CI/CD.",
+        "tone": "peach"
+      },
+      {
+        "period": "2026 – 2029",
+        "title": "ESIGELEC, engineering school",
+        "place": "Poitiers, major in software development, testing and quality",
+        "detail": "Architecture and testing (TDD, DevOps), cloud, cybersecurity, project management. ISTQB certification.",
+        "tone": "lilac"
+      },
+      {
+        "period": "April – June 2026",
+        "title": "Internship at Safran",
+        "place": "10 weeks",
+        "detail": "I redesigned the architecture of an internal tool in ASP.NET MVC, with a code first database.",
+        "tone": "butter"
+      },
+      {
+        "period": "2024 – 2026",
+        "title": "Computer science degree (BUT)",
+        "place": "IUT du Limousin, Limoges",
+        "detail": "Object oriented programming in Java, design patterns, databases, full stack web, Linux, Agile. Legrand and Nuit de l’Info projects.",
+        "tone": "sky"
+      }
     ],
     "skillsTitle": "Skills",
     "skills": [
-      { "group": "Web", "tone": "peach", "items": ["Angular", "Vue.js 3", "TypeScript", "Node.js", "Express", "PHP 8", "HTML", "CSS"] },
-      { "group": "Software and data", "tone": "mint", "items": ["Java", "JavaFX", "Python", "MySQL", "MVC", "OOP"] },
-      { "group": "Systems and tools", "tone": "lilac", "items": ["Linux", "DHCP", "DNS", "Apache", "Git", "Storybook", "Vitest"] }
+      {
+        "group": "Languages",
+        "tone": "peach",
+        "items": ["C#", "Java", "Python", "SQL", "C++", "TypeScript"]
+      },
+      {
+        "group": "Web",
+        "tone": "mint",
+        "items": [
+          "ASP.NET Core MVC",
+          "Entity Framework Core",
+          "Vue.js 3",
+          "Angular",
+          "Node.js",
+          "Express",
+          "PHP",
+          "HTML",
+          "CSS"
+        ]
+      },
+      {
+        "group": "Data and tools",
+        "tone": "lilac",
+        "items": [
+          "SQL Server",
+          "PostgreSQL",
+          "MySQL",
+          "Git",
+          "CI/CD",
+          "Linux",
+          "Visual Studio",
+          "Figma"
+        ]
+      },
+      {
+        "group": "Methods",
+        "tone": "butter",
+        "items": ["Agile, Scrum", "Software testing", "SOLID", "MVC", "Project management"]
+      }
     ],
     "languagesTitle": "Languages I speak",
-    "languages": [{ "name": "French", "level": "native" }, { "name": "English" }],
+    "languages": [
+      {
+        "name": "French",
+        "level": "native"
+      },
+      {
+        "name": "English",
+        "level": "B1"
+      }
+    ],
     "otherTitle": "Other experience",
     "otherIntro": "Jobs outside of tech, where I learned to be thorough and to work as a team.",
     "other": [
-      { "period": "2025", "title": "Runner and waiter", "place": "Capfun holiday parks" },
-      { "period": "2024 – 2025", "title": "Dock worker", "place": "STEF, refrigerated transport" },
-      { "period": "2024", "title": "Contract agent", "place": "DGFIP, French public finances" },
-      { "period": "2022 – 2024", "title": "Municipal technical agent", "place": "Town technical services" }
+      {
+        "period": "2025",
+        "title": "Runner and waiter",
+        "place": "Capfun holiday parks"
+      },
+      {
+        "period": "2024 – 2025",
+        "title": "Dock worker",
+        "place": "STEF, refrigerated transport"
+      },
+      {
+        "period": "2024",
+        "title": "Contract agent",
+        "place": "DGFIP, French public finances"
+      },
+      {
+        "period": "2022 – 2024",
+        "title": "Municipal technical agent",
+        "place": "Town technical services"
+      }
     ]
   },
   "contact": {
@@ -265,9 +429,24 @@
     "invalidEmail": "This email address looks incomplete.",
     "elsewhere": "Or elsewhere",
     "channels": [
-      { "label": "Email", "value": "sebdab86@gmail.com", "href": "mailto:sebdab86@gmail.com", "tone": "peach" },
-      { "label": "LinkedIn", "value": "in/bessastien", "href": "https://www.linkedin.com/in/bessastien", "tone": "sky" },
-      { "label": "GitHub", "value": "Bessastien", "href": "https://github.com/Bessastien", "tone": "mint" }
+      {
+        "label": "Email",
+        "value": "sebdab86@gmail.com",
+        "href": "mailto:sebdab86@gmail.com",
+        "tone": "peach"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "in/bessastien",
+        "href": "https://www.linkedin.com/in/bessastien",
+        "tone": "sky"
+      },
+      {
+        "label": "GitHub",
+        "value": "Bessastien",
+        "href": "https://github.com/Bessastien",
+        "tone": "mint"
+      }
     ]
   },
   "notFound": {
@@ -275,5 +454,8 @@
     "text": "This address leads nowhere. The rest of the site is still standing.",
     "home": "Back to home"
   },
-  "footer": { "made": "Sébastien Dabert, developer. Site built with", "ds": "my design system" }
+  "footer": {
+    "made": "Sébastien Dabert, developer. Site built with",
+    "ds": "my design system"
+  }
 }

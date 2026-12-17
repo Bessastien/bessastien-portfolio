@@ -22,13 +22,6 @@ export class HomePage {
       .projects.list.filter((p) => p.featured)
       .slice(0, 3),
   );
-  /** Deux captures empilées dans le haut de page. */
-  protected readonly shots = computed(() =>
-    this.i18n
-      .t()
-      .projects.list.flatMap((p) => p.images.slice(0, 1))
-      .slice(0, 2),
-  );
   protected readonly badgeTones = ['peach', 'mint', 'lilac', 'butter', 'sky'] as const;
 
   constructor() {

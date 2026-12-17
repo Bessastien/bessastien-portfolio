@@ -30,10 +30,10 @@
           <dt>{{ t.links }}</dt>
           <dd class="links">
             @if (p.url) {
-              <a [href]="p.url">{{ t.site }}</a>
+              <a pfExternal [href]="p.url">{{ t.site }}</a>
             }
             @if (p.github) {
-              <a [href]="p.github">{{ t.code }}</a>
+              <a pfExternal [href]="p.github">{{ t.code }}</a>
             }
           </dd>
         }

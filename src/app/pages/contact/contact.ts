@@ -9,6 +9,7 @@ import {
 import { BsButton, BsField, BsInput, BsToast, BsWall } from 'bessastien-ds';
 import { I18n } from '../../core/i18n';
 import { Seo } from '../../core/seo';
+import { ExternalLink } from '../../shared/external-link';
 
 type Status = 'idle' | 'sending' | 'sent' | 'failed';
 
@@ -18,7 +19,7 @@ type Status = 'idle' | 'sending' | 'sent' | 'failed';
  */
 @Component({
   selector: 'pf-contact',
-  imports: [BsButton, BsField, BsInput, BsToast, BsWall],
+  imports: [BsButton, BsField, BsInput, BsToast, BsWall, ExternalLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './contact.html',
   styleUrl: './contact.css',
@@ -77,6 +78,8 @@ export class ContactPage {
       });
       if (!response.ok) throw new Error(String(response.status));
       this.status.set('sent');
+      // La confirmation disparaît d'elle-même après quelques secondes.
+      setTimeout(() => this.status.update((s) => (s === 'sent' ? 'idle' : s)), 6000);
       this.name.set('');
       this.email.set('');
       this.message.set('');

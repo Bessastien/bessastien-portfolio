@@ -15,6 +15,7 @@ import { SiteHeader } from './layout/site-header';
       <router-outlet />
     </main>
     <pf-site-footer />
+    <span id="pf-new-tab" hidden>{{ i18n.t().nav.newTab }}</span>
   `,
   styles: `
     :host {
