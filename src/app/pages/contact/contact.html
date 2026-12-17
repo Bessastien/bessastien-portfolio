@@ -77,6 +77,10 @@
     </bs-field>
 
     <div class="send">
+      <p class="privacy">
+        {{ t.privacy }}
+        <a [routerLink]="i18n.link('legal')" fragment="confidentialite">{{ t.privacyLink }}</a>
+      </p>
       <button bsButton type="submit" [disabled]="status() === 'sending'">
         {{ status() === 'sending' ? t.sending : t.send }}
       </button>
