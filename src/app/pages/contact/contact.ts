@@ -8,6 +8,7 @@ import {
 } from '@angular/core';
 import { BsButton, BsField, BsInput, BsToast, BsWall } from 'bessastien-ds';
 import { I18n } from '../../core/i18n';
+import { RouterLink } from '@angular/router';
 import { Seo } from '../../core/seo';
 import { ExternalLink } from '../../shared/external-link';
 
@@ -19,7 +20,7 @@ type Status = 'idle' | 'sending' | 'sent' | 'failed';
  */
 @Component({
   selector: 'pf-contact',
-  imports: [BsButton, BsField, BsInput, BsToast, BsWall, ExternalLink],
+  imports: [BsButton, BsField, BsInput, BsToast, BsWall, ExternalLink, RouterLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './contact.html',
   styleUrl: './contact.css',

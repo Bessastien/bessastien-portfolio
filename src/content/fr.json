@@ -660,7 +660,9 @@
         "href": "https://github.com/Bessastien",
         "tone": "mint"
       }
-    ]
+    ],
+    "privacy": "Votre nom, votre e-mail et votre message servent seulement à vous répondre.",
+    "privacyLink": "En savoir plus"
   },
   "notFound": {
     "title": "Cette page s’est écroulée",
@@ -669,6 +671,56 @@
   },
   "footer": {
     "made": "Sébastien Dabert, développeur. Site construit avec",
-    "ds": "mon design system"
+    "ds": "mon design system",
+    "legal": "Mentions légales"
+  },
+  "legal": {
+    "title": "Mentions légales et confidentialité",
+    "intro": "Ce que la loi demande d’afficher, et ce que ce site fait (et ne fait pas) de vos données.",
+    "sections": [
+      {
+        "id": "editeur",
+        "title": "Qui publie ce site",
+        "lines": [
+          "Sébastien Dabert, à titre personnel et non professionnel. C’est aussi le directeur de la publication.",
+          "Contact : sebdab86@gmail.com, ou le formulaire de la page Contact."
+        ]
+      },
+      {
+        "id": "hebergeur",
+        "title": "Hébergement",
+        "lines": [
+          "Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis.",
+          "Site web : www.netlify.com. Contact : www.netlify.com/contact."
+        ]
+      },
+      {
+        "id": "confidentialite",
+        "title": "Vos données",
+        "lines": [
+          "Le formulaire de contact demande votre nom, votre adresse e-mail et votre message. Ils servent uniquement à vous répondre. La base légale est votre demande de contact, donc l’intérêt légitime à y répondre.",
+          "Ces informations sont reçues par Netlify Forms, le service d’hébergement du site, qui peut les traiter aux États-Unis sous les garanties prévues par le RGPD. Elles ne sont ni vendues, ni partagées, ni utilisées pour de la publicité.",
+          "Je les garde le temps de l’échange, puis je les supprime au plus tard un an après mon dernier message.",
+          "Vous pouvez demander à voir, corriger ou supprimer vos données en écrivant à sebdab86@gmail.com. Si vous pensez que vos droits ne sont pas respectés, vous pouvez saisir la CNIL (www.cnil.fr)."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies et mesure d’audience",
+        "lines": [
+          "Ce site n’utilise aucun cookie publicitaire et aucun outil de mesure d’audience.",
+          "Il garde seulement dans votre navigateur le choix du mode nuit, quand vous l’activez. Ce réglage sert à l’affichage, ne quitte pas votre appareil et ne demande donc pas de consentement."
+        ]
+      },
+      {
+        "id": "propriete",
+        "title": "Contenus",
+        "lines": [
+          "Les textes et les captures sont à Sébastien Dabert, sauf mention contraire. Le code du site est publié sous licence MIT sur GitHub.",
+          "Les marques et logos cités, comme Legrand ou la CFTC, appartiennent à leurs propriétaires."
+        ]
+      }
+    ],
+    "updated": "Dernière mise à jour : décembre 2026."
   }
 }

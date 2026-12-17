@@ -126,8 +126,16 @@ export interface Content {
     required: string;
     invalidEmail: string;
     elsewhere: string;
+    privacy: string;
+    privacyLink: string;
     channels: { label: string; value: string; href: string; tone: BsWallTone }[];
   };
   notFound: { title: string; text: string; home: string };
-  footer: { made: string; ds: string };
+  legal: {
+    title: string;
+    intro: string;
+    sections: { id: string; title: string; lines: string[] }[];
+    updated: string;
+  };
+  footer: { made: string; ds: string; legal: string };
 }

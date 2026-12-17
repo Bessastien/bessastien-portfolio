@@ -660,7 +660,9 @@
         "href": "https://github.com/Bessastien",
         "tone": "mint"
       }
-    ]
+    ],
+    "privacy": "Your name, email and message are only used to reply to you.",
+    "privacyLink": "Learn more"
   },
   "notFound": {
     "title": "This page fell apart",
@@ -669,6 +671,56 @@
   },
   "footer": {
     "made": "Sébastien Dabert, developer. Site built with",
-    "ds": "my design system"
+    "ds": "my design system",
+    "legal": "Legal notice"
+  },
+  "legal": {
+    "title": "Legal notice and privacy",
+    "intro": "What the law asks this site to show, and what it does (and does not do) with your data.",
+    "sections": [
+      {
+        "id": "editeur",
+        "title": "Who publishes this site",
+        "lines": [
+          "Sébastien Dabert, as a private individual, not as a business. He is also the publication director.",
+          "Contact: sebdab86@gmail.com, or the form on the Contact page."
+        ]
+      },
+      {
+        "id": "hebergeur",
+        "title": "Hosting",
+        "lines": [
+          "Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, United States.",
+          "Website: www.netlify.com. Contact: www.netlify.com/contact."
+        ]
+      },
+      {
+        "id": "confidentialite",
+        "title": "Your data",
+        "lines": [
+          "The contact form asks for your name, your email address and your message. They are only used to reply to you. The legal basis is your contact request, that is the legitimate interest in answering it.",
+          "This information is received by Netlify Forms, the site’s hosting service, which may process it in the United States under the safeguards required by the GDPR. It is never sold, shared or used for advertising.",
+          "I keep it for as long as we talk, then delete it at the latest one year after my last message.",
+          "You can ask to see, correct or delete your data by writing to sebdab86@gmail.com. If you think your rights are not respected, you can contact the CNIL, the French data protection authority (www.cnil.fr)."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies and analytics",
+        "lines": [
+          "This site uses no advertising cookies and no analytics tool.",
+          "It only stores your night mode choice in your browser, when you turn it on. This setting is only for display, never leaves your device, and so needs no consent."
+        ]
+      },
+      {
+        "id": "propriete",
+        "title": "Content",
+        "lines": [
+          "The texts and screenshots belong to Sébastien Dabert unless stated otherwise. The site’s code is published under the MIT licence on GitHub.",
+          "Brands and logos mentioned, such as Legrand or the CFTC, belong to their owners."
+        ]
+      }
+    ],
+    "updated": "Last updated: December 2026."
   }
 }

@@ -36,6 +36,10 @@ export const routes: Routes = [
         path: 'contact',
         loadComponent: () => import('./pages/contact/contact').then((m) => m.ContactPage),
       },
+      {
+        path: 'legal',
+        loadComponent: () => import('./pages/legal/legal').then((m) => m.LegalPage),
+      },
       { path: '404', loadComponent: notFound },
       { path: '**', loadComponent: notFound },
     ],

@@ -1,10 +1,11 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { I18n } from '../core/i18n';
+import { RouterLink } from '@angular/router';
 import { ExternalLink } from '../shared/external-link';
 
 @Component({
   selector: 'pf-site-footer',
-  imports: [ExternalLink],
+  imports: [ExternalLink, RouterLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @let t = i18n.t();
@@ -16,6 +17,9 @@ import { ExternalLink } from '../shared/external-link';
         <li><a pfExternal href="https://github.com/Bessastien">GitHub</a></li>
         <li><a pfExternal href="https://www.linkedin.com/in/bessastien">LinkedIn</a></li>
         <li><a pfExternal href="https://bessastien.fr">bessastien.fr</a></li>
+        <li>
+          <a [routerLink]="i18n.link('legal')">{{ t.footer.legal }}</a>
+        </li>
       </ul>
     </footer>
   `,
@@ -39,6 +43,7 @@ import { ExternalLink } from '../shared/external-link';
     }
     ul {
       display: flex;
+      flex-wrap: wrap;
       gap: var(--bs-space-5);
       margin: 0;
       padding: 0;

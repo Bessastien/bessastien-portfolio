@@ -92,3 +92,14 @@
     justify-content: center;
   }
 }
+
+.privacy {
+  margin: 0 0 var(--bs-space-4);
+  color: var(--bs-text-muted);
+  font-size: var(--bs-text-sm);
+}
+.privacy a {
+  color: var(--bs-text);
+  font-weight: 600;
+  text-underline-offset: 4px;
+}

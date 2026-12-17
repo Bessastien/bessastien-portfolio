@@ -19,6 +19,7 @@ export const serverRoutes: ServerRoute[] = [
   },
   { path: ':lang/journey', renderMode: RenderMode.Prerender, getPrerenderParams: perLang },
   { path: ':lang/contact', renderMode: RenderMode.Prerender, getPrerenderParams: perLang },
+  { path: ':lang/legal', renderMode: RenderMode.Prerender, getPrerenderParams: perLang },
   { path: ':lang/404', renderMode: RenderMode.Prerender, getPrerenderParams: perLang },
   { path: '**', renderMode: RenderMode.Client },
 ];
