@@ -24,7 +24,7 @@
     "seeProjects": "Voir mes projets",
     "downloadCv": "Télécharger mon CV (en anglais)",
     "featuredTitle": "Trois projets pour commencer",
-    "allProjects": "Voir les 9 projets",
+    "allProjects": "Voir les 11 projets",
     "toolsTitle": "Ce que j’utilise",
     "tools": [
       "C#",
@@ -78,42 +78,82 @@
         "featured": true,
         "when": "Décembre 2025",
         "team": "8 personnes",
-        "summary": "Un site complet en une nuit, du coucher au lever du soleil.",
-        "need": "La Nuit de l’Info donne un sujet au coucher du soleil et attend un site fini au lever du jour. Il fallait s’organiser vite, à huit, sans se marcher dessus.",
+        "summary": "Un site-jeu pour la souveraineté numérique, fait en une nuit à huit.",
+        "need": "Le sujet de la Nuit de l’Info 2025 : comment une école peut tenir tête aux Big Tech ? Notre équipe a répondu avec un arbre de compétences à explorer, des QCM et des mini-jeux cachés, le tout à finir avant le lever du jour.",
         "did": [
-          "Construit des pages en Vue.js 3, avec Vite pour structurer le projet.",
-          "Travaillé en équipe sur un même dépôt GitHub pendant toute la nuit.",
-          "Mis le site en ligne sur mon propre domaine."
+          "Mis en place la structure du projet en Vue 3 et Vite, avec le routage et l’arbre de compétences.",
+          "Ajouté le visualiseur audio, une branche annexe de l’arbre, et intégré le jeu Snake caché.",
+          "Écrit un outil de remise à zéro de la progression, utile pour tester le site pendant la nuit.",
+          "Rédigé le README et mis le site en ligne sur mon domaine."
         ],
-        "tech": ["Vue.js 3", "Vite", "JavaScript", "HTML", "CSS"],
+        "tech": [
+          "Vue.js 3",
+          "Vite",
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
         "images": [
           {
             "src": "projects/nird.jpg",
             "alt": "Page d’accueil du site de la Nuit de l’Info, sur fond étoilé",
             "width": 1400,
             "height": 686
+          },
+          {
+            "src": "projects/nird_tree.jpg",
+            "alt": "L’arbre de compétences du site, avec les branches à débloquer",
+            "width": 1400,
+            "height": 820
           }
         ],
         "github": "https://github.com/Quoicouteam/Nird",
-        "url": "https://nuitdelinfo.bessastien.fr"
+        "url": "https://nuitdelinfo.bessastien.fr",
+        "role": "Développeur front-end",
+        "learned": "Travailler à plusieurs sur un même dépôt pendant des heures demande des petits commits et des fusions fréquentes. J’ai aussi appris à découper un site en composants que chacun peut modifier sans bloquer les autres."
       },
       {
         "slug": "application-legrand",
-        "title": "Application métier pour Legrand",
+        "title": "Éditeur de modes opératoires pour Legrand",
         "category": "web",
         "tone": "mint",
         "featured": true,
-        "when": "2025",
-        "summary": "Une interface Vue.js et une API Express pour un usage interne.",
-        "need": "Legrand avait besoin d’une application web interne, sûre et branchée sur son système d’information existant, avec des contraintes de vrai projet d’entreprise.",
+        "when": "Décembre 2025 à avril 2026, SAÉ du BUT 2",
+        "summary": "Une application web pour écrire, dessiner et imprimer les modes opératoires des ateliers Legrand.",
+        "need": "Projet de SAÉ proposé par Legrand. Les opérateurs suivent des modes opératoires : des étapes numérotées, avec du texte, des images et des schémas. Il fallait un outil pour les créer, les enregistrer en base et les lire ou les imprimer à l’atelier.",
         "did": [
-          "Développé l’interface en Vue.js 3 et TypeScript.",
-          "Construit une API REST avec Node.js et Express, en séparant bien le front du back.",
-          "Soigné la sécurité des données et la gestion des accès.",
-          "Respecté les conventions de code et les délais de l’équipe."
+          "Développé la zone de dessin de chaque étape avec Fabric.js : formes, flèches, couleurs, ordre des calques et barre d’outils.",
+          "Géré les images : import, recadrage, conversion des formats non pris en charge et tri par glisser-déposer.",
+          "Branché l’interface Vue sur l’API Express, avec sauvegarde automatique et alerte avant de quitter sans enregistrer.",
+          "Écrit une grande partie des tests unitaires du client avec Vitest, et la route d’envoi d’images côté serveur."
         ],
-        "tech": ["Vue.js 3", "TypeScript", "Node.js", "Express", "API REST"],
-        "images": []
+        "tech": [
+          "Vue.js 3",
+          "TypeScript",
+          "Pinia",
+          "Fabric.js",
+          "Express",
+          "Prisma",
+          "SQL Server",
+          "Vitest"
+        ],
+        "images": [
+          {
+            "src": "projects/legrand_reader.jpg",
+            "alt": "Le mode lecture : trois étapes, dont une avec un schéma, et la répétition ×4",
+            "width": 1470,
+            "height": 719
+          },
+          {
+            "src": "projects/legrand_editor.jpg",
+            "alt": "L’éditeur : texte mis en forme et zone de dessin de l’étape 1",
+            "width": 1470,
+            "height": 719
+          }
+        ],
+        "team": "5 personnes",
+        "role": "Développeur front-end, principal contributeur",
+        "learned": "J’ai appris à travailler à cinq sur un même dépôt avec des branches, des pull requests et des revues de code. La zone de dessin m’a aussi appris à garder un état complexe cohérent entre l’écran, la sauvegarde et le serveur."
       },
       {
         "slug": "portfolio-et-design-system",
@@ -130,7 +170,14 @@
           "Construit ce site en pages générées à l’avance, servies par Netlify.",
           "Mis en ligne le tout sur mes sous-domaines, avec DNS chez OVH."
         ],
-        "tech": ["Angular", "TypeScript", "Bun", "Storybook", "Vitest", "Netlify"],
+        "tech": [
+          "Angular",
+          "TypeScript",
+          "Bun",
+          "Storybook",
+          "Vitest",
+          "Netlify"
+        ],
         "images": [
           {
             "src": "projects/design_system.jpg",
@@ -143,20 +190,121 @@
         "url": "https://ds.bessastien.fr"
       },
       {
+        "slug": "site-cftc-chu-poitiers",
+        "title": "Site de la CFTC au CHU de Poitiers",
+        "category": "web",
+        "tone": "sky",
+        "featured": false,
+        "when": "2026",
+        "summary": "Un site public et une administration privée pour que la section CFTC du CHU de Poitiers publie ses actualités et ses documents.",
+        "need": "La section syndicale voulait informer les agents du CHU : actualités, flyers, équipe, contacts. Deux ou trois responsables devaient pouvoir tout mettre à jour sans développeur.",
+        "did": [
+          "Développé le site public en Vue 3 : actualités avec recherche, flyers, équipe, contact, pages en français et en anglais.",
+          "Construit une API en architecture MVC (contrôleurs, services, dépôts) avec PostgreSQL et Supabase Auth.",
+          "Créé une administration privée avec deux rôles (gestionnaire, président), invitations par e-mail et mot de passe oublié.",
+          "Ajouté le dépôt de PDF et d'images, un lecteur PDF avec aperçu, et l'optimisation des images avant envoi.",
+          "Mis en ligne une préproduction sur Netlify, avec protection CSRF, en-têtes de sécurité et tests automatisés."
+        ],
+        "learned": "J'ai appris à construire un backend complet avec une authentification réelle et des droits par rôle. J'ai aussi vu qu'un site pour des non-informaticiens demande de la clarté dans l'administration et des documents de déploiement précis.",
+        "tech": [
+          "Vue 3",
+          "Bun",
+          "PostgreSQL",
+          "Supabase",
+          "Netlify",
+          "PDF.js",
+          "Vite"
+        ],
+        "images": [
+          {
+            "src": "projects/cftc_home.jpg",
+            "alt": "Accueil du site de la CFTC au CHU de Poitiers",
+            "width": 1400,
+            "height": 820
+          },
+          {
+            "src": "projects/cftc_admin.jpg",
+            "alt": "Connexion à l’espace d’administration",
+            "width": 1400,
+            "height": 820
+          },
+          {
+            "src": "projects/cftc_flyers.jpg",
+            "alt": "Page des flyers et documents, avec recherche et filtre",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "url": "https://cftc-chu-poitiers.netlify.app",
+        "team": "Projet personnel, seul",
+        "role": "Tout, de la conception à la mise en ligne"
+      },
+      {
+        "slug": "appli-mobile-ski",
+        "title": "SkiApp, application mobile",
+        "category": "software",
+        "tone": "butter",
+        "featured": false,
+        "when": "Mars 2026, SAÉ du BUT 2",
+        "summary": "Une application .NET MAUI pour découvrir des stations de ski avec leur température en direct.",
+        "need": "SAÉ du BUT Informatique : réaliser une application mobile en plusieurs étapes avec .NET MAUI. Elle liste des stations de ski, affiche la météo et permet d'en ajouter.",
+        "did": [
+          "Développé l'application en C# avec le modèle MVVM et CommunityToolkit.Mvvm.",
+          "Stocké les stations dans une base SQLite avec Entity Framework Core.",
+          "Appelé l'API Open-Meteo pour afficher la température actuelle de chaque station.",
+          "Ajouté la recherche d'une image par l'API Unsplash et la position de l'appareil pour remplir une station.",
+          "Créé une page d'outils avec un convertisseur d'altitude et une liste de contrôle avant le départ."
+        ],
+        "learned": "J'ai appris à structurer une application mobile avec MVVM et à appeler des API externes sans bloquer l'interface. J'ai aussi vu comment gérer les erreurs réseau pour que l'écran reste utilisable.",
+        "tech": [
+          "C#",
+          ".NET MAUI",
+          "MVVM",
+          "EF Core",
+          "SQLite",
+          "Open-Meteo",
+          "Unsplash API"
+        ],
+        "images": [
+          {
+            "src": "projects/maui_screens.jpg",
+            "alt": "Trois écrans de SkiApp sur iPhone : stations avec leur température, ajout d’une station, outils du skieur",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "github": "https://github.com/Bessastien/mobileAppMAUI",
+        "team": "Seul",
+        "role": "Tout le projet"
+      },
+      {
         "slug": "la-cosina",
         "title": "La Cosina",
         "category": "web",
         "tone": "butter",
-        "when": "BUT Informatique",
-        "summary": "Un site pour partager ses recettes : comptes, favoris, commentaires.",
-        "need": "Un site dynamique de partage de recettes, où chacun peut créer un compte, publier, commenter et garder ses recettes préférées.",
+        "when": "2025–2026, BUT 2",
+        "summary": "Un site de recettes traditionnelles avec comptes, favoris et commentaires, en PHP.",
+        "need": "Travaux pratiques de PHP (module R3.01). Faire un site de recettes où l’on peut se connecter, proposer des recettes, les commenter et les mettre en favoris.",
         "did": [
-          "Écrit une architecture MVC en PHP 8, sans framework.",
-          "Géré l’inscription, la connexion et les droits des utilisateurs.",
-          "Codé l’ajout, la modification et la suppression des recettes, les commentaires et les favoris.",
-          "Protégé les formulaires et utilisé des requêtes SQL préparées."
+          "Écrit le site en PHP avec une architecture MVC, sans framework.",
+          "Géré l’inscription, la connexion et les droits : visiteur, utilisateur, administrateur.",
+          "Codé les recettes, les commentaires et les favoris, avec une validation par l’administrateur.",
+          "Ajouté la recherche en direct et le filtre par type de plat, en JavaScript.",
+          "Protégé le site avec des requêtes préparées, htmlspecialchars et des mots de passe hachés."
         ],
-        "tech": ["PHP 8", "MySQL", "MVC", "HTML", "CSS", "JavaScript"],
+        "tech": [
+          "PHP",
+          "MySQL",
+          "MVC",
+          "JavaScript",
+          "Bootstrap",
+          "HTML",
+          "CSS"
+        ],
+        "team": "Individuel",
+        "role": "Développeur unique",
+        "learned": "J’ai appris à structurer un site en PHP avec un modèle MVC et à sécuriser les formulaires. J’ai aussi appris à gérer des rôles et une validation avant publication.",
+        "github": "https://github.com/Bessastien/lacosina",
         "images": [
           {
             "src": "projects/lacosina_home.jpg",
@@ -164,23 +312,34 @@
             "width": 1400,
             "height": 677
           }
-        ],
-        "github": "https://github.com/Bessastien/lacosina"
+        ]
       },
       {
         "slug": "latice",
         "title": "Latice",
         "category": "games",
         "tone": "sky",
-        "when": "BUT Informatique",
-        "summary": "Le jeu de société Latice en version numérique, avec JavaFX.",
-        "need": "Adapter le jeu de société Latice sur ordinateur, avec ses règles et une interface agréable à la souris.",
+        "when": "2025, BUT 1",
+        "summary": "Le jeu de société Latice en version numérique, en Java et JavaFX.",
+        "need": "Projet de première année. Adapter le jeu de société Latice sur ordinateur, avec ses règles, en version console puis avec une interface graphique.",
         "did": [
-          "Créé l’interface en JavaFX, avec le glisser-déposer des tuiles.",
-          "Programmé le moteur de règles et la vérification des coups.",
-          "Séparé modèle, vue et contrôleur, avec des patrons de conception (Observer, Factory, Strategy)."
+          "Créé les premières classes du jeu : tuiles, pioche, decks, distribution aux joueurs.",
+          "Développé une grande partie de l’interface JavaFX : tour des joueurs, pose des tuiles, comptage des points, message en cas d’erreur de placement.",
+          "Ajouté la musique et les sons dans le jeu, avec un choix de la musique dans une liste.",
+          "Écrit des tests unitaires et corrigé des problèmes de qualité de code.",
+          "Rédigé le README du projet."
         ],
-        "tech": ["Java", "JavaFX", "MVC", "POO"],
+        "tech": [
+          "Java",
+          "JavaFX",
+          "Git",
+          "JUnit",
+          "POO"
+        ],
+        "team": "Équipe de 5",
+        "role": "Développeur, interface JavaFX et règles du jeu",
+        "learned": "J’ai appris à travailler à 5 sur un même dépôt Git, avec des branches et des pull requests. J’ai aussi appris à séparer la logique du jeu de l’interface.",
+        "github": "https://github.com/Bessastien/latice",
         "images": [
           {
             "src": "projects/latice_game.jpg",
@@ -188,48 +347,67 @@
             "width": 1400,
             "height": 819
           }
-        ],
-        "github": "https://github.com/Bessastien/latice"
+        ]
       },
       {
         "slug": "cryptanalyse-vigenere",
         "title": "Casser le chiffre de Vigenère",
         "category": "software",
         "tone": "peach",
-        "when": "BUT Informatique",
-        "summary": "Chiffrer, déchiffrer, et retrouver la clé sans la connaître.",
-        "need": "Écrire des outils pour chiffrer et déchiffrer avec Vigenère, puis casser un message sans connaître la clé.",
+        "when": "BUT Informatique 2e année, septembre 2025",
+        "summary": "Chiffrer, déchiffrer et retrouver la longueur de la clé sans la connaître.",
+        "need": "Programmer le chiffre de Vigenère, puis l’attaquer. L’analyse de Kasiski permet d’estimer la longueur d’une clé à partir d’un texte chiffré seul.",
         "did": [
-          "Codé le chiffrement et le déchiffrement avec clé.",
-          "Implémenté l’attaque de Kasiski pour trouver la longueur de la clé.",
-          "Utilisé l’analyse de fréquence des lettres pour retrouver le message.",
-          "Proposé une interface en console et documenté les algorithmes."
+          "Codé le chiffrement et le déchiffrement avec une clé, en gardant la casse et la ponctuation.",
+          "Implémenté l’analyse de Kasiski. Elle repère les fragments répétés et calcule le PGCD de leurs distances.",
+          "Construit un menu en console en couleurs, avec saisie au clavier ou lecture depuis un fichier.",
+          "Séparé le code en modules (chiffrement, Kasiski, outils, style) et rédigé une page de règles et d’aide."
         ],
-        "tech": ["Python", "Algorithmique", "Cryptographie"],
+        "tech": [
+          "Python",
+          "Algorithmique",
+          "Cryptographie",
+          "Colorama"
+        ],
         "images": [
           {
             "src": "projects/crypto_tool.jpg",
             "alt": "Outil de cryptanalyse dans un terminal",
             "width": 1400,
             "height": 856
+          },
+          {
+            "src": "projects/vigenere_kasiski.jpg",
+            "alt": "Résultat d’une analyse de Kasiski dans la console",
+            "width": 627,
+            "height": 234
           }
         ],
-        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console"
+        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console",
+        "team": "En binôme",
+        "role": "La moitié du travail, à parts égales",
+        "learned": "J’ai vu comment une faiblesse de structure d’un chiffre se détecte avec un peu de statistiques. J’ai aussi appris à découper un programme console en modules simples à relire."
       },
       {
         "slug": "mini-jeux",
         "title": "Mini-jeux",
         "category": "games",
         "tone": "mint",
-        "when": "BUT Informatique",
-        "summary": "Morpion, Puissance 4 et Allumettes, avec une IA et des scores.",
-        "need": "Regrouper plusieurs jeux classiques dans un même programme, jouables à deux ou contre l’ordinateur.",
+        "when": "BUT Informatique 1re année (SAE 1.01 et 1.02), décembre 2024 à janvier 2025",
+        "summary": "Allumettes, Devinette, Morpion et Puissance 4, avec des bots et des scores.",
+        "need": "Réaliser en console un programme de mini-jeux pour deux joueurs, avec profils de joueurs et classements.",
         "did": [
-          "Écrit trois jeux avec un code découpé en modules réutilisables.",
-          "Ajouté une IA simple pour le mode solo.",
-          "Centralisé les scores et vérifié chaque saisie des joueurs."
+          "Codé quatre jeux (Allumettes, Devinette, Morpion, Puissance 4), chacun dans son module.",
+          "Écrit des bots à plusieurs niveaux de difficulté, jouables contre un joueur ou entre eux.",
+          "Ajouté la gestion des joueurs et des scores, sauvegardés avec pickle.",
+          "Vérifié les saisies et testé les cas valides et invalides avec des jeux d’essai."
         ],
-        "tech": ["Python", "POO", "Algorithmique"],
+        "tech": [
+          "Python",
+          "Algorithmique",
+          "Modules",
+          "Pickle"
+        ],
         "images": [
           {
             "src": "projects/minigames_menu.jpg",
@@ -238,22 +416,30 @@
             "height": 882
           }
         ],
-        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs"
+        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs",
+        "team": "En binôme",
+        "role": "Le développement des jeux, des bots et des scores",
+        "learned": "J’ai appris à organiser un projet de plusieurs milliers de lignes en modules, et à le partager à deux. Écrire des bots de niveaux différents m’a aussi forcé à bien séparer la logique du jeu de l’affichage."
       },
       {
         "slug": "simulation-ecosysteme",
         "title": "Simulation d’écosystème",
         "category": "software",
         "tone": "lilac",
-        "when": "BUT Informatique",
+        "when": "Lycée, spécialité NSI, octobre 2023 à février 2024",
         "summary": "Des loups, des moutons, et l’équilibre qui s’installe (ou pas).",
-        "need": "Simuler des prédateurs et des proies sur une grille, pour voir comment les populations évoluent.",
+        "need": "Projet de NSI. Simuler une prairie avec des moutons et des loups, tour par tour, pour voir comment les populations évoluent.",
         "did": [
-          "Modélisé les animaux en classes, avec héritage.",
-          "Géré la faim, la reproduction, la chasse et les déplacements.",
-          "Affiché la simulation et les statistiques en console, avec des réglages."
+          "Modélisé la prairie en grille, avec un niveau d’herbe de 0 à 9 qui repousse à chaque tour.",
+          "Codé les moutons et les loups en classes, avec énergie, faim, déplacement et reproduction.",
+          "Programmé les loups pour aller vers le mouton le plus proche.",
+          "Ajouté des réglages au lancement et un affichage en console, avec naissances et morts."
         ],
-        "tech": ["Python", "POO", "Simulation"],
+        "tech": [
+          "Python",
+          "POO",
+          "Simulation"
+        ],
         "images": [
           {
             "src": "projects/ecosystem_sim.jpg",
@@ -262,25 +448,39 @@
             "height": 1400
           }
         ],
-        "github": "https://github.com/Bessastien/ecosysteme"
+        "github": "https://github.com/Bessastien/ecosysteme",
+        "team": "Projet de lycée",
+        "role": "Simulation proies et prédateurs en Python",
+        "learned": "C’était mon premier projet en programmation objet. J’y ai vu que de petites règles simples suffisent à produire un comportement d’ensemble difficile à prévoir."
       },
       {
         "slug": "services-reseau",
-        "title": "Services réseau sous Linux",
+        "title": "Services réseau et sous-réseaux",
         "category": "network",
         "tone": "butter",
-        "when": "BUT Informatique",
-        "summary": "DHCP, DNS et serveur web, installés et sécurisés à la main.",
-        "need": "Installer et configurer les services de base d’un réseau, pour qu’ils tiennent même si une machine tombe.",
+        "when": "2025, BUT 1",
+        "summary": "Un réseau d’entreprise simulé avec Kathará : sous-réseaux, DHCP, SSH et FTP.",
+        "need": "Projet de première année (SAÉ 2.03). Découper la plage 172.23.196.0/22 en sous-réseaux et installer les services du réseau d’une entreprise de développement.",
         "did": [
-          "Installé et configuré un serveur DHCP et un serveur DNS.",
-          "Déployé un serveur web Apache.",
-          "Mis en place la redondance et sécurisé les services.",
-          "Automatisé le déploiement avec des scripts et documenté le tout."
+          "Découpé la plage privée en zones : personnel, clients, serveurs et routeurs.",
+          "Décrit le réseau dans Kathará, avec les machines, les routeurs et leurs interfaces.",
+          "Configuré un serveur DHCP pour les postes clients.",
+          "Installé et testé un serveur FTP (vsftpd) et une connexion SSH.",
+          "Vérifié les échanges avec ping et Wireshark, puis rédigé le README."
         ],
-        "tech": ["Linux", "DHCP", "DNS", "Apache"],
-        "images": [],
-        "github": "https://github.com/Bessastien/sae2.03"
+        "tech": [
+          "Kathará",
+          "Linux",
+          "DHCP",
+          "SSH",
+          "FTP",
+          "Wireshark"
+        ],
+        "team": "En binôme",
+        "role": "La configuration complète du réseau",
+        "learned": "J’ai appris à calculer des sous-réseaux et à configurer des routeurs et des services sous Linux. J’ai aussi appris à vérifier un réseau avec Wireshark.",
+        "github": "https://github.com/Bessastien/sae2.03",
+        "images": []
       }
     ]
   },
@@ -336,7 +536,14 @@
       {
         "group": "Langages",
         "tone": "peach",
-        "items": ["C#", "Java", "Python", "SQL", "C++", "TypeScript"]
+        "items": [
+          "C#",
+          "Java",
+          "Python",
+          "SQL",
+          "C++",
+          "TypeScript"
+        ]
       },
       {
         "group": "Web",
@@ -370,7 +577,13 @@
       {
         "group": "Méthodes",
         "tone": "butter",
-        "items": ["Agile, Scrum", "Tests logiciels", "SOLID", "MVC", "Gestion de projet"]
+        "items": [
+          "Agile, Scrum",
+          "Tests logiciels",
+          "SOLID",
+          "MVC",
+          "Gestion de projet"
+        ]
       }
     ],
     "languagesTitle": "Langues parlées",

@@ -25,7 +25,7 @@
 
 .back {
   display: inline-block;
-  margin-bottom: var(--bs-space-5);
+  margin-bottom: var(--bs-space-8);
   font-weight: 700;
   text-underline-offset: 4px;
 }
