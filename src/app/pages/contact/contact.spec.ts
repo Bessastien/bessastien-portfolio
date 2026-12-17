@@ -53,7 +53,7 @@ describe('ContactPage', () => {
     fixture.detectChanges();
 
     const [url, init] = fetchSpy.mock.calls[0];
-    expect(url).toBe('/');
+    expect(url).toBe('/fr/contact/');
     const body = new URLSearchParams(String(init?.body));
     expect(body.get('form-name')).toBe('contact');
     expect(body.get('email')).toBe('ada@exemple.com');
