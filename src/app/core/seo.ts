@@ -29,18 +29,26 @@ export class Seo {
     this.meta.updateTag({ property: 'og:description', content: desc });
     this.meta.updateTag({ property: 'og:url', content: url });
     this.meta.updateTag({ property: 'og:locale', content: lang === 'fr' ? 'fr_FR' : 'en_GB' });
-    if (path === '404') this.meta.updateTag({ name: 'robots', content: 'noindex' });
-    else this.meta.removeTag('name="robots"');
+    this.meta.updateTag({
+      property: 'og:image',
+      content: `${ORIGIN}/projects/portfolio_preview.jpg`,
+    });
+    this.meta.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
 
-    const head = this.document.head;
-    head.querySelectorAll('link[data-seo]').forEach((el) => el.remove());
+    this.document.head.querySelectorAll('link[data-seo]').forEach((el) => el.remove());
+    if (path === '404') {
+      // Page d'erreur : pas indexée, donc ni canonical ni versions dans d'autres langues.
+      this.meta.updateTag({ name: 'robots', content: 'noindex' });
+      return;
+    }
+    this.meta.removeTag('name="robots"');
     this.addLink('canonical', url);
     for (const other of LANGS) this.addLink('alternate', this.url(other, path), other);
     this.addLink('alternate', this.url('en', path), 'x-default');
   }
 
   private url(lang: string, path: string): string {
-    return `${ORIGIN}/${lang}${path ? '/' + path : ''}`;
+    return `${ORIGIN}/${lang}/${path ? path + '/' : ''}`;
   }
 
   private addLink(rel: string, href: string, hreflang?: string): void {

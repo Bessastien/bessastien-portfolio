@@ -1,5 +1,8 @@
+import { DOCUMENT } from '@angular/common';
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
+import { filter } from 'rxjs';
 import { I18n } from './core/i18n';
 import { SiteFooter } from './layout/site-footer';
 import { SiteHeader } from './layout/site-header';
@@ -9,7 +12,7 @@ import { SiteHeader } from './layout/site-header';
   imports: [RouterOutlet, SiteHeader, SiteFooter],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <a class="skip" href="#main">{{ i18n.t().nav.skip }}</a>
+    <a class="skip" href="#main" (click)="skipToMain($event)">{{ i18n.t().nav.skip }}</a>
     <pf-site-header />
     <main id="main" tabindex="-1">
       <router-outlet />
@@ -46,4 +49,28 @@ import { SiteHeader } from './layout/site-header';
 })
 export class App {
   protected readonly i18n = inject(I18n);
+  private readonly document = inject(DOCUMENT);
+
+  constructor() {
+    // Après chaque changement de page, le focus revient sur le contenu (sauf à la première).
+    let first = true;
+    inject(Router)
+      .events.pipe(
+        filter((e) => e instanceof NavigationEnd),
+        takeUntilDestroyed(),
+      )
+      .subscribe(() => {
+        if (first) {
+          first = false;
+          return;
+        }
+        this.document.getElementById('main')?.focus({ preventScroll: true });
+      });
+  }
+
+  /** Le lien d'évitement ne passe pas par `#main` : la balise base le renverrait à l'accueil. */
+  protected skipToMain(event: Event): void {
+    event.preventDefault();
+    this.document.getElementById('main')?.focus();
+  }
 }

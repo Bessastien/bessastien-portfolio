@@ -98,3 +98,20 @@
     padding-bottom: var(--bs-space-7);
   }
 }
+
+.world {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: var(--bs-space-6);
+  margin-top: var(--bs-space-8);
+}
+.world-text p {
+  max-width: 34ch;
+  font-size: var(--bs-text-lg);
+}
+@media (max-width: 760px) {
+  .world {
+    grid-template-columns: 1fr;
+  }
+}
