@@ -60,6 +60,11 @@ import { Seo } from '../../core/seo';
           </section>
 
           <section>
+            <h2 class="panel-title">{{ t.interestsTitle }}</h2>
+            <p class="other-intro">{{ t.interests }}</p>
+          </section>
+
+          <section>
             <h2 class="panel-title">{{ t.otherTitle }}</h2>
             <p class="other-intro">{{ t.otherIntro }}</p>
             <bs-timeline [items]="t.other" [quiet]="true" />

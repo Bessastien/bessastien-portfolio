@@ -513,7 +513,7 @@
         "period": "2026 – 2029",
         "title": "ESIGELEC, école d’ingénieur",
         "place": "Poitiers, dominante Développement logiciel, test et qualité",
-        "detail": "Architecture et tests (TDD, DevOps), cloud, cybersécurité, gestion de projet. Certification ISTQB.",
+        "detail": "Architecture et tests (TDD, DevOps), cloud, cybersécurité, gestion de projet. Certifications ISTQB et Numérique Responsable.",
         "tone": "lilac"
       },
       {
@@ -542,7 +542,9 @@
           "Python",
           "SQL",
           "C++",
-          "TypeScript"
+          "TypeScript",
+          "POO",
+          "Algorithmique"
         ]
       },
       {
@@ -557,7 +559,9 @@
           "Express",
           "PHP",
           "HTML",
-          "CSS"
+          "CSS",
+          "API REST",
+          "JavaFX"
         ]
       },
       {
@@ -571,7 +575,9 @@
           "CI/CD",
           "Linux",
           "Visual Studio",
-          "Figma"
+          "Figma",
+          "NoSQL",
+          "UML"
         ]
       },
       {
@@ -583,6 +589,29 @@
           "SOLID",
           "MVC",
           "Gestion de projet"
+        ]
+      },
+      {
+        "group": "Réseau et sécurité",
+        "tone": "sky",
+        "items": [
+          "TCP/IP",
+          "DHCP",
+          "DNS",
+          "Apache",
+          "SSH",
+          "Cryptographie"
+        ]
+      },
+      {
+        "group": "Qualités",
+        "tone": "white",
+        "items": [
+          "Travail d’équipe",
+          "Communication",
+          "Autonomie",
+          "Curiosité",
+          "Esprit critique"
         ]
       }
     ],
@@ -600,6 +629,11 @@
     "otherTitle": "Autres expériences",
     "otherIntro": "Des jobs hors informatique, où j’ai appris la rigueur et le travail en équipe.",
     "other": [
+      {
+        "period": "2026, 3 semaines",
+        "title": "Mise sous pli de courriers",
+        "place": "DGFIP, Finances publiques"
+      },
       {
         "period": "2025",
         "title": "Runner et service",
@@ -620,7 +654,9 @@
         "title": "Agent des services techniques",
         "place": "Services techniques municipaux"
       }
-    ]
+    ],
+    "interestsTitle": "Hors du clavier",
+    "interests": "Bricolage (voiture, PC), ski, escalade, surf et voyages, pour découvrir des lieux et des cultures."
   },
   "contact": {
     "title": "On en parle ?",

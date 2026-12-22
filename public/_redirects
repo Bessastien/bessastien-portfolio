@@ -1,3 +1,9 @@
+# Ancien domaine : tout renvoie vers le portfolio, de façon permanente
+https://bessastien.fr/*       https://portfolio.bessastien.fr/  301!
+https://www.bessastien.fr/*   https://portfolio.bessastien.fr/  301!
+http://bessastien.fr/*        https://portfolio.bessastien.fr/  301!
+http://www.bessastien.fr/*    https://portfolio.bessastien.fr/  301!
+
 # Accueil : français pour les navigateurs en français, anglais sinon
 /  /fr  302!  Language=fr
 /  /en  302!

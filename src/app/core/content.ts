@@ -103,6 +103,8 @@ export interface Content {
     skills: { group: string; items: string[]; tone: BsTone }[];
     languagesTitle: string;
     languages: { name: string; level?: string }[];
+    interestsTitle: string;
+    interests: string;
     otherTitle: string;
     otherIntro: string;
     other: BsTimelineItem[];
