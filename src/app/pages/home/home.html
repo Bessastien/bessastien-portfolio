@@ -29,6 +29,14 @@
     </ul>
   </section>
 
+  <section class="world" aria-labelledby="world-title">
+    <div class="world-text">
+      <h2 id="world-title" class="pf-section-title">{{ t.home.mapTitle }}</h2>
+      <p>{{ t.home.mapText }}</p>
+    </div>
+    <pf-world-map [label]="t.home.mapLabel" [pinLabel]="t.home.mapPin" />
+  </section>
+
   <section class="bottom">
     <div class="tools">
       <h2 class="pf-section-title">{{ t.home.toolsTitle }}</h2>

@@ -71,6 +71,10 @@ export interface Content {
     ctaTitle: string;
     ctaText: string;
     ctaWrite: string;
+    mapTitle: string;
+    mapText: string;
+    mapLabel: string;
+    mapPin: string;
   };
   projects: {
     title: string;

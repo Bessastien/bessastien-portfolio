@@ -16,7 +16,6 @@ import { ExternalLink } from '../shared/external-link';
       <ul>
         <li><a pfExternal href="https://github.com/Bessastien">GitHub</a></li>
         <li><a pfExternal href="https://www.linkedin.com/in/bessastien">LinkedIn</a></li>
-        <li><a pfExternal href="https://bessastien.fr">bessastien.fr</a></li>
         <li>
           <a [routerLink]="i18n.link('legal')">{{ t.footer.legal }}</a>
         </li>

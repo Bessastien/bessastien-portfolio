@@ -40,6 +40,9 @@ export class SiteHeader {
     if (isLang(segments[0])) segments[0] = code;
     else segments.unshift(code);
     this.menuOpen.set(false);
-    void this.router.navigateByUrl('/' + segments.join('/'));
+    void this.router.navigate(['/', ...segments], {
+      queryParams: tree.queryParams,
+      fragment: tree.fragment ?? undefined,
+    });
   }
 }

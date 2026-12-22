@@ -4,10 +4,11 @@ import { BsBadge, BsButton, BsSquishText } from 'bessastien-ds';
 import { I18n } from '../../core/i18n';
 import { Seo } from '../../core/seo';
 import { ProjectWall } from '../../shared/project-wall';
+import { WorldMap } from '../../shared/world-map';
 
 @Component({
   selector: 'pf-home',
-  imports: [RouterLink, BsButton, BsBadge, BsSquishText, ProjectWall],
+  imports: [RouterLink, BsButton, BsBadge, BsSquishText, ProjectWall, WorldMap],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './home.html',
   styleUrl: './home.css',

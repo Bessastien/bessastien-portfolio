@@ -18,11 +18,11 @@
   "home": {
     "title": "Sébastien Dabert, développeur",
     "lookingFor": "Je cherche un stage de 12 à 16 semaines à l’étranger en 2028.",
-    "hello": "Salut, moi c’est",
+    "hello": "Bonjour, moi c’est",
     "name": "Sébastien",
     "intro": "Élève ingénieur à l’ESIGELEC et apprenti développeur chez Safran, je construis et teste des applications web métier.",
     "seeProjects": "Voir mes projets",
-    "downloadCv": "Télécharger mon CV (en anglais)",
+    "downloadCv": "Télécharger mon CV",
     "featuredTitle": "Trois projets pour commencer",
     "allProjects": "Voir les 11 projets",
     "toolsTitle": "Ce que j’utilise",
@@ -41,8 +41,12 @@
     ],
     "toolsMore": "Tout mon parcours",
     "ctaTitle": "Un stage chez vous ?",
-    "ctaText": "De 12 à 16 semaines, entre le 21 février et fin août 2028. Ouvert à tous les pays, avec une envie particulière pour l’Inde et la Chine.",
-    "ctaWrite": "M’écrire"
+    "ctaText": "De 12 à 16 semaines, entre le 21 février et fin août 2028. Ouvert à tous les pays.",
+    "ctaWrite": "M’écrire",
+    "mapTitle": "Un stage, où que vous soyez",
+    "mapText": "Je pars de Poitiers. Du 21 février au 31 août 2028, pour 12 à 16 semaines, dans le pays de votre choix.",
+    "mapLabel": "Planisphère en pâte à modeler, avec Poitiers marquée d’une boule rouge.",
+    "mapPin": "Poitiers"
   },
   "projects": {
     "title": "Mes projets",
@@ -79,7 +83,7 @@
         "when": "Décembre 2025",
         "team": "8 personnes",
         "summary": "Un site-jeu pour la souveraineté numérique, fait en une nuit à huit.",
-        "need": "Le sujet de la Nuit de l’Info 2025 : comment une école peut tenir tête aux Big Tech ? Notre équipe a répondu avec un arbre de compétences à explorer, des QCM et des mini-jeux cachés, le tout à finir avant le lever du jour.",
+        "need": "Le sujet de la Nuit de l’Info 2025 : comment une école peut tenir tête aux Big Tech ? Notre équipe a répondu avec un arbre de compétences à explorer, des QCM et des mini-jeux cachés, le tout à finir avant le lever du jour.",
         "did": [
           "Mis en place la structure du projet en Vue 3 et Vite, avec le routage et l’arbre de compétences.",
           "Ajouté le visualiseur audio, une branche annexe de l’arbre, et intégré le jeu Snake caché.",
@@ -120,10 +124,10 @@
         "featured": true,
         "when": "Décembre 2025 à avril 2026, SAÉ du BUT 2",
         "summary": "Une application web pour écrire, dessiner et imprimer les modes opératoires des ateliers Legrand.",
-        "need": "Projet de SAÉ proposé par Legrand. Les opérateurs suivent des modes opératoires : des étapes numérotées, avec du texte, des images et des schémas. Il fallait un outil pour les créer, les enregistrer en base et les lire ou les imprimer à l’atelier.",
+        "need": "Projet de SAÉ proposé par Legrand. Les opérateurs suivent des modes opératoires : des étapes numérotées, avec du texte, des images et des schémas. Il fallait un outil pour les créer, les enregistrer en base et les lire ou les imprimer à l’atelier.",
         "did": [
-          "Développé la zone de dessin de chaque étape avec Fabric.js : formes, flèches, couleurs, ordre des calques et barre d’outils.",
-          "Géré les images : import, recadrage, conversion des formats non pris en charge et tri par glisser-déposer.",
+          "Développé la zone de dessin de chaque étape avec Fabric.js : formes, flèches, couleurs, ordre des calques et barre d’outils.",
+          "Géré les images : import, recadrage, conversion des formats non pris en charge et tri par glisser-déposer.",
           "Branché l’interface Vue sur l’API Express, avec sauvegarde automatique et alerte avant de quitter sans enregistrer.",
           "Écrit une grande partie des tests unitaires du client avec Vitest, et la route d’envoi d’images côté serveur."
         ],
@@ -140,13 +144,13 @@
         "images": [
           {
             "src": "projects/legrand_reader.jpg",
-            "alt": "Le mode lecture : trois étapes, dont une avec un schéma, et la répétition ×4",
+            "alt": "Le mode lecture : trois étapes, dont une avec un schéma, et la répétition ×4",
             "width": 1470,
             "height": 719
           },
           {
             "src": "projects/legrand_editor.jpg",
-            "alt": "L’éditeur : texte mis en forme et zone de dessin de l’étape 1",
+            "alt": "L’éditeur : texte mis en forme et zone de dessin de l’étape 1",
             "width": 1470,
             "height": 719
           }
@@ -166,7 +170,7 @@
         "need": "Je voulais un site qui me ressemble pour trouver un stage à l’étranger, en français et en anglais, et facile à tenir à jour.",
         "did": [
           "Créé un design system Angular de 15 composants, documenté dans Storybook.",
-          "Testé chaque composant, accessibilité comprise, dans une intégration continue.",
+          "Testé les composants, accessibilité comprise, dans une intégration continue.",
           "Construit ce site en pages générées à l’avance, servies par Netlify.",
           "Mis en ligne le tout sur mes sous-domaines, avec DNS chez OVH."
         ],
@@ -197,15 +201,15 @@
         "featured": false,
         "when": "2026",
         "summary": "Un site public et une administration privée pour que la section CFTC du CHU de Poitiers publie ses actualités et ses documents.",
-        "need": "La section syndicale voulait informer les agents du CHU : actualités, flyers, équipe, contacts. Deux ou trois responsables devaient pouvoir tout mettre à jour sans développeur.",
+        "need": "La section syndicale voulait informer les agents du CHU : actualités, flyers, équipe, contacts. Deux ou trois responsables devaient pouvoir tout mettre à jour sans développeur.",
         "did": [
-          "Développé le site public en Vue 3 : actualités avec recherche, flyers, équipe, contact, pages en français et en anglais.",
+          "Développé le site public en Vue 3 : actualités avec recherche, flyers, équipe, contact, pages en français et en anglais.",
           "Construit une API en architecture MVC (contrôleurs, services, dépôts) avec PostgreSQL et Supabase Auth.",
           "Créé une administration privée avec deux rôles (gestionnaire, président), invitations par e-mail et mot de passe oublié.",
-          "Ajouté le dépôt de PDF et d'images, un lecteur PDF avec aperçu, et l'optimisation des images avant envoi.",
-          "Mis en ligne une préproduction sur Netlify, avec protection CSRF, en-têtes de sécurité et tests automatisés."
+          "Ajouté le dépôt de PDF et d’images, un lecteur PDF avec aperçu, et l’optimisation des images avant envoi.",
+          "Mis en ligne un environnement de préproduction sur Netlify, avec protection CSRF, en-têtes de sécurité et tests automatisés."
         ],
-        "learned": "J'ai appris à construire un backend complet avec une authentification réelle et des droits par rôle. J'ai aussi vu qu'un site pour des non-informaticiens demande de la clarté dans l'administration et des documents de déploiement précis.",
+        "learned": "J’ai appris à construire un backend complet avec une authentification réelle et des droits par rôle. J’ai aussi vu qu’un site pour des non-informaticiens demande de la clarté dans l’administration et des documents de déploiement précis.",
         "tech": [
           "Vue 3",
           "Bun",
@@ -236,7 +240,7 @@
           }
         ],
         "url": "https://cftc-chu-poitiers.netlify.app",
-        "team": "Projet personnel, seul",
+        "team": "Seul",
         "role": "Tout, de la conception à la mise en ligne"
       },
       {
@@ -247,15 +251,15 @@
         "featured": false,
         "when": "Mars 2026, SAÉ du BUT 2",
         "summary": "Une application .NET MAUI pour découvrir des stations de ski avec leur température en direct.",
-        "need": "SAÉ du BUT Informatique : réaliser une application mobile en plusieurs étapes avec .NET MAUI. Elle liste des stations de ski, affiche la météo et permet d'en ajouter.",
+        "need": "SAÉ du BUT Informatique : réaliser une application mobile en plusieurs étapes avec .NET MAUI. Elle liste des stations de ski, affiche la météo et permet d’en ajouter.",
         "did": [
-          "Développé l'application en C# avec le modèle MVVM et CommunityToolkit.Mvvm.",
+          "Développé l’application en C# avec le modèle MVVM et CommunityToolkit.Mvvm.",
           "Stocké les stations dans une base SQLite avec Entity Framework Core.",
-          "Appelé l'API Open-Meteo pour afficher la température actuelle de chaque station.",
-          "Ajouté la recherche d'une image par l'API Unsplash et la position de l'appareil pour remplir une station.",
-          "Créé une page d'outils avec un convertisseur d'altitude et une liste de contrôle avant le départ."
+          "Appelé l’API Open-Meteo pour afficher la température actuelle de chaque station.",
+          "Ajouté la recherche d’une image par l’API Unsplash et la position de l’appareil pour remplir une station.",
+          "Créé une page d’outils avec un convertisseur d’altitude et une liste de contrôle avant le départ."
         ],
-        "learned": "J'ai appris à structurer une application mobile avec MVVM et à appeler des API externes sans bloquer l'interface. J'ai aussi vu comment gérer les erreurs réseau pour que l'écran reste utilisable.",
+        "learned": "J’ai appris à structurer une application mobile avec MVVM et à appeler des API externes sans bloquer l’interface. J’ai aussi vu comment gérer les erreurs réseau pour que l’écran reste utilisable.",
         "tech": [
           "C#",
           ".NET MAUI",
@@ -268,7 +272,7 @@
         "images": [
           {
             "src": "projects/maui_screens.jpg",
-            "alt": "Trois écrans de SkiApp sur iPhone : stations avec leur température, ajout d’une station, outils du skieur",
+            "alt": "Trois écrans de SkiApp sur iPhone : stations avec leur température, ajout d’une station, outils du skieur",
             "width": 1400,
             "height": 820
           }
@@ -282,7 +286,7 @@
         "title": "La Cosina",
         "category": "web",
         "tone": "butter",
-        "when": "2025–2026, BUT 2",
+        "when": "2025 – 2026, BUT 2",
         "summary": "Un site de recettes traditionnelles avec comptes, favoris et commentaires, en PHP.",
         "need": "Travaux pratiques de PHP (module R3.01). Faire un site de recettes où l’on peut se connecter, proposer des recettes, les commenter et les mettre en favoris.",
         "did": [
@@ -301,7 +305,7 @@
           "HTML",
           "CSS"
         ],
-        "team": "Individuel",
+        "team": "Seul",
         "role": "Développeur unique",
         "learned": "J’ai appris à structurer un site en PHP avec un modèle MVC et à sécuriser les formulaires. J’ai aussi appris à gérer des rôles et une validation avant publication.",
         "github": "https://github.com/Bessastien/lacosina",
@@ -336,7 +340,7 @@
           "JUnit",
           "POO"
         ],
-        "team": "Équipe de 5",
+        "team": "5 personnes",
         "role": "Développeur, interface JavaFX et règles du jeu",
         "learned": "J’ai appris à travailler à 5 sur un même dépôt Git, avec des branches et des pull requests. J’ai aussi appris à séparer la logique du jeu de l’interface.",
         "github": "https://github.com/Bessastien/latice",
@@ -487,10 +491,14 @@
   "journey": {
     "title": "Mon parcours",
     "intro": "L’école, les projets qui ont compté, et les jobs qui m’ont appris à travailler avec les autres.",
-    "cvTitle": "Mon CV en PDF",
+    "cvTitle": "Mes CV en PDF",
     "cvs": [
       {
-        "label": "English (anglais)",
+        "label": "Français",
+        "href": "cv/cv-sebastien-dabert-fr.pdf"
+      },
+      {
+        "label": "Anglais (English)",
         "href": "cv/cv-sebastien-dabert-en.pdf"
       }
     ],
@@ -632,7 +640,7 @@
       {
         "period": "2026, 3 semaines",
         "title": "Mise sous pli de courriers",
-        "place": "DGFIP, Finances publiques"
+        "place": "DGFiP, Finances publiques"
       },
       {
         "period": "2025",
@@ -647,7 +655,7 @@
       {
         "period": "2024",
         "title": "Agent contractuel",
-        "place": "DGFIP, Finances publiques"
+        "place": "DGFiP, Finances publiques"
       },
       {
         "period": "2022 – 2024",
@@ -662,18 +670,18 @@
     "title": "On en parle ?",
     "intro": "Pour un stage, une question sur un projet, ou juste pour dire bonjour. Je réponds en français ou en anglais, en général sous 48 heures.",
     "formTitle": "M’écrire un message",
-    "name": "Ton nom",
+    "name": "Votre nom",
     "namePlaceholder": "Ada Lovelace",
-    "email": "Ton e-mail",
+    "email": "Votre e-mail",
     "emailPlaceholder": "ada@exemple.com",
-    "emailHint": "Pour que je puisse te répondre, rien de plus.",
-    "message": "Ton message",
+    "emailHint": "Pour que je puisse vous répondre, rien de plus.",
+    "message": "Votre message",
     "messagePlaceholder": "Bonjour Sébastien, …",
     "send": "Envoyer le message",
     "sending": "Envoi…",
     "sent": "Message envoyé",
-    "sentDetail": "Merci ! Je te réponds vite.",
-    "failed": "Le message n’est pas parti. Réessaie, ou écris-moi directement par e-mail.",
+    "sentDetail": "Merci ! Je vous réponds vite.",
+    "failed": "Le message n’est pas parti. Réessayez, ou écrivez-moi directement par e-mail.",
     "required": "Ce champ est à remplir.",
     "invalidEmail": "Cette adresse e-mail ne semble pas complète.",
     "elsewhere": "Ou ailleurs",
@@ -719,7 +727,7 @@
         "title": "Qui publie ce site",
         "lines": [
           "Sébastien Dabert, à titre personnel et non professionnel. C’est aussi le directeur de la publication.",
-          "Contact : sebdab86@gmail.com, ou le formulaire de la page Contact."
+          "Contact : sebdab86@gmail.com, ou le formulaire de la page Contact."
         ]
       },
       {
@@ -727,7 +735,7 @@
         "title": "Hébergement",
         "lines": [
           "Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis.",
-          "Site web : www.netlify.com. Contact : www.netlify.com/contact."
+          "Site web : www.netlify.com. Contact : www.netlify.com/contact."
         ]
       },
       {
@@ -757,6 +765,6 @@
         ]
       }
     ],
-    "updated": "Dernière mise à jour : décembre 2026."
+    "updated": "Dernière mise à jour : décembre 2026."
   }
 }

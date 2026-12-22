@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Sébastien Dabert",
-    "description": "Software engineering student looking for a 12 to 16 week internship abroad in 2028. My projects, my path and how to reach me."
+    "description": "Software engineering student looking for a 12 to 16 week internship abroad in 2028. My projects, my background and how to reach me."
   },
   "nav": {
     "home": "Home",
@@ -41,8 +41,12 @@
     ],
     "toolsMore": "My whole journey",
     "ctaTitle": "An internship with you?",
-    "ctaText": "12 to 16 weeks, between 21 February and the end of August 2028. Open to any country, with a special wish for India and China.",
-    "ctaWrite": "Write to me"
+    "ctaText": "12 to 16 weeks, between 21 February and the end of August 2028. Open to any country.",
+    "ctaWrite": "Write to me",
+    "mapTitle": "An internship, wherever you are",
+    "mapText": "I’m based in Poitiers, France. Between 21 February and 31 August 2028, for 12 to 16 weeks, in the country of your choice.",
+    "mapLabel": "Clay-style world map with Poitiers marked by a red ball.",
+    "mapPin": "Poitiers"
   },
   "projects": {
     "title": "My projects",
@@ -83,7 +87,7 @@
         "did": [
           "Set up the project structure in Vue 3 and Vite, with routing and the skill tree.",
           "Added the audio visualizer, a side branch of the tree, and integrated the hidden Snake game.",
-          "Wrote a reset tool for the progress state, handy for testing the site during the night.",
+          "Wrote a reset tool for the progress state, handy for testing the site overnight.",
           "Wrote the README and put the site online on my own domain."
         ],
         "tech": [
@@ -166,7 +170,7 @@
         "need": "I wanted a site that feels like me to find an internship abroad, in French and English, and easy to keep up to date.",
         "did": [
           "Created an Angular design system of 15 components, documented in Storybook.",
-          "Tested every component, accessibility included, in continuous integration.",
+          "Tested the components, accessibility included, in continuous integration.",
           "Built this site as pages generated ahead of time and served by Netlify.",
           "Put everything online on my subdomains, with DNS at OVH."
         ],
@@ -203,7 +207,7 @@
           "Built an MVC API (controllers, services, repositories) with PostgreSQL and Supabase Auth.",
           "Created a private admin area with two roles (manager, president), email invitations and password reset.",
           "Added PDF and image upload, a PDF viewer with preview, and image optimisation before upload.",
-          "Deployed a preproduction on Netlify, with CSRF protection, security headers and automated tests."
+          "Deployed a staging environment on Netlify, with CSRF protection, security headers and automated tests."
         ],
         "learned": "I learned to build a complete backend with real authentication and role-based permissions. I also saw that a site for non-technical users needs a clear admin area and precise deployment docs.",
         "tech": [
@@ -236,7 +240,7 @@
           }
         ],
         "url": "https://cftc-chu-poitiers.netlify.app",
-        "team": "Personal project, solo",
+        "team": "Solo",
         "role": "Everything, from design to going live"
       },
       {
@@ -282,7 +286,7 @@
         "title": "La Cosina",
         "category": "web",
         "tone": "butter",
-        "when": "2025–2026, second year (BUT 2)",
+        "when": "2025 – 2026, second year (BUT 2)",
         "summary": "A traditional recipe site with accounts, favourites and comments, in PHP.",
         "need": "PHP practical work (module R3.01). Build a recipe site where users can log in, submit recipes, comment on them and save favourites.",
         "did": [
@@ -310,7 +314,7 @@
           }
         ],
         "github": "https://github.com/Bessastien/lacosina",
-        "team": "Solo project",
+        "team": "Solo",
         "role": "Sole developer",
         "learned": "I learned to structure a PHP site with an MVC pattern and to secure forms. I also learned to handle roles and approval before publishing."
       },
@@ -345,7 +349,7 @@
           }
         ],
         "github": "https://github.com/Bessastien/latice",
-        "team": "Team of 5",
+        "team": "5 people",
         "role": "Developer, JavaFX interface and game rules",
         "learned": "I learned to work as a team of 5 on one Git repository, with branches and pull requests. I also learned to keep the game logic separate from the interface."
       },
@@ -360,7 +364,7 @@
         "did": [
           "Coded encryption and decryption with a key, keeping case and punctuation.",
           "Implemented Kasiski analysis. It finds repeated fragments and takes the GCD of their distances.",
-          "Built a colored console menu, with keyboard input or reading from a file.",
+          "Built a coloured console menu, with keyboard input or reading from a file.",
           "Split the code into modules (cipher, Kasiski, tools, style) and wrote a rules and help page."
         ],
         "tech": [
@@ -390,7 +394,7 @@
       },
       {
         "slug": "mini-jeux",
-        "title": "Mini games",
+        "title": "Mini-games",
         "category": "games",
         "tone": "mint",
         "when": "First year of the BUT Computer Science degree (SAE 1.01 and 1.02), December 2024 to January 2025",
@@ -419,7 +423,7 @@
         "github": "https://github.com/Bessastien/Mini-jeux-Interactifs",
         "team": "Pair project",
         "role": "Building the games, the bots and the scores",
-        "learned": "I learned to organize a project of several thousand lines into modules, and to share it between two people. Writing bots of different levels also pushed me to keep game logic apart from display."
+        "learned": "I learned to organise a project of several thousand lines into modules, and to share it between two people. Writing bots of different levels also pushed me to keep game logic apart from display."
       },
       {
         "slug": "simulation-ecosysteme",
@@ -451,7 +455,7 @@
         "github": "https://github.com/Bessastien/ecosysteme",
         "team": "High school project",
         "role": "Predator and prey simulation in Python",
-        "learned": "This was my first object-oriented project. I saw that a few simple rules are enough to produce a global behavior that is hard to predict."
+        "learned": "This was my first object-oriented project. I saw that a few simple rules are enough to produce a global behaviour that is hard to predict."
       },
       {
         "slug": "services-reseau",
@@ -460,7 +464,7 @@
         "tone": "butter",
         "when": "2025, first year (BUT 1)",
         "summary": "A simulated company network built with Kathará: subnets, DHCP, SSH and FTP.",
-        "need": "First-year project (SAÉ 2.03). Split the 172.23.196.0/22 range into subnets and set up the services of a software company's network.",
+        "need": "First-year project (SAÉ 2.03). Split the 172.23.196.0/22 range into subnets and set up the services of a software company’s network.",
         "did": [
           "Split the private range into zones: staff, clients, servers and routers.",
           "Described the network in Kathará, with machines, routers and their interfaces.",
@@ -487,11 +491,15 @@
   "journey": {
     "title": "My journey",
     "intro": "School, the projects that mattered, and the jobs that taught me to work with others.",
-    "cvTitle": "My CV as a PDF",
+    "cvTitle": "My CVs as PDFs",
     "cvs": [
       {
         "label": "English",
         "href": "cv/cv-sebastien-dabert-en.pdf"
+      },
+      {
+        "label": "Français (French)",
+        "href": "cv/cv-sebastien-dabert-fr.pdf"
       }
     ],
     "timeline": [
@@ -505,7 +513,7 @@
       {
         "period": "Since September 2026",
         "title": "Software apprentice at Safran",
-        "place": "Work-study, for 3 years",
+        "place": "3-year work-study programme",
         "detail": "I am rebuilding E-Space, an internal business app, with ASP.NET Core MVC, Entity Framework Core and SQL Server. Development, testing, quality and CI/CD.",
         "tone": "peach"
       },
@@ -520,14 +528,14 @@
         "period": "April – June 2026",
         "title": "Internship at Safran",
         "place": "10 weeks",
-        "detail": "I redesigned the architecture of an internal tool in ASP.NET MVC, with a code first database.",
+        "detail": "I redesigned the architecture of an internal tool in ASP.NET MVC, with a code-first database.",
         "tone": "butter"
       },
       {
         "period": "2024 – 2026",
         "title": "Computer science degree (BUT)",
         "place": "IUT du Limousin, Limoges",
-        "detail": "Object oriented programming in Java, design patterns, databases, full stack web, Linux, Agile. Legrand and Nuit de l’Info projects.",
+        "detail": "Object-oriented programming in Java, design patterns, databases, full stack web, Linux, Agile. Legrand and Nuit de l’Info projects.",
         "tone": "sky"
       }
     ],
@@ -631,7 +639,7 @@
     "other": [
       {
         "period": "2026, 3 weeks",
-        "title": "Mail inserting on envelope machines",
+        "title": "Feeding mail into envelope-inserting machines",
         "place": "DGFiP, French public finances"
       },
       {
@@ -647,7 +655,7 @@
       {
         "period": "2024",
         "title": "Contract agent",
-        "place": "DGFIP, French public finances"
+        "place": "DGFiP, French public finances"
       },
       {
         "period": "2022 – 2024",
