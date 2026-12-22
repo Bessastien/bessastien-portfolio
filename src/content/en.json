@@ -513,7 +513,7 @@
         "period": "2026 – 2029",
         "title": "ESIGELEC, engineering school",
         "place": "Poitiers, major in software development, testing and quality",
-        "detail": "Architecture and testing (TDD, DevOps), cloud, cybersecurity, project management. ISTQB certification.",
+        "detail": "Architecture and testing (TDD, DevOps), cloud, cybersecurity, project management. ISTQB and Responsible Digital (Numérique Responsable) certifications.",
         "tone": "lilac"
       },
       {
@@ -542,7 +542,9 @@
           "Python",
           "SQL",
           "C++",
-          "TypeScript"
+          "TypeScript",
+          "OOP",
+          "Algorithms"
         ]
       },
       {
@@ -557,7 +559,9 @@
           "Express",
           "PHP",
           "HTML",
-          "CSS"
+          "CSS",
+          "REST APIs",
+          "JavaFX"
         ]
       },
       {
@@ -571,7 +575,9 @@
           "CI/CD",
           "Linux",
           "Visual Studio",
-          "Figma"
+          "Figma",
+          "NoSQL",
+          "UML"
         ]
       },
       {
@@ -583,6 +589,29 @@
           "SOLID",
           "MVC",
           "Project management"
+        ]
+      },
+      {
+        "group": "Network and security",
+        "tone": "sky",
+        "items": [
+          "TCP/IP",
+          "DHCP",
+          "DNS",
+          "Apache",
+          "SSH",
+          "Cryptography"
+        ]
+      },
+      {
+        "group": "Strengths",
+        "tone": "white",
+        "items": [
+          "Teamwork",
+          "Communication",
+          "Autonomy",
+          "Curiosity",
+          "Critical thinking"
         ]
       }
     ],
@@ -600,6 +629,11 @@
     "otherTitle": "Other experience",
     "otherIntro": "Jobs outside of tech, where I learned to be thorough and to work as a team.",
     "other": [
+      {
+        "period": "2026, 3 weeks",
+        "title": "Mail inserting on envelope machines",
+        "place": "DGFiP, French public finances"
+      },
       {
         "period": "2025",
         "title": "Runner and waiter",
@@ -620,7 +654,9 @@
         "title": "Municipal technical agent",
         "place": "Town technical services"
       }
-    ]
+    ],
+    "interestsTitle": "Away from the keyboard",
+    "interests": "DIY (cars, PCs), skiing, climbing, surfing and travel, to discover new places and cultures."
   },
   "contact": {
     "title": "Let’s talk?",
