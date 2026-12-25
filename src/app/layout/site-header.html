@@ -6,6 +6,13 @@
   </a>
 
   <nav class="pages" [attr.aria-label]="t.nav.menu">
+    <a
+      [routerLink]="i18n.link()"
+      routerLinkActive="is-active"
+      [routerLinkActiveOptions]="{ exact: true }"
+      ariaCurrentWhenActive="page"
+      >{{ t.nav.home }}</a
+    >
     @for (page of pages(); track page.path) {
       <a
         [routerLink]="i18n.link(page.path)"

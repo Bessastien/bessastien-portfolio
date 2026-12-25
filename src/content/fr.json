@@ -167,7 +167,7 @@
         "featured": true,
         "when": "2026",
         "summary": "Angular, Bun et Storybook, de zéro, avec une identité en pâte à modeler.",
-        "need": "Je voulais un site qui me ressemble pour trouver un stage à l’étranger, en français et en anglais, et facile à tenir à jour.",
+        "need": "Je voulais un site qui me ressemble pour trouver un stage à l’étranger, en français, en anglais et en espagnol, et facile à tenir à jour.",
         "did": [
           "Créé un design system Angular de 15 composants, documenté dans Storybook.",
           "Testé les composants, accessibilité comprise, dans une intégration continue.",

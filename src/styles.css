@@ -69,3 +69,54 @@ a {
   border-radius: 18px;
   background: var(--bs-surface);
 }
+
+/* Trace au clic sur les boutons (voir core/click-trace.ts) */
+.bs-button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.pf-trace {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  color: inherit;
+  animation: pf-trace-fade 1.6s ease-out forwards;
+}
+.pf-trace-finger {
+  width: 46px;
+  height: 58px;
+  margin: -29px 0 0 -23px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    ellipse at 50% 60%,
+    currentColor 0 1.5px,
+    transparent 1.5px 4px
+  );
+  -webkit-mask: radial-gradient(ellipse, #000 55%, transparent 72%);
+  mask: radial-gradient(ellipse, #000 55%, transparent 72%);
+  transform: rotate(var(--pf-trace-tilt, -12deg));
+}
+.pf-trace-arrow {
+  width: 22px;
+  height: 30px;
+  margin: -2px 0 0 -3px;
+  background: currentColor;
+  clip-path: polygon(0 0, 0 82%, 24% 64%, 42% 100%, 58% 92%, 40% 58%, 72% 58%);
+}
+@keyframes pf-trace-fade {
+  0% {
+    opacity: 0.35;
+  }
+  60% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-trace {
+    display: none;
+  }
+}

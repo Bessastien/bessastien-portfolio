@@ -1,0 +1,770 @@
+{
+  "meta": {
+    "siteName": "Sébastien Dabert",
+    "description": "Estudiante de ingeniería de software, busco prácticas de 12 a 16 semanas en el extranjero en 2028. Mis proyectos, mi trayectoria y cómo contactarme."
+  },
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "journey": "Trayectoria",
+    "contact": "Contacto",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "language": "Idioma",
+    "night": "Noche",
+    "skip": "Ir al contenido",
+    "newTab": "se abre en una pestaña nueva"
+  },
+  "home": {
+    "title": "Sébastien Dabert, desarrollador",
+    "lookingFor": "Busco prácticas de 12 a 16 semanas en el extranjero en 2028.",
+    "hello": "Hola, soy",
+    "name": "Sébastien",
+    "intro": "Estudiante de ingeniería en ESIGELEC y desarrollador en alternancia en Safran, construyo y pruebo aplicaciones web de negocio.",
+    "seeProjects": "Ver mis proyectos",
+    "downloadCv": "Descargar mi CV",
+    "featuredTitle": "Tres proyectos para empezar",
+    "allProjects": "Ver los 11 proyectos",
+    "toolsTitle": "Lo que utilizo",
+    "tools": [
+      "C#",
+      "ASP.NET Core",
+      "SQL Server",
+      "TypeScript",
+      "Vue.js 3",
+      "Angular",
+      "Node.js",
+      "Java",
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "toolsMore": "Toda mi trayectoria",
+    "ctaTitle": "¿Unas prácticas en su empresa?",
+    "ctaText": "De 12 a 16 semanas, entre el 21 de febrero y finales de agosto de 2028. Abierto a cualquier país.",
+    "ctaWrite": "Escríbame",
+    "mapTitle": "Unas prácticas, esté donde esté",
+    "mapText": "Vivo en Poitiers, Francia. Entre el 21 de febrero y el 31 de agosto de 2028, durante 12 a 16 semanas, en el país que usted elija.",
+    "mapLabel": "Mapamundi de estilo plastilina con Poitiers señalada por una bola roja.",
+    "mapPin": "Poitiers"
+  },
+  "projects": {
+    "title": "Mis proyectos",
+    "intro": "Proyectos de clase, una noche de programación y una necesidad real de empresa. Cada uno tiene su propia página, con lo que hice.",
+    "filtersLabel": "Filtrar proyectos",
+    "filters": {
+      "all": "Todos",
+      "web": "Web",
+      "software": "Software",
+      "games": "Juegos",
+      "network": "Redes"
+    },
+    "empty": "Todavía no hay ningún proyecto en esta categoría.",
+    "back": "Todos los proyectos",
+    "when": "Cuándo",
+    "team": "Equipo",
+    "role": "Mi papel",
+    "links": "Enlaces",
+    "code": "Código en GitHub",
+    "site": "Visitar el sitio",
+    "need": "La necesidad",
+    "did": "Lo que hice",
+    "learned": "Lo que aprendí",
+    "gallery": "Capturas de pantalla",
+    "previous": "Proyecto anterior",
+    "next": "Proyecto siguiente",
+    "list": [
+      {
+        "slug": "nuit-de-l-info-2025",
+        "title": "Nuit de l’Info 2025",
+        "category": "web",
+        "tone": "peach",
+        "featured": true,
+        "when": "Diciembre de 2025",
+        "team": "8 personas",
+        "summary": "Un sitio en forma de juego sobre soberanía digital, creado en una noche por ocho personas.",
+        "need": "El tema de la Nuit de l’Info 2025 preguntaba cómo pueden las escuelas hacer frente a las grandes tecnológicas. Nuestro equipo respondió con un árbol de habilidades para explorar, cuestionarios y minijuegos ocultos, todo para terminar antes del amanecer.",
+        "did": [
+          "Preparé la estructura del proyecto con Vue 3 y Vite, con el enrutamiento y el árbol de habilidades.",
+          "Añadí el visualizador de audio, una rama lateral del árbol e integré el juego oculto de la serpiente (Snake).",
+          "Escribí una herramienta para reiniciar el estado de progreso, útil para probar el sitio durante la noche.",
+          "Redacté el README y publiqué el sitio en mi propio dominio."
+        ],
+        "tech": [
+          "Vue.js 3",
+          "Vite",
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "images": [
+          {
+            "src": "projects/nird.jpg",
+            "alt": "Página de inicio del sitio de la Nuit de l’Info, sobre un fondo estrellado",
+            "width": 1400,
+            "height": 686
+          },
+          {
+            "src": "projects/nird_tree.jpg",
+            "alt": "El árbol de habilidades del sitio, con ramas por desbloquear",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "github": "https://github.com/Quoicouteam/Nird",
+        "url": "https://nuitdelinfo.bessastien.fr",
+        "role": "Desarrollador front-end",
+        "learned": "Trabajar durante horas varias personas en un mismo repositorio exige commits pequeños y fusiones frecuentes. También aprendí a dividir un sitio en componentes que cada persona puede modificar sin bloquear a las demás."
+      },
+      {
+        "slug": "application-legrand",
+        "title": "Editor de instrucciones de trabajo para Legrand",
+        "category": "web",
+        "tone": "mint",
+        "featured": true,
+        "when": "De diciembre de 2025 a abril de 2026, proyecto de 2.º curso del grado",
+        "summary": "Una aplicación web para redactar, dibujar e imprimir instrucciones de trabajo para los talleres de Legrand.",
+        "need": "Un proyecto del grado propuesto por Legrand. Los operarios siguen instrucciones de trabajo: pasos numerados con texto, imágenes y esquemas. El equipo necesitaba una herramienta para crearlas, guardarlas en una base de datos y leerlas o imprimirlas en el taller.",
+        "did": [
+          "Desarrollé con Fabric.js el área de dibujo de cada paso: formas, flechas, colores, orden de las capas y barra de herramientas.",
+          "Me encargué de las imágenes: subida, recorte, conversión de formatos no admitidos y ordenación mediante arrastrar y soltar.",
+          "Conecté la interfaz Vue con la API Express, con guardado automático y un aviso antes de salir sin guardar.",
+          "Escribí buena parte de las pruebas unitarias del cliente con Vitest, y la ruta de subida de imágenes en el servidor."
+        ],
+        "tech": [
+          "Vue.js 3",
+          "TypeScript",
+          "Pinia",
+          "Fabric.js",
+          "Express",
+          "Prisma",
+          "SQL Server",
+          "Vitest"
+        ],
+        "images": [
+          {
+            "src": "projects/legrand_reader.jpg",
+            "alt": "Modo lectura: tres pasos, uno con un esquema, y una repetición ×4",
+            "width": 1470,
+            "height": 719
+          },
+          {
+            "src": "projects/legrand_editor.jpg",
+            "alt": "El editor: texto con formato y el área de dibujo del paso 1",
+            "width": 1470,
+            "height": 719
+          }
+        ],
+        "team": "5 personas",
+        "role": "Desarrollador front-end, principal contribuidor",
+        "learned": "Aprendí a trabajar en un equipo de cinco en un mismo repositorio, con ramas, pull requests y revisiones de código. El área de dibujo también me enseñó a mantener un estado complejo coherente entre la pantalla, el guardado automático y el servidor."
+      },
+      {
+        "slug": "portfolio-et-design-system",
+        "title": "Este portfolio y su sistema de diseño",
+        "category": "web",
+        "tone": "lilac",
+        "featured": true,
+        "when": "2026",
+        "summary": "Angular, Bun y Storybook, desde cero, con un aspecto de plastilina.",
+        "need": "Quería un sitio que me represente para encontrar unas prácticas en el extranjero, en francés, inglés y español, y fácil de mantener al día.",
+        "did": [
+          "Creé un sistema de diseño en Angular con 15 componentes, documentado en Storybook.",
+          "Probé los componentes, incluida la accesibilidad, en integración continua.",
+          "Construí este sitio como páginas generadas de antemano y servidas por Netlify.",
+          "Lo publiqué todo en mis subdominios, con el DNS en OVH."
+        ],
+        "tech": [
+          "Angular",
+          "TypeScript",
+          "Bun",
+          "Storybook",
+          "Vitest",
+          "Netlify"
+        ],
+        "images": [
+          {
+            "src": "projects/design_system.jpg",
+            "alt": "Página de inicio del sistema de diseño en Storybook, con tres paredes pastel",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "github": "https://github.com/Bessastien/bessastien-portfolio",
+        "url": "https://ds.bessastien.fr"
+      },
+      {
+        "slug": "site-cftc-chu-poitiers",
+        "title": "Sitio del sindicato CFTC del hospital universitario de Poitiers",
+        "category": "web",
+        "tone": "sky",
+        "featured": false,
+        "when": "2026",
+        "summary": "Un sitio web público y un área de administración privada para que la sección sindical CFTC del hospital universitario de Poitiers pueda publicar noticias y documentos.",
+        "need": "La sección sindical quería informar al personal del hospital: noticias, folletos, equipo, contactos. Dos o tres representantes debían poder actualizarlo todo sin un desarrollador.",
+        "did": [
+          "Desarrollé el sitio público en Vue 3: noticias con búsqueda, folletos, equipo y contacto, en francés e inglés.",
+          "Construí una API MVC (controladores, servicios, repositorios) con PostgreSQL y Supabase Auth.",
+          "Creé un área de administración privada con dos roles (responsable, presidente), invitaciones por correo y restablecimiento de contraseña.",
+          "Añadí la subida de PDF e imágenes, un visor de PDF con vista previa y la optimización de imágenes antes de subirlas.",
+          "Desplegué un entorno de pruebas en Netlify, con protección CSRF, cabeceras de seguridad y pruebas automatizadas."
+        ],
+        "learned": "Aprendí a construir un backend completo con autenticación real y permisos según el rol. También comprobé que un sitio para personas sin conocimientos técnicos necesita un área de administración clara y una documentación de despliegue precisa.",
+        "tech": [
+          "Vue 3",
+          "Bun",
+          "PostgreSQL",
+          "Supabase",
+          "Netlify",
+          "PDF.js",
+          "Vite"
+        ],
+        "images": [
+          {
+            "src": "projects/cftc_home.jpg",
+            "alt": "Página de inicio del sitio de la CFTC del hospital universitario de Poitiers",
+            "width": 1400,
+            "height": 820
+          },
+          {
+            "src": "projects/cftc_admin.jpg",
+            "alt": "Página de inicio de sesión del área de administración",
+            "width": 1400,
+            "height": 820
+          },
+          {
+            "src": "projects/cftc_flyers.jpg",
+            "alt": "Página de folletos y documentos, con búsqueda y filtro",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "url": "https://cftc-chu-poitiers.netlify.app",
+        "team": "En solitario",
+        "role": "Todo, del diseño a la puesta en línea"
+      },
+      {
+        "slug": "appli-mobile-ski",
+        "title": "SkiApp, aplicación móvil",
+        "category": "software",
+        "tone": "butter",
+        "featured": false,
+        "when": "Marzo de 2026, proyecto de 2.º curso del grado",
+        "summary": "Una aplicación .NET MAUI para consultar estaciones de esquí con su temperatura en directo.",
+        "need": "Un proyecto de informática del grado: construir paso a paso una aplicación móvil con .NET MAUI. Muestra una lista de estaciones de esquí, indica el tiempo y permite añadir otras nuevas.",
+        "did": [
+          "Desarrollé la aplicación en C# con el patrón MVVM y CommunityToolkit.Mvvm.",
+          "Guardé las estaciones en una base de datos SQLite con Entity Framework Core.",
+          "Llamé a la API de Open-Meteo para mostrar la temperatura actual de cada estación.",
+          "Añadí la búsqueda de imágenes con la API de Unsplash y la ubicación del dispositivo para rellenar los datos de una estación.",
+          "Creé una página de herramientas con un conversor de altitud y una lista de comprobación previa a la salida."
+        ],
+        "learned": "Aprendí a estructurar una aplicación móvil con MVVM y a llamar a APIs externas sin bloquear la interfaz. También vi cómo gestionar los errores de red para que la pantalla siga siendo utilizable.",
+        "tech": [
+          "C#",
+          ".NET MAUI",
+          "MVVM",
+          "EF Core",
+          "SQLite",
+          "Open-Meteo",
+          "Unsplash API"
+        ],
+        "images": [
+          {
+            "src": "projects/maui_screens.jpg",
+            "alt": "Tres pantallas de SkiApp en iPhone: estaciones con su temperatura, alta de una estación, herramientas para esquiadores",
+            "width": 1400,
+            "height": 820
+          }
+        ],
+        "github": "https://github.com/Bessastien/mobileAppMAUI",
+        "team": "En solitario",
+        "role": "Todo el proyecto"
+      },
+      {
+        "slug": "la-cosina",
+        "title": "La Cosina",
+        "category": "web",
+        "tone": "butter",
+        "when": "2025 – 2026, segundo curso (BUT 2)",
+        "summary": "Un sitio de recetas tradicionales con cuentas, favoritos y comentarios, en PHP.",
+        "need": "Prácticas de PHP (módulo R3.01). Crear un sitio de recetas donde los usuarios puedan iniciar sesión, enviar recetas, comentarlas y guardar favoritas.",
+        "did": [
+          "Escribí el sitio en PHP con una arquitectura MVC, sin framework.",
+          "Me ocupé del registro, el inicio de sesión y los permisos: visitante, usuario, administrador.",
+          "Programé las recetas, los comentarios y los favoritos, con aprobación por parte del administrador.",
+          "Añadí una búsqueda en directo y un filtro por tipo de plato, en JavaScript.",
+          "Protegí el sitio con consultas preparadas, htmlspecialchars y contraseñas con hash."
+        ],
+        "tech": [
+          "PHP",
+          "MySQL",
+          "MVC",
+          "JavaScript",
+          "Bootstrap",
+          "HTML",
+          "CSS"
+        ],
+        "images": [
+          {
+            "src": "projects/lacosina_home.jpg",
+            "alt": "Lista de recetas de La Cosina, con fotos de los platos",
+            "width": 1400,
+            "height": 677
+          }
+        ],
+        "github": "https://github.com/Bessastien/lacosina",
+        "team": "En solitario",
+        "role": "Único desarrollador",
+        "learned": "Aprendí a estructurar un sitio PHP con el patrón MVC y a proteger los formularios. También aprendí a gestionar los roles y la aprobación antes de publicar."
+      },
+      {
+        "slug": "latice",
+        "title": "Latice",
+        "category": "games",
+        "tone": "sky",
+        "when": "2025, primer curso (BUT 1)",
+        "summary": "El juego de mesa Latice como aplicación de escritorio, creada con Java y JavaFX.",
+        "need": "Proyecto de primer curso. Llevar el juego de mesa Latice al ordenador, con sus reglas, primero como versión de consola y después con una interfaz gráfica.",
+        "did": [
+          "Creé las primeras clases del juego: fichas, pila de robo, mazos y reparto a los jugadores.",
+          "Desarrollé buena parte de la interfaz JavaFX: turnos de los jugadores, colocación de fichas, recuento de puntos y un mensaje de error para las colocaciones no válidas.",
+          "Añadí música y efectos de sonido, con una lista para elegir la música.",
+          "Escribí pruebas unitarias y corregí problemas de calidad del código.",
+          "Redacté el README del proyecto."
+        ],
+        "tech": [
+          "Java",
+          "JavaFX",
+          "Git",
+          "JUnit",
+          "OOP"
+        ],
+        "images": [
+          {
+            "src": "projects/latice_game.jpg",
+            "alt": "Tablero del juego Latice con fichas de colores",
+            "width": 1400,
+            "height": 819
+          }
+        ],
+        "github": "https://github.com/Bessastien/latice",
+        "team": "5 personas",
+        "role": "Desarrollador, interfaz JavaFX y reglas del juego",
+        "learned": "Aprendí a trabajar en un equipo de 5 en un mismo repositorio Git, con ramas y pull requests. También aprendí a mantener la lógica del juego separada de la interfaz."
+      },
+      {
+        "slug": "cryptanalyse-vigenere",
+        "title": "Romper el cifrado de Vigenère",
+        "category": "software",
+        "tone": "peach",
+        "when": "Segundo curso del grado BUT en Informática, septiembre de 2025",
+        "summary": "Cifrar, descifrar y encontrar la longitud de la clave sin conocerla.",
+        "need": "Programar el cifrado de Vigenère y luego atacarlo. El análisis de Kasiski estima la longitud de la clave a partir del texto cifrado únicamente.",
+        "did": [
+          "Programé el cifrado y el descifrado con una clave, respetando las mayúsculas y la puntuación.",
+          "Implementé el análisis de Kasiski. Busca fragmentos repetidos y calcula el máximo común divisor de sus distancias.",
+          "Creé un menú de consola con colores, con entrada por teclado o lectura desde un archivo.",
+          "Dividí el código en módulos (cifrado, Kasiski, utilidades, estilo) y escribí una página de reglas y ayuda."
+        ],
+        "tech": [
+          "Python",
+          "Algoritmos",
+          "Criptografía",
+          "Colorama"
+        ],
+        "images": [
+          {
+            "src": "projects/crypto_tool.jpg",
+            "alt": "Herramienta de criptoanálisis en un terminal",
+            "width": 1400,
+            "height": 856
+          },
+          {
+            "src": "projects/vigenere_kasiski.jpg",
+            "alt": "Resultado de un análisis de Kasiski en la consola",
+            "width": 627,
+            "height": 234
+          }
+        ],
+        "github": "https://github.com/Bessastien/Vigenere_Kasiski_Console",
+        "team": "Proyecto en pareja",
+        "role": "La mitad del trabajo, repartida a partes iguales",
+        "learned": "Vi cómo una debilidad estructural de un cifrado sale a la luz con un poco de estadística. También aprendí a dividir un programa de consola en módulos sencillos y fáciles de leer."
+      },
+      {
+        "slug": "mini-jeux",
+        "title": "Minijuegos",
+        "category": "games",
+        "tone": "mint",
+        "when": "Primer curso del grado BUT en Informática (SAE 1.01 y 1.02), de diciembre de 2024 a enero de 2025",
+        "summary": "Nim, adivinar un número, tres en raya y Conecta 4, con bots y puntuaciones.",
+        "need": "Crear un programa de consola con minijuegos para dos jugadores, con perfiles de jugador y clasificaciones.",
+        "did": [
+          "Programé cuatro juegos (Nim, adivinar un número, tres en raya, Conecta 4), cada uno en su propio módulo.",
+          "Escribí bots con varios niveles de dificultad, que pueden jugar contra una persona o entre ellos.",
+          "Añadí la gestión de jugadores y puntuaciones, guardadas con pickle.",
+          "Verifiqué las entradas y probé casos válidos y no válidos con ejecuciones de prueba."
+        ],
+        "tech": [
+          "Python",
+          "Algoritmos",
+          "Módulos",
+          "Pickle"
+        ],
+        "images": [
+          {
+            "src": "projects/minigames_menu.jpg",
+            "alt": "Menú principal de los minijuegos",
+            "width": 1400,
+            "height": 882
+          }
+        ],
+        "github": "https://github.com/Bessastien/Mini-jeux-Interactifs",
+        "team": "Proyecto en pareja",
+        "role": "Creación de los juegos, los bots y las puntuaciones",
+        "learned": "Aprendí a organizar en módulos un proyecto de varios miles de líneas y a repartirlo entre dos personas. Escribir bots de distintos niveles también me llevó a mantener la lógica del juego separada de la visualización."
+      },
+      {
+        "slug": "simulation-ecosysteme",
+        "title": "Simulación de un ecosistema",
+        "category": "software",
+        "tone": "lilac",
+        "when": "Instituto, asignatura de informática NSI, de octubre de 2023 a febrero de 2024",
+        "summary": "Lobos, ovejas y el equilibrio que se establece (o no).",
+        "need": "Proyecto de la asignatura NSI. Simular una pradera con ovejas y lobos, turno a turno, para ver cómo evolucionan las poblaciones.",
+        "did": [
+          "Modelé la pradera como una cuadrícula, con un nivel de hierba de 0 a 9 que vuelve a crecer en cada turno.",
+          "Programé las ovejas y los lobos como clases, con energía, hambre, movimiento y reproducción.",
+          "Programé a los lobos para que se dirijan a la oveja más cercana.",
+          "Añadí ajustes al iniciar y una visualización en consola, con nacimientos y muertes."
+        ],
+        "tech": [
+          "Python",
+          "OOP",
+          "Simulación"
+        ],
+        "images": [
+          {
+            "src": "projects/ecosystem_sim.jpg",
+            "alt": "Cuadrícula de la simulación con lobos y ovejas",
+            "width": 1362,
+            "height": 1400
+          }
+        ],
+        "github": "https://github.com/Bessastien/ecosysteme",
+        "team": "Proyecto de instituto",
+        "role": "Simulación de depredadores y presas en Python",
+        "learned": "Fue mi primer proyecto orientado a objetos. Vi que bastan unas pocas reglas simples para producir un comportamiento global difícil de predecir."
+      },
+      {
+        "slug": "services-reseau",
+        "title": "Servicios de red y subredes",
+        "category": "network",
+        "tone": "butter",
+        "when": "2025, primer curso (BUT 1)",
+        "summary": "Una red de empresa simulada con Kathará: subredes, DHCP, SSH y FTP.",
+        "need": "Proyecto de primer curso (SAÉ 2.03). Dividir el rango 172.23.196.0/22 en subredes y configurar los servicios de la red de una empresa de software.",
+        "did": [
+          "Dividí el rango privado en zonas: personal, clientes, servidores y routers.",
+          "Describí la red en Kathará, con máquinas, routers y sus interfaces.",
+          "Configuré un servidor DHCP para las máquinas de los clientes.",
+          "Instalé y probé un servidor FTP (vsftpd) y una conexión SSH.",
+          "Comprobé el tráfico con ping y Wireshark, y después redacté el README."
+        ],
+        "tech": [
+          "Kathará",
+          "Linux",
+          "DHCP",
+          "SSH",
+          "FTP",
+          "Wireshark"
+        ],
+        "images": [],
+        "github": "https://github.com/Bessastien/sae2.03",
+        "team": "Proyecto en pareja",
+        "role": "Toda la configuración de la red",
+        "learned": "Aprendí a calcular subredes y a configurar routers y servicios en Linux. También aprendí a comprobar una red con Wireshark."
+      }
+    ]
+  },
+  "journey": {
+    "title": "Mi trayectoria",
+    "intro": "Los estudios, los proyectos que contaron y los trabajos que me enseñaron a trabajar con otras personas.",
+    "cvTitle": "Mis CV en PDF",
+    "cvs": [
+      {
+        "label": "Inglés",
+        "href": "cv/cv-sebastien-dabert-en.pdf"
+      },
+      {
+        "label": "Francés",
+        "href": "cv/cv-sebastien-dabert-fr.pdf"
+      }
+    ],
+    "timeline": [
+      {
+        "period": "2028, entre febrero y agosto",
+        "title": "Prácticas en el extranjero",
+        "place": "Quizá con usted",
+        "detail": "De 12 a 16 semanas en desarrollo de software o gestión de proyectos informáticos.",
+        "tone": "mint"
+      },
+      {
+        "period": "Desde septiembre de 2026",
+        "title": "Desarrollador en alternancia en Safran",
+        "place": "Programa de alternancia de 3 años",
+        "detail": "Estoy reconstruyendo E-Space, una aplicación interna de negocio, con ASP.NET Core MVC, Entity Framework Core y SQL Server. Desarrollo, pruebas, calidad y CI/CD.",
+        "tone": "peach"
+      },
+      {
+        "period": "2026 – 2029",
+        "title": "ESIGELEC, escuela de ingeniería",
+        "place": "Poitiers, especialidad en desarrollo de software, pruebas y calidad",
+        "detail": "Arquitectura y pruebas (TDD, DevOps), nube, ciberseguridad, gestión de proyectos. Certificaciones ISTQB y Numérique Responsable (Digital Responsable).",
+        "tone": "lilac"
+      },
+      {
+        "period": "Abril – junio de 2026",
+        "title": "Prácticas en Safran",
+        "place": "10 semanas",
+        "detail": "Rediseñé la arquitectura de una herramienta interna en ASP.NET MVC, con una base de datos code-first.",
+        "tone": "butter"
+      },
+      {
+        "period": "2024 – 2026",
+        "title": "Grado en Informática (BUT)",
+        "place": "IUT du Limousin, Limoges",
+        "detail": "Programación orientada a objetos en Java, patrones de diseño, bases de datos, desarrollo web full stack, Linux, Agile. Proyectos Legrand y Nuit de l’Info.",
+        "tone": "sky"
+      }
+    ],
+    "skillsTitle": "Competencias",
+    "skills": [
+      {
+        "group": "Lenguajes",
+        "tone": "peach",
+        "items": [
+          "C#",
+          "Java",
+          "Python",
+          "SQL",
+          "C++",
+          "TypeScript",
+          "POO",
+          "Algoritmos"
+        ]
+      },
+      {
+        "group": "Web",
+        "tone": "mint",
+        "items": [
+          "ASP.NET Core MVC",
+          "Entity Framework Core",
+          "Vue.js 3",
+          "Angular",
+          "Node.js",
+          "Express",
+          "PHP",
+          "HTML",
+          "CSS",
+          "APIs REST",
+          "JavaFX"
+        ]
+      },
+      {
+        "group": "Datos y herramientas",
+        "tone": "lilac",
+        "items": [
+          "SQL Server",
+          "PostgreSQL",
+          "MySQL",
+          "Git",
+          "CI/CD",
+          "Linux",
+          "Visual Studio",
+          "Figma",
+          "NoSQL",
+          "UML"
+        ]
+      },
+      {
+        "group": "Métodos",
+        "tone": "butter",
+        "items": [
+          "Agile, Scrum",
+          "Pruebas de software",
+          "SOLID",
+          "MVC",
+          "Gestión de proyectos"
+        ]
+      },
+      {
+        "group": "Redes y seguridad",
+        "tone": "sky",
+        "items": [
+          "TCP/IP",
+          "DHCP",
+          "DNS",
+          "Apache",
+          "SSH",
+          "Criptografía"
+        ]
+      },
+      {
+        "group": "Puntos fuertes",
+        "tone": "white",
+        "items": [
+          "Trabajo en equipo",
+          "Comunicación",
+          "Autonomía",
+          "Curiosidad",
+          "Pensamiento crítico"
+        ]
+      }
+    ],
+    "languagesTitle": "Idiomas que hablo",
+    "languages": [
+      {
+        "name": "Francés",
+        "level": "nativo"
+      },
+      {
+        "name": "Inglés",
+        "level": "B1"
+      }
+    ],
+    "otherTitle": "Otras experiencias",
+    "otherIntro": "Trabajos fuera del sector tecnológico, donde aprendí a ser meticuloso y a trabajar en equipo.",
+    "other": [
+      {
+        "period": "2026, 3 semanas",
+        "title": "Carga de correo en máquinas ensobradoras",
+        "place": "DGFiP, finanzas públicas francesas"
+      },
+      {
+        "period": "2025",
+        "title": "Ayudante de sala y camarero",
+        "place": "Parques de vacaciones Capfun"
+      },
+      {
+        "period": "2024 – 2025",
+        "title": "Mozo de muelle",
+        "place": "STEF, transporte frigorífico"
+      },
+      {
+        "period": "2024",
+        "title": "Agente contractual",
+        "place": "DGFiP, finanzas públicas francesas"
+      },
+      {
+        "period": "2022 – 2024",
+        "title": "Agente técnico municipal",
+        "place": "Servicios técnicos municipales"
+      }
+    ],
+    "interestsTitle": "Lejos del teclado",
+    "interests": "Bricolaje (coches, PC), esquí, escalada, surf y viajes, para descubrir lugares y culturas nuevos."
+  },
+  "contact": {
+    "title": "¿Hablamos?",
+    "intro": "Para unas prácticas, una pregunta sobre un proyecto o simplemente para saludar. Respondo en francés o inglés, normalmente en menos de 48 horas.",
+    "formTitle": "Envíeme un mensaje",
+    "name": "Su nombre",
+    "namePlaceholder": "Ada Lovelace",
+    "email": "Su correo electrónico",
+    "emailPlaceholder": "ada@example.com",
+    "emailHint": "Solo para poder responderle, nada más.",
+    "message": "Su mensaje",
+    "messagePlaceholder": "Hola, Sébastien: …",
+    "send": "Enviar el mensaje",
+    "sending": "Enviando…",
+    "sent": "Mensaje enviado",
+    "sentDetail": "¡Gracias! Le responderé pronto.",
+    "failed": "No se ha podido enviar el mensaje. Inténtelo de nuevo o escríbame directamente por correo.",
+    "required": "Rellene este campo, por favor.",
+    "invalidEmail": "Esta dirección de correo parece incompleta.",
+    "elsewhere": "O en otros lugares",
+    "channels": [
+      {
+        "label": "Correo electrónico",
+        "value": "sebdab86@gmail.com",
+        "href": "mailto:sebdab86@gmail.com",
+        "tone": "peach"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "in/bessastien",
+        "href": "https://www.linkedin.com/in/bessastien",
+        "tone": "sky"
+      },
+      {
+        "label": "GitHub",
+        "value": "Bessastien",
+        "href": "https://github.com/Bessastien",
+        "tone": "mint"
+      }
+    ],
+    "privacy": "Su nombre, su correo electrónico y su mensaje solo se utilizan para responderle.",
+    "privacyLink": "Más información"
+  },
+  "notFound": {
+    "title": "Esta página se ha desmoronado",
+    "text": "Esta dirección no lleva a ninguna parte. El resto del sitio sigue en pie.",
+    "home": "Volver al inicio"
+  },
+  "footer": {
+    "made": "Sébastien Dabert, desarrollador. Sitio creado con",
+    "ds": "mi sistema de diseño",
+    "legal": "Aviso legal"
+  },
+  "legal": {
+    "title": "Aviso legal y privacidad",
+    "intro": "Lo que la ley exige que este sitio muestre, y lo que hace (y no hace) con sus datos.",
+    "sections": [
+      {
+        "id": "editeur",
+        "title": "Quién publica este sitio",
+        "lines": [
+          "Sébastien Dabert, como persona física, no como empresa. Es también el director de la publicación.",
+          "Contacto: sebdab86@gmail.com, o el formulario de la página de Contacto."
+        ]
+      },
+      {
+        "id": "hebergeur",
+        "title": "Alojamiento",
+        "lines": [
+          "Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, Estados Unidos.",
+          "Sitio web: www.netlify.com. Contacto: www.netlify.com/contact."
+        ]
+      },
+      {
+        "id": "confidentialite",
+        "title": "Sus datos",
+        "lines": [
+          "El formulario de contacto solicita su nombre, su dirección de correo electrónico y su mensaje. Solo se utilizan para responderle. La base jurídica es su solicitud de contacto, es decir, el interés legítimo en responderla.",
+          "Esta información la recibe Netlify Forms, el servicio de alojamiento del sitio, que puede tratarla en Estados Unidos con las garantías que exige el RGPD. Nunca se vende, se comparte ni se utiliza con fines publicitarios.",
+          "La conservo mientras dure nuestra conversación y después la elimino, como máximo, un año después de mi último mensaje.",
+          "Puede solicitar acceder a sus datos, rectificarlos o suprimirlos escribiendo a sebdab86@gmail.com. Si considera que no se respetan sus derechos, puede dirigirse a la CNIL, la autoridad francesa de protección de datos (www.cnil.fr)."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies y analítica",
+        "lines": [
+          "Este sitio no utiliza cookies publicitarias ni herramientas de analítica.",
+          "Solo guarda en su navegador su elección del modo noche, cuando lo activa. Este ajuste es únicamente de visualización, nunca sale de su dispositivo y, por tanto, no requiere consentimiento."
+        ]
+      },
+      {
+        "id": "propriete",
+        "title": "Contenido",
+        "lines": [
+          "Los textos y las capturas de pantalla pertenecen a Sébastien Dabert, salvo indicación contraria. El código del sitio se publica en GitHub bajo la licencia MIT.",
+          "Las marcas y logotipos mencionados, como Legrand o la CFTC, pertenecen a sus propietarios."
+        ]
+      }
+    ],
+    "updated": "Última actualización: diciembre de 2026."
+  }
+}
