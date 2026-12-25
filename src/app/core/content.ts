@@ -1,8 +1,8 @@
 import type { BsTimelineItem, BsTone, BsWallTone } from 'bessastien-ds';
 
 /** Une langue du site. Pour en ajouter une : un fichier JSON dans src/content et une ligne ici. */
-export type Lang = 'fr' | 'en';
-export const LANGS: readonly Lang[] = ['fr', 'en'];
+export type Lang = 'fr' | 'en' | 'es';
+export const LANGS: readonly Lang[] = ['fr', 'en', 'es'];
 export const DEFAULT_LANG: Lang = 'en';
 
 export type ProjectCategory = 'web' | 'software' | 'games' | 'network';

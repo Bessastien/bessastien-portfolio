@@ -167,7 +167,7 @@
         "featured": true,
         "when": "2026",
         "summary": "Angular, Bun and Storybook, from scratch, with a modelling clay look.",
-        "need": "I wanted a site that feels like me to find an internship abroad, in French and English, and easy to keep up to date.",
+        "need": "I wanted a site that feels like me to find an internship abroad, in French, English and Spanish, and easy to keep up to date.",
         "did": [
           "Created an Angular design system of 15 components, documented in Storybook.",
           "Tested the components, accessibility included, in continuous integration.",

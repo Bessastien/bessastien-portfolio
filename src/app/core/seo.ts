@@ -1,9 +1,10 @@
 import { DOCUMENT, Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
-import { LANGS } from './content';
+import { LANGS, Lang } from './content';
 import { I18n } from './i18n';
 
 const ORIGIN = 'https://portfolio.bessastien.fr';
+const LOCALES: Record<Lang, string> = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES' };
 
 /** Titre, description, langue du document et liens vers les autres langues. */
 @Injectable({ providedIn: 'root' })
@@ -28,7 +29,7 @@ export class Seo {
     this.meta.updateTag({ property: 'og:title', content: fullTitle });
     this.meta.updateTag({ property: 'og:description', content: desc });
     this.meta.updateTag({ property: 'og:url', content: url });
-    this.meta.updateTag({ property: 'og:locale', content: lang === 'fr' ? 'fr_FR' : 'en_GB' });
+    this.meta.updateTag({ property: 'og:locale', content: LOCALES[lang] });
     this.meta.updateTag({
       property: 'og:image',
       content: `${ORIGIN}/projects/portfolio_preview.jpg`,

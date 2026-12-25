@@ -1,8 +1,9 @@
 import { DOCUMENT } from '@angular/common';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, afterNextRender, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { filter } from 'rxjs';
+import { installClickTrace } from './core/click-trace';
 import { I18n } from './core/i18n';
 import { SiteFooter } from './layout/site-footer';
 import { SiteHeader } from './layout/site-header';
@@ -52,6 +53,7 @@ export class App {
   private readonly document = inject(DOCUMENT);
 
   constructor() {
+    afterNextRender(() => installClickTrace(this.document));
     // Après chaque changement de page, le focus revient sur le contenu (sauf à la première).
     let first = true;
     inject(Router)

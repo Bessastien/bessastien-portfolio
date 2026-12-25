@@ -1,8 +1,8 @@
-// Génère dist/.../sitemap.xml : chaque page existe en français et en anglais.
+// Génère dist/.../sitemap.xml : chaque page existe en français, en anglais et en espagnol.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const origin = 'https://portfolio.bessastien.fr';
-const langs = ['fr', 'en'];
+const langs = ['fr', 'en', 'es'];
 const slugs = JSON.parse(readFileSync('src/content/fr.json', 'utf8')).projects.list.map((p) => p.slug);
 const pages = ['', 'projects', 'journey', 'contact', 'legal', ...slugs.map((s) => `projects/${s}`)];
 const url = (lang, page) => `${origin}/${lang}${page ? '/' + page : ''}/`;

@@ -6,8 +6,10 @@ http://www.bessastien.fr/*    https://portfolio.bessastien.fr/  301!
 
 # Accueil : français pour les navigateurs en français, anglais sinon
 /  /fr  302!  Language=fr
+/  /es  302!  Language=es
 /  /en  302!
 
 # Pages inconnues : la page 404 dans la bonne langue
 /fr/*  /fr/404/index.html  404
+/es/*  /es/404/index.html  404
 /*  /en/404/index.html  404
