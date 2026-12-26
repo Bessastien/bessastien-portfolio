@@ -19,7 +19,7 @@ export class Seo {
     const t = this.i18n.t();
     const lang = this.i18n.lang();
     const fullTitle =
-      pageTitle === t.meta.siteName ? pageTitle : `${pageTitle} · ${t.meta.siteName}`;
+      pageTitle.startsWith(t.meta.siteName) ? pageTitle : `${pageTitle} · ${t.meta.siteName}`;
     const desc = description ?? t.meta.description;
     const url = this.url(lang, path);
 
@@ -36,7 +36,9 @@ export class Seo {
     });
     this.meta.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
 
-    this.document.head.querySelectorAll('link[data-seo]').forEach((el) => el.remove());
+    const old = this.document.head.querySelectorAll('link[data-seo], script[data-seo]');
+    old.forEach((el) => el.remove());
+    if (path === '') this.addPersonData(url, desc);
     if (path === '404') {
       // Page d'erreur : pas indexée, donc ni canonical ni versions dans d'autres langues.
       this.meta.updateTag({ name: 'robots', content: 'noindex' });
@@ -46,6 +48,26 @@ export class Seo {
     this.addLink('canonical', url);
     for (const other of LANGS) this.addLink('alternate', this.url(other, path), other);
     this.addLink('alternate', this.url('en', path), 'x-default');
+  }
+
+  /** Données structurées : aident les moteurs de recherche à relier le nom, le site et les profils. */
+  private addPersonData(url: string, description: string): void {
+    const data = {
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      name: 'Sébastien Dabert',
+      url,
+      description,
+      alumniOf: { '@type': 'CollegeOrUniversity', name: 'ESIGELEC' },
+      worksFor: { '@type': 'Organization', name: 'Safran' },
+      knowsLanguage: ['fr', 'en'],
+      sameAs: ['https://github.com/Bessastien', 'https://www.linkedin.com/in/bessastien'],
+    };
+    const script = this.document.createElement('script');
+    script.type = 'application/ld+json';
+    script.setAttribute('data-seo', '');
+    script.textContent = JSON.stringify(data);
+    this.document.head.appendChild(script);
   }
 
   private url(lang: string, path: string): string {
