@@ -122,9 +122,9 @@
         "category": "web",
         "tone": "mint",
         "featured": true,
-        "when": "De diciembre de 2025 a abril de 2026, proyecto de 2.º curso del grado",
+        "when": "De diciembre de 2025 a abril de 2026, proyecto de 2.º curso del BUT",
         "summary": "Una aplicación web para redactar, dibujar e imprimir instrucciones de trabajo para los talleres de Legrand.",
-        "need": "Un proyecto del grado propuesto por Legrand. Los operarios siguen instrucciones de trabajo: pasos numerados con texto, imágenes y esquemas. El equipo necesitaba una herramienta para crearlas, guardarlas en una base de datos y leerlas o imprimirlas en el taller.",
+        "need": "Un proyecto del BUT propuesto por Legrand. Los operarios siguen instrucciones de trabajo: pasos numerados con texto, imágenes y esquemas. El equipo necesitaba una herramienta para crearlas, guardarlas en una base de datos y leerlas o imprimirlas en el taller.",
         "did": [
           "Desarrollé con Fabric.js el área de dibujo de cada paso: formas, flechas, colores, orden de las capas y barra de herramientas.",
           "Me encargué de las imágenes: subida, recorte, conversión de formatos no admitidos y ordenación mediante arrastrar y soltar.",
@@ -249,9 +249,9 @@
         "category": "software",
         "tone": "butter",
         "featured": false,
-        "when": "Marzo de 2026, proyecto de 2.º curso del grado",
+        "when": "Marzo de 2026, proyecto de 2.º curso del BUT",
         "summary": "Una aplicación .NET MAUI para consultar estaciones de esquí con su temperatura en directo.",
-        "need": "Un proyecto de informática del grado: construir paso a paso una aplicación móvil con .NET MAUI. Muestra una lista de estaciones de esquí, indica el tiempo y permite añadir otras nuevas.",
+        "need": "Un proyecto de informática del BUT: construir paso a paso una aplicación móvil con .NET MAUI. Muestra una lista de estaciones de esquí, indica el tiempo y permite añadir otras nuevas.",
         "did": [
           "Desarrollé la aplicación en C# con el patrón MVVM y CommunityToolkit.Mvvm.",
           "Guardé las estaciones en una base de datos SQLite con Entity Framework Core.",
@@ -358,7 +358,7 @@
         "title": "Romper el cifrado de Vigenère",
         "category": "software",
         "tone": "peach",
-        "when": "Segundo curso del grado BUT en Informática, septiembre de 2025",
+        "when": "Segundo curso del BUT en Informática, septiembre de 2025",
         "summary": "Cifrar, descifrar y encontrar la longitud de la clave sin conocerla.",
         "need": "Programar el cifrado de Vigenère y luego atacarlo. El análisis de Kasiski estima la longitud de la clave a partir del texto cifrado únicamente.",
         "did": [
@@ -397,7 +397,7 @@
         "title": "Minijuegos",
         "category": "games",
         "tone": "mint",
-        "when": "Primer curso del grado BUT en Informática (SAE 1.01 y 1.02), de diciembre de 2024 a enero de 2025",
+        "when": "Primer curso del BUT en Informática (SAE 1.01 y 1.02), de diciembre de 2024 a enero de 2025",
         "summary": "Nim, adivinar un número, tres en raya y Conecta 4, con bots y puntuaciones.",
         "need": "Crear un programa de consola con minijuegos para dos jugadores, con perfiles de jugador y clasificaciones.",
         "did": [
@@ -533,7 +533,7 @@
       },
       {
         "period": "2024 – 2026",
-        "title": "Grado en Informática (BUT)",
+        "title": "DUT en Informática (2 años de BUT)",
         "place": "IUT du Limousin, Limoges",
         "detail": "Programación orientada a objetos en Java, patrones de diseño, bases de datos, desarrollo web full stack, Linux, Agile. Proyectos Legrand y Nuit de l’Info.",
         "tone": "sky"

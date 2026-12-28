@@ -122,9 +122,9 @@
         "category": "web",
         "tone": "mint",
         "featured": true,
-        "when": "December 2025 to April 2026, 2nd-year degree project",
+        "when": "December 2025 to April 2026, 2nd-year BUT project",
         "summary": "A web app to write, draw and print work instructions for Legrand’s workshops.",
-        "need": "A degree project set by Legrand. Operators follow work instructions: numbered steps with text, pictures and diagrams. The team needed a tool to create them, save them in a database, and read or print them in the workshop.",
+        "need": "A BUT project set by Legrand. Operators follow work instructions: numbered steps with text, pictures and diagrams. The team needed a tool to create them, save them in a database, and read or print them in the workshop.",
         "did": [
           "Built the drawing area of each step with Fabric.js: shapes, arrows, colours, layer order and toolbar.",
           "Handled images: upload, cropping, converting unsupported formats and drag-and-drop sorting.",
@@ -249,9 +249,9 @@
         "category": "software",
         "tone": "butter",
         "featured": false,
-        "when": "March 2026, 2nd-year degree project",
+        "when": "March 2026, 2nd-year BUT project",
         "summary": "A .NET MAUI app to browse ski resorts with their live temperature.",
-        "need": "A computer science degree project: build a mobile app step by step with .NET MAUI. It lists ski resorts, shows the weather and lets you add new ones.",
+        "need": "A BUT computer science project: build a mobile app step by step with .NET MAUI. It lists ski resorts, shows the weather and lets you add new ones.",
         "did": [
           "Developed the app in C# with the MVVM pattern and CommunityToolkit.Mvvm.",
           "Stored the resorts in a SQLite database with Entity Framework Core.",
@@ -358,7 +358,7 @@
         "title": "Breaking the Vigenère cipher",
         "category": "software",
         "tone": "peach",
-        "when": "Second year of the BUT Computer Science degree, September 2025",
+        "when": "Second year of the BUT Computer Science, September 2025",
         "summary": "Encrypt, decrypt, and find the key length without knowing the key.",
         "need": "Program the Vigenère cipher, then attack it. Kasiski analysis estimates the key length from the ciphertext alone.",
         "did": [
@@ -397,7 +397,7 @@
         "title": "Mini-games",
         "category": "games",
         "tone": "mint",
-        "when": "First year of the BUT Computer Science degree (SAE 1.01 and 1.02), December 2024 to January 2025",
+        "when": "First year of the BUT Computer Science (SAE 1.01 and 1.02), December 2024 to January 2025",
         "summary": "Nim, number guessing, tic-tac-toe and Connect 4, with bots and scores.",
         "need": "Build a console program of mini games for two players, with player profiles and rankings.",
         "did": [
@@ -533,7 +533,7 @@
       },
       {
         "period": "2024 – 2026",
-        "title": "Computer science degree (BUT)",
+        "title": "DUT in Computer Science (two-year degree)",
         "place": "IUT du Limousin, Limoges",
         "detail": "Object-oriented programming in Java, design patterns, databases, full stack web, Linux, Agile. Legrand and Nuit de l’Info projects.",
         "tone": "sky"
